@@ -5,32 +5,28 @@
 # [20261125](./202611/20261125.md)
 ## 📌 今日概况
 
-今日共检索候选论文 66 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
+今日共检索候选论文 66 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
 
-今日论文集中呈现多模态检索、跨视角理解与遥感数据基础设施三条主线。多项工作关注数据稀缺、隐私、域外内容及语义偏差下的稳健匹配，并尝试借助结构信息、潜在知识和人类判断改善对齐。研究还延伸至跨视角佩戴者定位、开放世界航拍目标搜索，以及复杂成像差异下的多分辨率SAR配准，显示真实场景泛化与评测基准正同步受到重视。
+今日三项研究集中于多模态与跨模态检索，重点回应真实应用中的可靠性与匹配精度问题。研究分别关注数据稀缺、隐私约束及域外内容下的结构感知检索，跨模态地点识别的性能差距，以及利用潜在多模态知识和关系约束进行语义校准。整体趋势显示，检索研究正从通用表征进一步转向复杂条件下的细粒度匹配与稳健性提升。
 
 ## ✨ 今日亮点
 
-- 稳健多模态检索成为主线，结构约束与语义校准用于应对复杂数据条件。
-- 开放世界航拍搜索引入免训练智能体，拓展视觉语言模型的遥感应用边界。
-- SAR配准新数据集聚焦跨轨、视角变化与多分辨率成像差异。
+- 结构信息被用于缓解受限数据环境中的多模态检索难题
+- 跨模态地点识别聚焦缩小不同模态之间的性能差距
+- 语义校准与潜在知识成为提升图文检索稳健性的路径
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261125] Structure-Aware Multimodal Retrieval Under Data Scarcity, Privacy Constraints and Out-of-Domain Content | Zafeiriou Argyrios, Koulouris Dionysios, Maglogiannis Ilias | University of Piraeus | 面向数据稀缺、隐私与域外内容，研究探索结构感知的多模态及图表检索。 | [#805](https://github.com/Larry2000error/Larry-PaperClaw/issues/805) |
-| [20261125] Towards Closing the Performance Gap in Cross-Modal Place Recognition | Idan Ofer, Badur Dan, Shavit Yoli | Bar-Ilan University | 研究聚焦跨模态地点识别中的细粒度匹配，旨在缩小现有方法的性能差距。 | [#808](https://github.com/Larry2000error/Larry-PaperClaw/issues/808) |
-| [20261125] Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans | Jin Yifan, Zhang Zheng, Qian Tianwen, Wang Dong, Zhao Bo, Fu Yanwei, Fu Yuqian | Central South University；Fudan University；East China Normal University；Shanghai AI Laboratory；Shanghai Jiao Tong University；Shanghai Innovation Institute；KAUST | 将跨视角相机佩戴者识别与分割扩展至非人类对象，并关注极线几何线索。 | [#809](https://github.com/Larry2000error/Larry-PaperClaw/issues/809) |
-| [20261125] SPARC: Semantic Calibration with Latent Multimodal Knowledge for Robust Image-Text Retrieval | Mao Zhongkuan, Zhao Wenzhuo, Chen Haidong, Li Shangze, Wang Yidong, Bi Jinhe, Ma Yunpu, Fang Junfeng, Shen Fei, Chua Tat-Seng | Sichuan University；North China University of Technology；Nanjing University of Science and Technology；Peking University；National University of Singapore；Ludwig-Maximilians-Universität München | SPARC利用潜在多模态知识进行语义校准，增强图文检索的稳健匹配能力。 | [#810](https://github.com/Larry2000error/Larry-PaperClaw/issues/810) |
-| [20261125] A Simple Yet Effective Agent for Open-World Aerial Object Search | Hao Jitai, Yang Liangxing, Li Zhenyang, Liu Fan, Huang Qiang, Yu Jun | Harbin Institute of Technology；Hong Kong Polytechnic University；Southeast University | 提出面向开放世界航拍目标搜索的免训练智能体，结合视觉语言模型开展导航搜索。 | [#811](https://github.com/Larry2000error/Larry-PaperClaw/issues/811) |
-| [20261125] MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences | Pu Yuchi, Qi Bosong, Shi Pengcheng, Li Jiayuan | School of Remote Sensing and Information Engineering, Wuhan University；Hubei Luojia Laboratory | MOVR-SAR构建跨轨、视角变化与多分辨率条件下的SAR影像配准数据集。 | [#812](https://github.com/Larry2000error/Larry-PaperClaw/issues/812) |
-| [20261125] Aligned Machine: A Benchmark for Evaluating Multimodal Embedding Similarity via Human Comparative Judgements | Li Jiechen, Groos Hannah, Bent Brinnae | Duke University | 以人类比较判断评估多模态嵌入相似度，重点考察模型与人类语义认知的对齐。 | [#813](https://github.com/Larry2000error/Larry-PaperClaw/issues/813) |
+| [20261125] Structure-Aware Multimodal Retrieval Under Data Scarcity, Privacy Constraints and Out-of-Domain Content | Zafeiriou Argyrios, Koulouris Dionysios, Maglogiannis Ilias | University of Piraeus | 研究面向数据稀缺、隐私约束和域外内容，探索结构感知的多模态检索方法。 | [#805](https://github.com/Larry2000error/Larry-PaperClaw/issues/805) |
+| [20261125] Towards Closing the Performance Gap in Cross-Modal Place Recognition | Idan Ofer, Badur Dan, Shavit Yoli | Bar-Ilan University | 研究聚焦跨模态地点识别，通过细粒度图文匹配缩小现有性能差距。 | [#808](https://github.com/Larry2000error/Larry-PaperClaw/issues/808) |
+| [20261125] SPARC: Semantic Calibration with Latent Multimodal Knowledge for Robust Image-Text Retrieval | Mao Zhongkuan, Zhao Wenzhuo, Chen Haidong, Li Shangze, Wang Yidong, Bi Jinhe, Ma Yunpu, Fang Junfeng, Shen Fei, Chua Tat-Seng | Sichuan University；North China University of Technology；Nanjing University of Science and Technology；Peking University；National University of Singapore；Ludwig-Maximilians-Universität München | SPARC利用潜在多模态知识、语义校准与关系约束增强图文检索稳健性。 | [#810](https://github.com/Larry2000error/Larry-PaperClaw/issues/810) |
 
 ## 🔎 观察
 
-- 研究重心正从封闭集精度转向数据受限、域偏移与开放世界条件下的可靠泛化。
-- 数据集与人类对齐基准并进，说明能力比较越来越依赖贴近真实需求的评测。
+- 三项工作共同指向跨模态检索从通用基准走向受限条件与真实场景适配。
+- 结构、关系和潜在知识受到持续关注，反映单纯依赖全局表征可能存在局限。
 
 ---
 
