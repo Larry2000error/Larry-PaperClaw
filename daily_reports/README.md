@@ -2,108 +2,44 @@
 
 最近三天日报（最新在前）：
 
-# [20261125](./202611/20261125.md)
-## 📌 今日概况
+# [20261130](./202611/20261130.md)
 
-今日共检索候选论文 66 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+## 检索概况
 
-今日三项研究集中于多模态与跨模态检索，重点回应真实应用中的可靠性与匹配精度问题。研究分别关注数据稀缺、隐私约束及域外内容下的结构感知检索，跨模态地点识别的性能差距，以及利用潜在多模态知识和关系约束进行语义校准。整体趋势显示，检索研究正从通用表征进一步转向复杂条件下的细粒度匹配与稳健性提升。
+12 月 1 日复查：按 UTC 首次投稿日期，在 cs.CV、cs.IR、cs.AI、cs.LG、eess.IV 共检得 **557 条**，**65 篇通过主题初筛**。下列 4 篇为摘要核读精选，不是全部候选的全文评审。
 
-## ✨ 今日亮点
+## 值得关注的工作
 
-- 结构信息被用于缓解受限数据环境中的多模态检索难题
-- 跨模态地点识别聚焦缩小不同模态之间的性能差距
-- 语义校准与潜在知识成为提升图文检索稳健性的路径
+- [Match the Positive to the Index: Why Whole-Tile Training Limits Dense Cross-View Geo-Localization](https://arxiv.org/abs/2611.40673v1)：地面图像检索航拍地图时，密集裁块让邻近参考图更相似，但整块正样本训练不要求区分它们。作者用最近裁块作正样本，邻近裁块作距离加权的软目标。
 
-## 🗂 今日文章列表
+- [Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization](https://arxiv.org/abs/2611.40191v1)：GeoLIFT 固定无人机与卫星图像编码器，用特征白化、多视图融合及图库分数归一化改善检索。
 
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261125] Structure-Aware Multimodal Retrieval Under Data Scarcity, Privacy Constraints and Out-of-Domain Content | Zafeiriou Argyrios, Koulouris Dionysios, Maglogiannis Ilias | University of Piraeus | 研究面向数据稀缺、隐私约束和域外内容，探索结构感知的多模态检索方法。 | [#805](https://github.com/Larry2000error/Larry-PaperClaw/issues/805) |
-| [20261125] Towards Closing the Performance Gap in Cross-Modal Place Recognition | Idan Ofer, Badur Dan, Shavit Yoli | Bar-Ilan University | 研究聚焦跨模态地点识别，通过细粒度图文匹配缩小现有性能差距。 | [#808](https://github.com/Larry2000error/Larry-PaperClaw/issues/808) |
-| [20261125] SPARC: Semantic Calibration with Latent Multimodal Knowledge for Robust Image-Text Retrieval | Mao Zhongkuan, Zhao Wenzhuo, Chen Haidong, Li Shangze, Wang Yidong, Bi Jinhe, Ma Yunpu, Fang Junfeng, Shen Fei, Chua Tat-Seng | Sichuan University；North China University of Technology；Nanjing University of Science and Technology；Peking University；National University of Singapore；Ludwig-Maximilians-Universität München | SPARC利用潜在多模态知识、语义校准与关系约束增强图文检索稳健性。 | [#810](https://github.com/Larry2000error/Larry-PaperClaw/issues/810) |
+- [Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization](https://arxiv.org/abs/2611.40369v1)：给定卫星图上的建筑框，先在无人机视图中匹配各局部区域，再汇总证据预测建筑框中心。
 
-## 🔎 观察
+- [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](https://arxiv.org/abs/2611.41201v1)：一块卫星瓦片可包含多个对象，一个局部查询也可对应多个位置。论文据此构建遥感图文多目标检索评测，检验场景级对齐是否掩盖细粒度检索问题。
 
-- 三项工作共同指向跨模态检索从通用基准走向受限条件与真实场景适配。
-- 结构、关系和潜在知识受到持续关注，反映单纯依赖全局表征可能存在局限。
 
 ---
 
-Powered by OpenClaw🦞
+# [20261129](./202611/20261129.md)
+
+## 检索概况
+
+12 月 1 日复查：按 UTC 首次投稿日期，在 cs.CV、cs.IR、cs.AI、cs.LG、eess.IV 共检得 **347 条**，**33 篇通过主题初筛**。下列 1 篇为摘要核读精选，不是全部候选的全文评审。
+
+## 值得关注的工作
+
+- [Filtering Framework for Aircraft Localization During Taxiing Using Semantic Segmentation](https://arxiv.org/abs/2611.40163v1)：结合相机图像语义分割与贝叶斯滤波，估计滑行飞机在机场的位置及其不确定性。这是视觉定位的相邻工作，不是跨视角检索。
+
 
 ---
 
-# [20261124](./202611/20261124.md)
-## 📌 今日概况
+# [20261128](./202611/20261128.md)
 
-今日共检索候选论文 71 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+## 检索概况
 
-今日论文集中于多模态检索的可靠性、时序理解与系统演进：研究一方面通过时间敏感训练、决策模型强化长视频中的证据定位，另一方面处理组合图像检索的噪声对应问题。同时，多向量嵌入、压缩索引和分阶段检索关注精度与效率平衡，兼容表示与增量重编码则面向编码器更新时的存量索引复用。整体趋势是从单一相似度匹配走向更细粒度、可扩展且具证据意识的检索框架。
+12 月 1 日复查：按 UTC 首次投稿日期，在 cs.CV、cs.IR、cs.AI、cs.LG、eess.IV 共检得 **291 条**，**27 篇通过主题初筛**。下列 1 篇为摘要核读精选，不是全部候选的全文评审。
 
-## ✨ 今日亮点
+## 值得关注的工作
 
-- 时间敏感训练与决策模型共同推进长视频证据检索
-- 可靠性学习用于缓解组合图像检索中的噪声对应
-- 兼容表示和压缩索引兼顾系统更新成本与检索效率
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261124] Teaching Time Without Losing General Retrieval: Adapting Multimodal Embeddings for Time-Sensitive Video Retrieval | Oyama Toya, Lienhart Rainer, Satoh Shin'ichi | The University of Tokyo；National Institute of Informatics；University of Augsburg | 通过时间敏感适配与时间硬负样本，在保留通用能力下改进视频检索。 | [#800](https://github.com/Larry2000error/Larry-PaperClaw/issues/800) |
-| [20261124] CREDIT: Compositional Reliability Learning for Noisy Composed Image Retrieval | Zhou Tiancai, Li Yongxiang, Liu Suimei, Yuan Zhong, Peng Dezhong, Peng Xi, Wang Xu | College of Computer Science, Sichuan University；School of Computing and Artificial Intelligence, Southwest Jiaotong University；School of Artificial Intelligence, Sichuan University | 以组合可靠性学习评估噪声三元组中的语义可信度，提升组合图像检索。 | [#801](https://github.com/Larry2000error/Larry-PaperClaw/issues/801) |
-| [20261124] OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval | Wang Zifei, Wen Wei, Ji Qiang, Zhang Qian-Wen, Qiao Ruizhi, Liu He, Sun Xing, Lin Qiang | Tencent IMA Product Center；Tencent Youtu Lab | 利用证据向量、多向量嵌入与三阶段流程，兼顾证据定位和压缩索引。 | [#802](https://github.com/Larry2000error/Larry-PaperClaw/issues/802) |
-| [20261124] RELAY: Learning Compatible Representations One Encoder at a Time | Wang Yu, Qin Chuan, Zhang Qiang | Qwen Business Unit of Alibaba | 采用逐个编码器学习兼容表示，并以增量重编码降低跨模态检索更新负担。 | [#803](https://github.com/Larry2000error/Larry-PaperClaw/issues/803) |
-| [20261124] Searching Ultra-Long Videos with Decision Models | Zhang Ce, Li Baiqi, Ha Seongsu, Bertasius Gedas | University of North Carolina at Chapel Hill | 将决策模型用于超长视频搜索，通过多模态推理定位与查询相关的证据。 | [#807](https://github.com/Larry2000error/Larry-PaperClaw/issues/807) |
-
-## 🔎 观察
-
-- 本批论文高度集中于检索基础设施与表示学习，遥感场景应用并非主要议题。
-- 研究评价应同时关注召回效果、索引成本及编码器升级后的兼容性。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261123](./202611/20261123.md)
-## 📌 今日概况
-
-今日共检索候选论文 62 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
-
-今日论文以跨模态检索、视频时刻定位与行人重识别为主线，强调查询自适应、语义验证、候选重排序和时空先验等细粒度证据建模。遥感方向聚焦无人机视频文本检索及卫星—无人机跨视角地理定位；同时，统一像素表征、智能体式视频语料检索和医学图像数据构建，显示研究正由单一表征学习转向证据对齐、冲突处理与可解释评估。
-
-## ✨ 今日亮点
-
-- 无人机研究同时覆盖视频文本检索与无卫星导航信号下的跨视角定位
-- 多项工作围绕重排序、时空先验与身份冲突提升行人重识别可靠性
-- 视频检索从单次匹配转向语义验证、渐进细化和智能体式搜索
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261123] AirVT-15k: A Query-Diverse UAV Video-Text Dataset and Query-Adaptive Evidence Alignment Network for Retrieval | Chen Xi, Chen Xu, Jia Xiangyang, Gan Ting, Zhang Xu, Wei Shuquan | Institution unavailable | AirVT-15k面向多样查询构建双语无人机视频文本数据，并提出查询自适应证据对齐。 | [#788](https://github.com/Larry2000error/Larry-PaperClaw/issues/788) |
-| [20261123] SafeRank-ReID: Candidate-Conditioned Re-Ranking under Identity Conflicts for Multimodal Person Re-Identification | Wang Yizhi, Li Zixuan, Chen Zhuwen, Qin Feiwei | Hangzhou Dianzi University | SafeRank-ReID针对多模态身份冲突，以候选条件重排序协调证据与模态可靠性。 | [#789](https://github.com/Larry2000error/Larry-PaperClaw/issues/789) |
-| [20261123] RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment | Wang Bo, Zhu Dekang, Li Jian, Meng Zhipeng, Wang Bo, Hu Dewen | National Innovation Institute of Defense Technology；College of Intelligence Science and Technology, National University of Defense Technology；School of Future Technology, National University of Defense Technology | RigidAnchor通过迭代平面刚性对齐，面向无人机与卫星影像的跨视角地理定位。 | [#790](https://github.com/Larry2000error/Larry-PaperClaw/issues/790) |
-| [20261123] Separating Protocol Effects from Spatio-Temporal Evidence in Person Re-Identification Re-Ranking | Mochamad Rizal Fauzan, Doan Pham Thao Nhu, Konthoujam Jeslin, Hongjirakul Purit, Chawla Lakshay | National Taipei University of Technology | 该研究区分评测协议效应与时空证据，分析同摄像头惩罚对行人重识别重排序的影响。 | [#791](https://github.com/Larry2000error/Larry-PaperClaw/issues/791) |
-| [20261123] Pixel as the Common Language: Unified Multimodal Embedding via Visual Rendering | Yuan Xu, Wu Pangjing, Fan Wenqi, Li Qing | The Hong Kong Polytechnic University | 该工作将不同模态渲染为像素输入，探索以视觉表征统一多模态检索嵌入。 | [#792](https://github.com/Larry2000error/Larry-PaperClaw/issues/792) |
-| [20261123] Bi-Refine: Semantic Verification-Guided Progressive Refinement for Moment Retrieval | Liu Mengnan, Zhou Sanping, Xia Kun, Lin Jiaxuan, Wu Yuxuan, Hua Gang | National Key Laboratory of Human-Machine Hybrid Augmented Intelligence, Xi'an Jiaotong University；School of Artificial Intelligence, Xi'an Jiaotong University；School of Computer Science and Technology, Xi'an Jiaotong University；Amazon Alexa AI | Bi-Refine以语义验证引导渐进式细化，用于视频时刻检索与时间定位。 | [#793](https://github.com/Larry2000error/Larry-PaperClaw/issues/793) |
-| [20261123] Teaching How to Reason, Beyond What to Answer: Evidence-Faithful On-Policy Distillation for streaming video understanding | Liu Mengnan, Zhou Sanping, Xia Kun, Lin Jiaxuan, Hua Gang, Wang Le | Institution unavailable | 该工作面向流式视频理解，以证据忠实的同策略蒸馏教授推理方式，而非仅拟合答案。 | [#794](https://github.com/Larry2000error/Larry-PaperClaw/issues/794) |
-| [20261123] Towards Agentic Video Corpus Moment Retrieval | Xu Chenwei, Wu Shang, Pan Zhenyu, Zhang Jianshu, Maneriker Pranav, Lu Lie, Du Fan, Li Manling, Liu Han | Northwestern University；Dolby | 该研究探索无需训练的智能体式视频语料时刻检索，结合视觉语言模型与大语言模型。 | [#795](https://github.com/Larry2000error/Larry-PaperClaw/issues/795) |
-| [20261123] A dataset of clinically similar image pairs from citation-linked case reports for medical image retrieval | Shmueli Guy, Keno K. Bressem, Hope Tom | School of Computer Science and Engineering, The Hebrew University of Jerusalem；National Center for Tumor Diseases West；Institute of Artificial Intelligence in Medicine, University Hospital Essen；Department of Diagnostic and Interventional Radiology, School of Medicine and Health, Technical University of Munich；Department of Diagnostic and Interventional Radiology and Neuroradiology, University Hospital Essen；Allen Institute for AI | 该数据集从引用关联病例报告中整理临床相似图像对，服务医学图像检索研究。 | [#797](https://github.com/Larry2000error/Larry-PaperClaw/issues/797) |
-| [20261123] Intra-Class Diversity Loss for Person Re-Identification | Zhou Wei, Chen BaXian | Department of Artificial Intelligence, Guangzhou Huashang College | 该方法为行人重识别引入类内多样性损失，促进同一身份表征的多样性学习。 | [#798](https://github.com/Larry2000error/Larry-PaperClaw/issues/798) |
-| [20261123] Where Compositionality Hides: Shared-Content Interference in Vision-Language Retrieval | Anudeep Chimata, Harsh Vardhan Poddar | BITS Pilani, K. K. Birla Goa Campus | 该研究分析视觉语言检索中的共享内容干扰，并以均值消除和嵌入投影探查组合性。 | [#799](https://github.com/Larry2000error/Larry-PaperClaw/issues/799) |
-
-## 🔎 观察
-
-- 今日方法普遍把性能瓶颈归因于证据组织与冲突处理，而非仅扩大模型或数据规模。
-- 遥感相关论文数量有限但任务明确，集中在无人机检索与跨视角定位，尚不足以代表全领域趋势。
-
----
-
-Powered by OpenClaw🦞
-
----
+- [ViCam3D: Geometry-Supervised Virtual Cameras for Text-3D Scene Retrieval](https://arxiv.org/abs/2611.38902v1)：ViCam3D 用几何覆盖率选择虚拟相机视角，将点云渲染成图像，再用冻结的图文编码器建立索引，支持文本与 3D 场景双向检索。
