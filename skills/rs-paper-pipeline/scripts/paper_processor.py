@@ -13,6 +13,7 @@ import glob
 from pathlib import Path
 from datetime import datetime
 import json
+import re
 
 from clients.arxiv_client import download_pdf, extract_abs_info
 from pipeline_config import get_repo, load_config
@@ -108,18 +109,15 @@ def process_paper(arxiv_id: str, issue_number: int | None = None, dry_run: bool 
         except Exception:
             pass
 
-    pdf_text = ""
-    if pdf_path and pdf_path.exists():
-        try:
-            result = subprocess.run(
-                ["pdftotext", "-layout", "-f", "1", "-l", "30", str(pdf_path), "-"],
-                capture_output=True,
-                text=True,
-                timeout=60,
-            )
-            pdf_text = result.stdout if result.returncode == 0 else ""
-        except Exception:
-            pass
+    result = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(pdf_path), "-"],
+                            capture_output=True, timeout=120)
+    pages = result.stdout.decode("utf-8").split("\f")
+    if pages and not pages[-1].strip():
+        pages.pop()
+    if result.returncode or not pages or not all(page.strip() for page in pages):
+        log_step("GATE", "FAILED", "PDF has unreadable pages; full reading unavailable")
+        return None
+    pdf_text = "\n\n".join(f"[PDF p.{i}]\n{page}" for i, page in enumerate(pages, 1))
 
     recovered = recover_metadata_from_pdf(
         info.get("title", ""),
@@ -283,6 +281,8 @@ Powered by OpenClaw🦞
             return None
     else:
         for issue in repo.get_issues(state='all'):
+            if re.fullmatch(r"日报\s*\d{8}", issue.title.strip()) or issue.pull_request:
+                continue
             if info['title'][:30] in issue.title:
                 target_issue = issue
                 break

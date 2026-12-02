@@ -94,6 +94,8 @@ def issue_has_valid_metadata(issue) -> bool:
 def load_existing_issue_map(repo) -> dict[str, object]:
     issue_map: dict[str, object] = {}
     for issue in repo.get_issues(state="all"):
+        if re.fullmatch(r"日报\s*\d{8}", issue.title.strip()) or issue.pull_request:
+            continue
         body = issue.body or ""
         match = re.search(r"arxiv\.org/abs/([^\)\s]+)", body)
         if not match:

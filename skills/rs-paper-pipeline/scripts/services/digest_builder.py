@@ -100,7 +100,7 @@ def build_digest_with_llm(date: str, papers: list, stats: dict | None = None) ->
         if isinstance(item, dict)
     }
 
-    overview_text = data.get("overview") or "今日论文总体呈现出遥感与AI交叉深化趋势。"
+    overview_text = data.get("overview") or "本期论文及其全文解读见下表。"
     candidate_count = (stats or {}).get("candidate_count")
     llm_selected_count = (stats or {}).get("llm_selected_count")
     included_count = len(items)
@@ -110,34 +110,35 @@ def build_digest_with_llm(date: str, papers: list, stats: dict | None = None) ->
     if llm_selected_count is None:
         llm_selected_count = included_count
 
-    overview_text = (
+    counts_text = (
         f"今日共检索候选论文 {candidate_count} 篇；"
         f"关键词+LLM 智能匹配遥感交叉论文 {llm_selected_count} 篇；"
-        f"最终纳入日报 {included_count} 篇。\n\n{overview_text}"
+        f"最终纳入日报 {included_count} 篇。"
     )
 
-    lines = [f"# 日报 {date}", "", "## 📌 今日概况", "", overview_text, ""]
+    return render_digest(date, items, counts_text=counts_text, overview=overview_text,
+                         highlights=data.get("highlights") or [p["title"] for p in items],
+                         summaries=[one_liners.get(i) or "详见单篇精读。" for i in range(1, included_count + 1)],
+                         observations=data.get("observations") or ["本期未生成额外的跨论文观察。"])
 
-    highlights = data.get("highlights") or []
-    if highlights:
-        lines += ["## ✨ 今日亮点", ""]
-        for highlight in highlights[:3]:
-            lines.append(f"- {highlight}")
-        lines.append("")
 
+def render_digest(date, items, *, counts_text, overview, highlights, summaries, observations):
+    """Canonical daily index; the linked paper issues own the full readings."""
+    if len(summaries) != len(items):
+        raise ValueError("Each paper needs one table summary")
+    def cell(value):
+        return " ".join(str(value).split()).replace("|", r"\|")
+
+    lines = [f"# 日报 {date}", "", "## 📌 今日概况", "", counts_text, "", overview,
+             "", "## ✨ 今日亮点", ""]
+    lines.extend(f"- {highlight}" for highlight in highlights[:3])
+    lines.append("")
     lines += ["## 🗂 今日文章列表", "", "| 标题 | 作者 | 单位 | 一句话概括 | Issue |", "|---|---|---|---|---|"]
-    for i, paper in enumerate(items, 1):
-        summary = one_liners.get(i) or (
-            f"聚焦{('、'.join(paper['labels'][:2]) if paper['labels'] else '遥感AI方法')}，给出可复现的模型与评测方案。"
-        )
+    for paper, summary in zip(items, summaries):
         lines.append(
-            f"| {paper['title']} | {paper['authors']} | {paper['institution']} | {summary} | [#{paper['issue']}]({paper['url']}) |"
+            f"| {cell(paper['title'])} | {cell(paper['authors'])} | {cell(paper['institution'])} | {cell(summary)} | [#{paper['issue']}]({paper['url']}) |"
         )
 
-    observations = data.get("observations") or [
-        "基础模型与遥感任务结合持续增强，评测与推理能力成为关键。",
-        "多数工作关注算法有效性与泛化，而非硬件实现。",
-    ]
     lines += ["", "## 🔎 观察", ""]
     for observation in observations[:2]:
         lines.append(f"- {observation}")
