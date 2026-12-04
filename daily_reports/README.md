@@ -5,28 +5,33 @@
 # [20261130](./202611/20261130.md)
 ## 📌 今日概况
 
-五个分类共检得 557 条记录；通过主题初筛 65 篇；最终纳入日报 4 篇。
+今日共检索候选论文 79 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
 
-四篇论文考察不同层级的匹配：地面图像与密集地图裁块、无人机与卫星描述子、跨视角建筑框，以及遥感局部文本与多幅影像。
+今日研究聚焦跨视角地理定位与多模态检索。前三项工作分别从密集训练样本匹配、免训练后处理和区域证据建模切入，反映定位研究正转向细粒度空间推理。同时，遥感视觉语言模型、城市概念学习及点云—图像融合持续拓展跨模态检索边界；通用嵌入模型与消费照片域差异研究，也为遥感模型的迁移和实际部署提供参考。
 
 ## ✨ 今日亮点
 
-- 密集索引改变了正样本应如何定义。
-- 固定编码器也可单独评估后处理的检索增益。
-- 建筑级定位与多目标检索都要求保留局部证据。
+- 跨视角地理定位连续出现三项研究，重点转向空间证据与推理流程。
+- 遥感视觉语言模型被用于零样本多重检索，凸显统一语义表示趋势。
+- 城市分析开始结合掩膜定位与概念获取，增强视觉语义的可解释性。
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261130] Match the Positive to the Index: Why Whole-Tile Training Limits Dense Cross-View Geo-Localization | Fabian Deuser, Tobias Hallmen, Jasmin Steinbrecher, Martin Werner, Norbert Oswald | University of the Bundeswehr Munich；University of Augsburg；Technical University of Munich | 地面图像检索航拍地图时，密集裁块让邻近参考图更相似，但整块正样本训练不要求区分它们。 | [#825](https://github.com/Larry2000error/Larry-PaperClaw/issues/825) |
-| [20261130] Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization | Yehong Jiang, Wilson Cao | Massachusetts Institute of Technology | GeoLIFT 固定无人机与卫星图像编码器，用特征白化、多视图融合及图库分数归一化改善检索。 | [#826](https://github.com/Larry2000error/Larry-PaperClaw/issues/826) |
-| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Jialang Liu, Tianfang Tong, Le Zhou, Yingmei Wei, Yanming Guo | National University of Defense Technology；Changsha University of Science and Technology；Shanghai Jiao Tong University | 给定卫星图上的建筑框，先在无人机视图中匹配各局部区域，再汇总证据预测建筑框中心。 | [#827](https://github.com/Larry2000error/Larry-PaperClaw/issues/827) |
-| [20261130] Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval | Roy Hachnochi, Bolous Jaber, Vered Silverman, Yotam Gigi, George Leifman, Tomer Shekel, Genady Beryozkin | Google Research；QualityAI（相关工作在 Google 完成） | 一块卫星瓦片可包含多个对象，一个局部查询也可对应多个位置。 | [#828](https://github.com/Larry2000error/Larry-PaperClaw/issues/828) |
+| [20261130] Match the Positive to the Index: Why Whole-Tile Training Limits Dense Cross-View Geo-Localization | Fabian Deuser, Tobias Hallmen, Jasmin Steinbrecher, Martin Werner, Norbert Oswald | University of the Bundeswehr Munich；University of Augsburg；Technical University of Munich | 分析整幅瓦片训练对密集跨视角地理定位的限制，强调正样本与空间索引匹配。 | [#825](https://github.com/Larry2000error/Larry-PaperClaw/issues/825) |
+| [20261130] Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization | Yehong Jiang, Wilson Cao | Massachusetts Institute of Technology | 面向跨视角地理定位提出免训练后处理思路，通过先诊断再校正优化定位结果。 | [#826](https://github.com/Larry2000error/Larry-PaperClaw/issues/826) |
+| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Jialang Liu, Tianfang Tong, Le Zhou, Yingmei Wei, Yanming Guo | National University of Defense Technology；Changsha University of Science and Technology；Shanghai Jiao Tong University | 在跨视角定位中先匹配区域证据再进行融合，以引入更明确的空间归纳偏置。 | [#827](https://github.com/Larry2000error/Larry-PaperClaw/issues/827) |
+| [20261130] Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval | Roy Hachnochi, Bolous Jaber, Vered Silverman, Yotam Gigi, George Leifman, Tomer Shekel, Genady Beryozkin | Google Research；QualityAI（相关工作在 Google 完成） | 探索遥感视觉语言模型的零样本多重检索能力，面向多种检索需求统一表示。 | [#828](https://github.com/Larry2000error/Larry-PaperClaw/issues/828) |
+| [20261130] CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis | Zhang Ruixuan, Zhang Juexiao, Liu Zerun, Ozbay Kaan, Feng Chen | New York University | 以掩膜定位为基础学习城市视觉概念，服务于细粒度城市图像理解与分析。 | [#830](https://github.com/Larry2000error/Larry-PaperClaw/issues/830) |
+| [20261130] The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders | Mohanty Reem | Glo AI Inc. (Bannabre) | 评估消费级照片带来的领域差异，分析其对零样本时尚图像检索准确率的影响。 | [#831](https://github.com/Larry2000error/Larry-PaperClaw/issues/831) |
+| [20261130] PIF-3D: Segmentation-Free Point-Image Fusion for Fine-Grained Text-to-3D Retrieval | Sinha Sankalp, Stricker Didier, Muhammad Zeshan Afzal | German Research Center for Artificial Intelligence (DFKI)；RPTU Kaiserslautern-Landau | 无需预先分割即可融合点云与图像信息，用于细粒度文本到三维对象检索。 | [#832](https://github.com/Larry2000error/Larry-PaperClaw/issues/832) |
+| [20261130] Clipstral: Image, Video, and Multilingual Text Embedder | Tomasini Umberto, Baldassarre Federico, Menneer Rupert, Futeral Matthieu, Josselin Somerville Roberts, André Matthieu, Thimonier Hugo, Cha Sean, Tep Kilian, Gottlob Emmanuel, Hodan Tomas, Vaze Sagar, Buhendwa Aaron, Bounhar Abdelaziz, Somani Abhijeet, Kabra Aditi, Valente Adrian, Petralia Adrien, Sadé Adrien, ..., Csákány Zsófia | Institution unavailable | 构建覆盖图像、视频和多语言文本的双编码嵌入模型，支持统一跨模态检索。 | [#833](https://github.com/Larry2000error/Larry-PaperClaw/issues/833) |
 
 ## 🔎 观察
 
-- 复现实验时应先明确匹配单位是瓦片、局部框还是一组地理位置，再比较排名指标。
+- 跨视角定位的关注点正从全局特征匹配转向区域对应、误差诊断和细粒度监督。
+- 遥感研究与通用多模态检索技术进一步交汇，但跨领域迁移仍需重视数据分布差异。
 
 ---
 
