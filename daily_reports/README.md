@@ -2,6 +2,39 @@
 
 最近三天日报（最新在前）：
 
+# [20261203](./202612/20261203.md)
+## 📌 今日概况
+
+今日共检索候选论文 55 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日论文集中于视觉定位、跨模态匹配与语义索引，研究对象覆盖地面照片、无人机斜视影像及合成全景。方法上，一类工作重新设计定位表征，以关键点地标或离散语义标识支撑识别；另一类工作利用二维地图、数字高程模型和视觉里程计处理姿态、视场角与连续地理定位。整体趋势是减少标定依赖，并增强复杂视角下的地图对齐与检索能力。
+
+## ✨ 今日亮点
+
+- 视觉重定位重新审视三维高斯地标，转向关键点表征。
+- SIREN以离散语义标识压缩实例身份，服务开放式识别。
+- 跨模态地图匹配覆盖相机姿态、视场角和无人机连续定位。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261203] KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization | Yang Wenlei, Mazzucchelli Alessio, Ricci Elisa, Costante Gabriele, Wang Yiming, Felicioni Simone | Politecnico di Milano；Fondazione Bruno Kessler；Universitat Politècnica de Catalunya；University of Trento；University of Perugia | KeyLoc以关键点而非三维高斯作为地标，面向视觉重定位与相机位姿估计。 | [#857](https://github.com/Larry2000error/Larry-PaperClaw/issues/857) |
+| [20261203] SIREN: Semantic Index for REcognition of aNything | Tong Haonan, Li Zeyu, Pan Zheng, Zhang Huayu | Amap | SIREN构建离散语义索引，通过语义身份压缩支持通用实例识别与视觉指代。 | [#858](https://github.com/Larry2000error/Larry-PaperClaw/issues/858) |
+| [20261203] Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas | Kubicka Martin, Cadik Martin, Polasek Tomas | Brno University of Technology, Faculty of Information Technology | Photo2Pano匹配照片与合成全景，无需标定地估计相机朝向和视场角。 | [#859](https://github.com/Larry2000error/Larry-PaperClaw/issues/859) |
+| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | Institution unavailable | ObliqueLoc结合单目视觉里程计与二维地图对齐，处理无人机斜视连续地理定位。 | [#860](https://github.com/Larry2000error/Larry-PaperClaw/issues/860) |
+
+## 🔎 观察
+
+- 四篇工作均围绕图像如何连接到可定位或可检索的空间参照展开，任务关联较强。
+- 合成全景、二维地图与高程模型成为外部参照，弱标定条件下的地图辅助定位受到关注。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261202](./202612/20261202.md)
 ## 📌 今日概况
 
@@ -74,43 +107,6 @@ Powered by OpenClaw🦞
 
 - 多篇工作把可信度纳入模型设计，说明检索与定位正由精度竞争转向可验证性竞争。
 - 记忆、概率和证据建模频繁出现，反映复杂开放场景下的稳健性已成为共同瓶颈。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261130](./202611/20261130.md)
-## 📌 今日概况
-
-今日共检索候选论文 79 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
-
-今日研究聚焦跨视角地理定位与多模态检索。前三项工作分别从密集训练样本匹配、免训练后处理和区域证据建模切入，反映定位研究正转向细粒度空间推理。同时，遥感视觉语言模型、城市概念学习及点云—图像融合持续拓展跨模态检索边界；通用嵌入模型与消费照片域差异研究，也为遥感模型的迁移和实际部署提供参考。
-
-## ✨ 今日亮点
-
-- 跨视角地理定位连续出现三项研究，重点转向空间证据与推理流程。
-- 遥感视觉语言模型被用于零样本多重检索，凸显统一语义表示趋势。
-- 城市分析开始结合掩膜定位与概念获取，增强视觉语义的可解释性。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261130] Match the Positive to the Index: Why Whole-Tile Training Limits Dense Cross-View Geo-Localization | Fabian Deuser, Tobias Hallmen, Jasmin Steinbrecher, Martin Werner, Norbert Oswald | University of the Bundeswehr Munich；University of Augsburg；Technical University of Munich | 分析整幅瓦片训练对密集跨视角地理定位的限制，强调正样本与空间索引匹配。 | [#825](https://github.com/Larry2000error/Larry-PaperClaw/issues/825) |
-| [20261130] Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization | Yehong Jiang, Wilson Cao | Massachusetts Institute of Technology | 面向跨视角地理定位提出免训练后处理思路，通过先诊断再校正优化定位结果。 | [#826](https://github.com/Larry2000error/Larry-PaperClaw/issues/826) |
-| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Jialang Liu, Tianfang Tong, Le Zhou, Yingmei Wei, Yanming Guo | National University of Defense Technology；Changsha University of Science and Technology；Shanghai Jiao Tong University | 在跨视角定位中先匹配区域证据再进行融合，以引入更明确的空间归纳偏置。 | [#827](https://github.com/Larry2000error/Larry-PaperClaw/issues/827) |
-| [20261130] Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval | Roy Hachnochi, Bolous Jaber, Vered Silverman, Yotam Gigi, George Leifman, Tomer Shekel, Genady Beryozkin | Google Research；QualityAI（相关工作在 Google 完成） | 探索遥感视觉语言模型的零样本多重检索能力，面向多种检索需求统一表示。 | [#828](https://github.com/Larry2000error/Larry-PaperClaw/issues/828) |
-| [20261130] CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis | Zhang Ruixuan, Zhang Juexiao, Liu Zerun, Ozbay Kaan, Feng Chen | New York University | 以掩膜定位为基础学习城市视觉概念，服务于细粒度城市图像理解与分析。 | [#830](https://github.com/Larry2000error/Larry-PaperClaw/issues/830) |
-| [20261130] The Photo Gap: How Much Retrieval Accuracy Consumer Photographs Cost Zero-Shot Fashion Encoders | Mohanty Reem | Glo AI Inc. (Bannabre) | 评估消费级照片带来的领域差异，分析其对零样本时尚图像检索准确率的影响。 | [#831](https://github.com/Larry2000error/Larry-PaperClaw/issues/831) |
-| [20261130] PIF-3D: Segmentation-Free Point-Image Fusion for Fine-Grained Text-to-3D Retrieval | Sinha Sankalp, Stricker Didier, Muhammad Zeshan Afzal | German Research Center for Artificial Intelligence (DFKI)；RPTU Kaiserslautern-Landau | 无需预先分割即可融合点云与图像信息，用于细粒度文本到三维对象检索。 | [#832](https://github.com/Larry2000error/Larry-PaperClaw/issues/832) |
-| [20261130] Clipstral: Image, Video, and Multilingual Text Embedder | Tomasini Umberto, Baldassarre Federico, Menneer Rupert, Futeral Matthieu, Josselin Somerville Roberts, André Matthieu, Thimonier Hugo, Cha Sean, Tep Kilian, Gottlob Emmanuel, Hodan Tomas, Vaze Sagar, Buhendwa Aaron, Bounhar Abdelaziz, Somani Abhijeet, Kabra Aditi, Valente Adrian, Petralia Adrien, Sadé Adrien, ..., Csákány Zsófia | Institution unavailable | 构建覆盖图像、视频和多语言文本的双编码嵌入模型，支持统一跨模态检索。 | [#833](https://github.com/Larry2000error/Larry-PaperClaw/issues/833) |
-
-## 🔎 观察
-
-- 跨视角定位的关注点正从全局特征匹配转向区域对应、误差诊断和细粒度监督。
-- 遥感研究与通用多模态检索技术进一步交汇，但跨领域迁移仍需重视数据分布差异。
 
 ---
 
