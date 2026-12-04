@@ -2,6 +2,46 @@
 
 最近三天日报（最新在前）：
 
+# [20261202](./202612/20261202.md)
+## 📌 今日概况
+
+今日共检索候选论文 73 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
+
+今日论文以多模态检索为主线，覆盖图文匹配、组合图像检索、视频时刻定位与跨物种重识别。研究重点集中于表示校准、语义补充、否定建模、条件控制和长文本理解，同时反思测试时推理的真实增益。遥感方向则检验行星尺度地球观测搜索与时空推理能力，显示大规模卫星档案检索正成为新的评测场景。
+
+## ✨ 今日亮点
+
+- 多篇工作围绕检索校准与语义补足，改善查询和候选库的匹配平衡。
+- 组合图像检索扩展到条件控制、长文本修改和冻结模型适配。
+- 行星尺度地球观测搜索受到关注，重点考察地理与时空推理。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261202] The Illusion of Test-Time Reasoning in Multimodal Retrieval | Zhang Jianrui, Anirudh Sundara Rajan, Han Brandon, Lee Soochahn, Ganguly Sukanta, Yong Jae Lee | University of Wisconsin–Madison；Kookmin University；NetApp, Inc. | 研究质疑多模态检索中测试时推理的表面增益，并关注嵌入中心化影响。 | [#845](https://github.com/Larry2000error/Larry-PaperClaw/issues/845) |
+| [20261202] Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching | Dong Guangyuan, Su Xuanbo, Luo Yufei, Jing Haodong, Lin Jiaye, Hou Yuchao, Zhang Rongchao, Liu Jiaxin, Fang Jiayu, Zeng Yangchen, Lin Xiaojian, Chen Shuang, Tian Zhen, Luo Jiachen | Institution unavailable | 提出闭环语义补充思路，针对图文匹配中的语义覆盖不均衡进行再平衡。 | [#846](https://github.com/Larry2000error/Larry-PaperClaw/issues/846) |
+| [20261202] NegSplit: Learning to Match and Exclude for Negation-Aware Image-Text Matching | Bujak Kacper, Piętak Kamil, Żurek Dominik, Faber Kamil | Faculty of Computer Science, AGH University of Krakow | 通过同时学习匹配与排除关系，使图文模型更好理解否定表达。 | [#847](https://github.com/Larry2000error/Larry-PaperClaw/issues/847) |
+| [20261202] GeoSeek: Are We Ready for Planetary-Scale Earth Observation? | Stefan Maria Ailuro, Markov Mario, Verma Aman, Luc Van Gool, Danda Pani Paudel | INSAIT, Sofia University “St. Kliment Ohridski”；Indian Institute of Technology Bombay | 面向行星尺度地球观测搜索，评估卫星档案中的地理与时空推理能力。 | [#848](https://github.com/Larry2000error/Larry-PaperClaw/issues/848) |
+| [20261202] Human-centric Content-based Image Retrieval for the Visual Arts | Nadisic Nicolas, Coudyzer Eva, Pizurica Aleksandra | GAIM, Department of Telecommunications and Information Processing, Ghent University；Royal Institute for Cultural Heritage (KIK-IRPA) | 面向视觉艺术内容检索，引入以人为中心的视角与自监督视觉表示。 | [#849](https://github.com/Larry2000error/Larry-PaperClaw/issues/849) |
+| [20261202] Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval | Li Jiaxuan, Dong Shijie, Liu Yao, Jin Zixiang, Xue Yuewei, Li Weicong, Liu Qiao | University of Electronic Science and Technology of China；Waseda University；Dalian University of Technology | 在冻结组合图像检索中，分别校准动态查询与静态候选库的表示。 | [#850](https://github.com/Larry2000error/Larry-PaperClaw/issues/850) |
+| [20261202] PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval | Wang Kun, Wong Yongkang, Li Zongyao, Yamazaki Satoshi, Liu Jianquan, Kankanhalli Mohan | National University of Singapore；NEC Corporation | 利用文本模拟提供特权信息，辅助视频片段检索与时间定位学习。 | [#851](https://github.com/Larry2000error/Larry-PaperClaw/issues/851) |
+| [20261202] Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking | Galanopoulos Damianos, Goulas Andreas, Mezaris Vasileios | Information Technologies Institute (ITI), Centre of Research and Technology Hellas (CERTH)；Queen Mary University of London | 以多模态基础模型构建检索重排流程，为新闻文章推荐匹配图片。 | [#852](https://github.com/Larry2000error/Larry-PaperClaw/issues/852) |
+| [20261202] CtrlCIR: Condition-Controlled Composed Image Retrieval | Jang Junyeong, Shin Chaeyoung, Byeon Sangho, Lee Seongwon | Kookmin University | 通过条件控制组合图像检索，增强图像文本查询的细粒度可控性。 | [#853](https://github.com/Larry2000error/Larry-PaperClaw/issues/853) |
+| [20261202] Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts | Jang Junyeong, Lee Seongwon | School of Electrical Engineering, Kookmin University | 研究长篇修改文本下的组合图像检索，并关注渐进文本累积与难负样本。 | [#854](https://github.com/Larry2000error/Larry-PaperClaw/issues/854) |
+| [20261202] OpenAnimals: On the Transferability of Visual Re-Identification from Humans to Animals | Hou Saihui, Guo Qiannan, Li Zeyu, Du Jiabao, Huang Yongzhen | Institution unavailable | 探讨人类重识别能力向动物场景迁移，关注跨物种视觉识别的可迁移性。 | [#855](https://github.com/Larry2000error/Larry-PaperClaw/issues/855) |
+
+## 🔎 观察
+
+- 检索研究正由统一相似度学习转向对查询、候选和语义缺口的结构化处理。
+- 遥感论文数量虽少，但行星尺度搜索表明评测正走向真实的大档案场景。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261201](./202612/20261201.md)
 ## 📌 今日概况
 
@@ -71,36 +111,6 @@ Powered by OpenClaw🦞
 
 - 跨视角定位的关注点正从全局特征匹配转向区域对应、误差诊断和细粒度监督。
 - 遥感研究与通用多模态检索技术进一步交汇，但跨领域迁移仍需重视数据分布差异。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261129](./202611/20261129.md)
-## 📌 今日概况
-
-今日共检索候选论文 34 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
-
-今日候选研究聚焦多模态检索增强生成系统的安全风险，核心议题是仅通过图像实施检索投毒，并以保真度感知方式设计对抗扰动。论文关注向知识库注入受污染图像后，可能干扰后续检索与生成链路的问题，体现出多模态RAG安全研究正从文本侧威胁扩展到视觉侧，同时开始重视攻击效果与图像表观质量之间的平衡。
-
-## ✨ 今日亮点
-
-- 提出面向多模态RAG的纯图像检索投毒问题
-- 以保真度感知设计协调扰动效果与图像质量
-- 关注知识库污染对检索及下游生成链路的影响
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261129] FAIRP: Fidelity-Aware Image-Only Retrieval Poisoning in Multimodal RAG | Ju Shuo, Chen Huashan, Li Haotang, Peng Kebin, Liu Feng, He Sen, Xu Han | Institute of Information Engineering；University of the Chinese Academy of Sciences；University of Arizona；East Carolina University | FAIRP研究多模态RAG中的纯图像检索投毒，并强调攻击效果与视觉保真度的协调。 | [#829](https://github.com/Larry2000error/Larry-PaperClaw/issues/829) |
-
-## 🔎 观察
-
-- 视觉知识库正成为多模态RAG新的攻击入口，防护范围需超越文本内容审查。
-- 保真度被纳入攻击设计，说明低可见扰动可能成为多模态系统安全评估的重要方向。
 
 ---
 
