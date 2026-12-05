@@ -7,27 +7,27 @@
 
 今日共检索候选论文 55 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
 
-今日论文集中于视觉定位、跨模态匹配与语义索引，研究对象覆盖地面照片、无人机斜视影像及合成全景。方法上，一类工作重新设计定位表征，以关键点地标或离散语义标识支撑识别；另一类工作利用二维地图、数字高程模型和视觉里程计处理姿态、视场角与连续地理定位。整体趋势是减少标定依赖，并增强复杂视角下的地图对齐与检索能力。
+今日论文集中在视觉定位与语义识别，覆盖关键点地标重定位、离散语义索引、照片与合成全景匹配，以及无人机斜视地理定位。整体趋势是减少对传统标定或复杂三维表示的依赖，转向更紧凑的语义表征、跨模态匹配与二维地图对齐，以提升开放场景中的定位和识别能力。
 
 ## ✨ 今日亮点
 
-- 视觉重定位重新审视三维高斯地标，转向关键点表征。
-- SIREN以离散语义标识压缩实例身份，服务开放式识别。
-- 跨模态地图匹配覆盖相机姿态、视场角和无人机连续定位。
+- KeyLoc以关键点而非高斯作为地标，探索视觉重定位的新表示路径
+- SIREN通过离散令牌压缩构建语义索引，面向通用实例识别
+- Photo2Pano与ObliqueLoc分别推进免标定相机估计和斜视无人机定位
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261203] KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization | Yang Wenlei, Mazzucchelli Alessio, Ricci Elisa, Costante Gabriele, Wang Yiming, Felicioni Simone | Politecnico di Milano；Fondazione Bruno Kessler；Universitat Politècnica de Catalunya；University of Trento；University of Perugia | KeyLoc以关键点而非三维高斯作为地标，面向视觉重定位与相机位姿估计。 | [#857](https://github.com/Larry2000error/Larry-PaperClaw/issues/857) |
-| [20261203] SIREN: Semantic Index for REcognition of aNything | Tong Haonan, Li Zeyu, Pan Zheng, Zhang Huayu | Amap | SIREN构建离散语义索引，通过语义身份压缩支持通用实例识别与视觉指代。 | [#858](https://github.com/Larry2000error/Larry-PaperClaw/issues/858) |
-| [20261203] Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas | Kubicka Martin, Cadik Martin, Polasek Tomas | Brno University of Technology, Faculty of Information Technology | Photo2Pano匹配照片与合成全景，无需标定地估计相机朝向和视场角。 | [#859](https://github.com/Larry2000error/Larry-PaperClaw/issues/859) |
-| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | Institution unavailable | ObliqueLoc结合单目视觉里程计与二维地图对齐，处理无人机斜视连续地理定位。 | [#860](https://github.com/Larry2000error/Larry-PaperClaw/issues/860) |
+| [20261203] KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization | Yang Wenlei, Mazzucchelli Alessio, Ricci Elisa, Costante Gabriele, Wang Yiming, Felicioni Simone | Politecnico di Milano；Fondazione Bruno Kessler；Universitat Politècnica de Catalunya；University of Trento；University of Perugia | KeyLoc以关键点地标替代高斯表示，用于特征匹配与相机位姿驱动的视觉重定位。 | [#857](https://github.com/Larry2000error/Larry-PaperClaw/issues/857) |
+| [20261203] SIREN: Semantic Index for REcognition of aNything | Tong Haonan, Li Zeyu, Pan Zheng, Zhang Huayu | Amap | SIREN面向广泛对象识别，以离散令牌压缩和语义身份构建可检索的语义索引。 | [#858](https://github.com/Larry2000error/Larry-PaperClaw/issues/858) |
+| [20261203] Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas | Kubicka Martin, Cadik Martin, Polasek Tomas | Brno University of Technology, Faculty of Information Technology | Photo2Pano将照片与合成全景进行跨模态匹配，同时估计相机朝向和视场角。 | [#859](https://github.com/Larry2000error/Larry-PaperClaw/issues/859) |
+| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | Institution unavailable | ObliqueLoc结合单目视觉里程计与地图对齐，面向连续斜视无人机地理定位。 | [#860](https://github.com/Larry2000error/Larry-PaperClaw/issues/860) |
 
 ## 🔎 观察
 
-- 四篇工作均围绕图像如何连接到可定位或可检索的空间参照展开，任务关联较强。
-- 合成全景、二维地图与高程模型成为外部参照，弱标定条件下的地图辅助定位受到关注。
+- 四篇工作中三篇直接涉及空间定位，显示定位仍是遥感与具身视觉交叉的重要议题。
+- 多项研究借助合成全景、二维地图或离散索引作为中间表征，反映紧凑先验正受重视。
 
 ---
 
