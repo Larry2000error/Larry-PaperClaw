@@ -2,6 +2,37 @@
 
 最近三天日报（最新在前）：
 
+# [20261205](./202612/20261205.md)
+## 📌 今日概况
+
+今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+今日两项工作均聚焦多模态图像检索，但切入点不同：一项面向组合图像检索，通过“解绑定—编辑—重绑定”思路处理细粒度组件与自适应编辑；另一项关注多模态检索增强生成中的长尾图像搜索，以查询感知嵌入改善弱关键词查询与检索公平性。整体趋势显示，研究正从统一表征转向更细粒度、查询条件化且兼顾长尾分布的检索机制。
+
+## ✨ 今日亮点
+
+- 组合图像检索开始强调组件解耦与自适应编辑能力。
+- 查询感知嵌入成为改善长尾图像搜索的重要方向。
+- 检索研究同时关注细粒度匹配、弱查询和公平性。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261205] Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval | Lou Xuhang, Li Jun, Tang Haomiao, Xia Shu-Tao, Wang Jinpeng | Tsinghua Shenzhen International Graduate School, Tsinghua University；Peng Cheng Laboratory；Harbin Institute of Technology, Shenzhen；Tencent Inc. | 该研究以解绑定、编辑和重绑定流程探索组合图像检索中的细粒度自适应编辑。 | [#869](https://github.com/Larry2000error/Larry-PaperClaw/issues/869) |
+| [20261205] LongShot: Query-Aware Embedding Spaces for Long-Tailed Image Search in Multimodal Retrieval-Augmented Generation | Serna-Aguilera Manuel, Truong Thanh-Dat, Irungu Mercy, Hudson Neal Trice, Dobbs Page, Luu Khoa | Department of Electrical Engineering and Computer Science, University of Arkansas；Fay W. Boozman College of Public Health, University of Arkansas for Medical Sciences；CVIU Lab, University of Arkansas | LongShot面向多模态检索增强生成，以查询感知嵌入处理长尾图像与弱关键词查询。 | [#870](https://github.com/Larry2000error/Larry-PaperClaw/issues/870) |
+
+## 🔎 观察
+
+- 两项工作均在突破固定全局表征，转向由组件或查询动态调节检索空间。
+- 长尾与公平性被纳入检索设计，反映研究目标正从平均性能扩展至困难样本。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261204](./202612/20261204.md)
 ## 📌 今日概况
 
@@ -62,46 +93,6 @@ Powered by OpenClaw🦞
 
 - 多篇工作弱化传统标定或三维场景表示依赖，转向更轻量的定位中间表示。
 - 地理定位同时依赖跨模态匹配与地图先验，几何一致性仍是共同核心。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261202](./202612/20261202.md)
-## 📌 今日概况
-
-今日共检索候选论文 73 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
-
-今日研究集中于多模态检索的可靠性、可控性与复杂语义建模。多篇工作围绕图文匹配中的语义覆盖失衡、否定表达、长文本修改和条件控制展开，并探索冻结模型的校准策略。视频方向关注时刻定位与测试时推理有效性；遥感研究则将检索尺度扩展至行星级地球观测档案，强调地理空间推理和时空分析能力。
-
-## ✨ 今日亮点
-
-- 多项图文检索工作转向否定、长文本与条件控制等细粒度语义。
-- GeoSeek聚焦行星尺度地球观测搜索，连接卫星档案与时空推理。
-- 测试时推理与冻结模型校准受到审视，检索增益来源更受关注。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261202] The Illusion of Test-Time Reasoning in Multimodal Retrieval | Zhang Jianrui, Anirudh Sundara Rajan, Han Brandon, Lee Soochahn, Ganguly Sukanta, Yong Jae Lee | University of Wisconsin–Madison；Kookmin University；NetApp, Inc. | 该研究审视多模态与视频检索中的测试时推理，并关注嵌入中心化的作用。 | [#845](https://github.com/Larry2000error/Larry-PaperClaw/issues/845) |
-| [20261202] Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching | Dong Guangyuan, Su Xuanbo, Luo Yufei, Jing Haodong, Lin Jiaye, Hou Yuchao, Zhang Rongchao, Liu Jiaxin, Fang Jiayu, Zeng Yangchen, Lin Xiaojian, Chen Shuang, Tian Zhen, Luo Jiachen | Institution unavailable | 该工作以闭环语义补充缓解图文匹配的覆盖失衡，并引入覆盖平衡估计。 | [#846](https://github.com/Larry2000error/Larry-PaperClaw/issues/846) |
-| [20261202] NegSplit: Learning to Match and Exclude for Negation-Aware Image-Text Matching | Bujak Kacper, Piętak Kamil, Żurek Dominik, Faber Kamil | Faculty of Computer Science, AGH University of Krakow | NegSplit通过同时学习匹配与排除，增强模型对图文否定语义的识别能力。 | [#847](https://github.com/Larry2000error/Larry-PaperClaw/issues/847) |
-| [20261202] GeoSeek: Are We Ready for Planetary-Scale Earth Observation? | Stefan Maria Ailuro, Markov Mario, Verma Aman, Luc Van Gool, Danda Pani Paudel | INSAIT, Sofia University “St. Kliment Ohridski”；Indian Institute of Technology Bombay | GeoSeek面向行星尺度地球观测搜索，考察地理空间推理与时空分析能力。 | [#848](https://github.com/Larry2000error/Larry-PaperClaw/issues/848) |
-| [20261202] Human-centric Content-based Image Retrieval for the Visual Arts | Nadisic Nicolas, Coudyzer Eva, Pizurica Aleksandra | GAIM, Department of Telecommunications and Information Processing, Ghent University；Royal Institute for Cultural Heritage (KIK-IRPA) | 该研究以人为中心探索视觉艺术内容检索，结合视觉Transformer与自监督学习。 | [#849](https://github.com/Larry2000error/Larry-PaperClaw/issues/849) |
-| [20261202] Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval | Li Jiaxuan, Dong Shijie, Liu Yao, Jin Zixiang, Xue Yuewei, Li Weicong, Liu Qiao | University of Electronic Science and Technology of China；Waseda University；Dalian University of Technology | 该方法面向冻结式组合图像检索，分别校准查询侧与静态图库以改善排序。 | [#850](https://github.com/Larry2000error/Larry-PaperClaw/issues/850) |
-| [20261202] PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval | Wang Kun, Wong Yongkang, Li Zongyao, Yamazaki Satoshi, Liu Jianquan, Kankanhalli Mohan | National University of Singapore；NEC Corporation | PILOT利用文本模拟中的特权信息，服务于视频时刻检索和时间定位。 | [#851](https://github.com/Larry2000error/Larry-PaperClaw/issues/851) |
-| [20261202] Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking | Galanopoulos Damianos, Goulas Andreas, Mezaris Vasileios | Information Technologies Institute (ITI), Centre of Research and Technology Hellas (CERTH)；Queen Mary University of London | 该工作以多模态基础模型构建检索重排流程，为新闻文章推荐跨模态图像。 | [#852](https://github.com/Larry2000error/Larry-PaperClaw/issues/852) |
-| [20261202] CtrlCIR: Condition-Controlled Composed Image Retrieval | Jang Junyeong, Shin Chaeyoung, Byeon Sangho, Lee Seongwon | Kookmin University | CtrlCIR通过条件控制处理图文组合查询，面向更细粒度的组合图像检索。 | [#853](https://github.com/Larry2000error/Larry-PaperClaw/issues/853) |
-| [20261202] Beyond Single Sentences: Composed Image Retrieval with Long-Form Modification Texts | Jang Junyeong, Lee Seongwon | School of Electrical Engineering, Kookmin University | 该研究将组合图像检索扩展至长篇修改文本，并引入渐进累积与困难负样本。 | [#854](https://github.com/Larry2000error/Larry-PaperClaw/issues/854) |
-| [20261202] OpenAnimals: On the Transferability of Visual Re-Identification from Humans to Animals | Hou Saihui, Guo Qiannan, Li Zeyu, Du Jiabao, Huang Yongzhen | Institution unavailable | OpenAnimals研究视觉重识别从人类向动物迁移，关注跨物种识别的可迁移性。 | [#855](https://github.com/Larry2000error/Larry-PaperClaw/issues/855) |
-
-## 🔎 观察
-
-- 检索研究正从整体相似度走向语义缺失、否定和条件约束等可诊断问题。
-- 遥感议题虽仅一篇，但行星级搜索显示评测正在向真实海量档案延伸。
 
 ---
 
