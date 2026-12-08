@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261204](./202612/20261204.md)
+## 📌 今日概况
+
+今日共检索候选论文 49 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+今日论文集中于跨模态检索与表征优化，覆盖文本到行人图像、无人机视角地理定位、脑信号到图像、视觉文档及文本视频检索。研究共同关注复杂条件下的匹配可靠性，包括长期时间漂移、跨受试者泛化、页面与词元粒度衔接，以及仅部分内容相关时的特征保留。整体趋势是从单一全局相似度转向身份、结构、时间和局部相关性驱动的细粒度重排序与特征精炼。
+
+## ✨ 今日亮点
+
+- 无人机地理定位开始正面处理长期时间漂移与历史影像差异
+- 视觉文档检索以结构化页面块连接页面级与词元级表征
+- 跨模态检索从全局匹配转向身份、局部与时序信息精炼
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261204] Vision-Language Identity Reranking for Text-to-Image Person Retrieval | Ni Jiayi, Wang Zac, Yang Cheng-Yen, Biswas Sujit, Liu Zheng, Prabhu Roopa | NVIDIA | 该研究利用视觉语言身份重排序，改进文本到行人图像检索中的身份关联。 | [#863](https://github.com/Larry2000error/Larry-PaperClaw/issues/863) |
+| [20261204] Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift | Liu Tao, Pang Youwei, Zuo Jiaming, Ren Kan, Zhao Xiaoqi | School of Electronic and Optical Engineering, Nanjing University of Science and Technology；College of Computing and Data Science, Nanyang Technological University；X3000 Inspection Co., Ltd | 该研究重新审视长期时间漂移下的无人机地理定位，关注多时相及历史卫星影像。 | [#864](https://github.com/Larry2000error/Larry-PaperClaw/issues/864) |
+| [20261204] Zero-Shot Brain-to-Image Retrieval | Riccardi Ester, Liberatori Benedetta, Dall'Asen Nicola, Lamouroux Alix, Bottini Roberto, Rota Paolo | University of Trento；SB Intuitions | 该研究探索功能磁共振信号到图像的零样本检索，重点面向跨受试者泛化。 | [#865](https://github.com/Larry2000error/Larry-PaperClaw/issues/865) |
+| [20261204] ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks | Li Zeliang, Xing Xiaofen, Guo Kailing, Tang JinChen, Xu Xiangmin | South China University of Technology；Foshan University | 该研究以结构化页面块衔接页面级和词元级视觉文档检索，并采用块级多向量表征。 | [#866](https://github.com/Larry2000error/Larry-PaperClaw/issues/866) |
+| [20261204] PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval | Lv Qihao, Gao Mingyang, Gao Zhi, Wu Wei, Fan Xiaomeng, Wu Yuwei, Jia Yunde | Beijing Key Laboratory of Intelligent Information Technology；School of Computer Science & Technology, Beijing Institute of Technology；Guangdong Laboratory of Machine Perception and Intelligent Computing, Shenzhen MSU-BIT University | 该研究面向部分相关的视频文本检索，通过保留感知的特征精炼强化时序匹配。 | [#867](https://github.com/Larry2000error/Larry-PaperClaw/issues/867) |
+
+## 🔎 观察
+
+- 检索任务正在细分相似度来源，身份、结构和时间因素被显式纳入匹配过程。
+- 长期漂移与跨主体差异成为泛化压力测试，显示研究重心正移向真实场景鲁棒性。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261203](./202612/20261203.md)
 ## 📌 今日概况
 
@@ -68,45 +102,6 @@ Powered by OpenClaw🦞
 
 - 检索研究正从整体相似度走向语义缺失、否定和条件约束等可诊断问题。
 - 遥感议题虽仅一篇，但行星级搜索显示评测正在向真实海量档案延伸。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261201](./202612/20261201.md)
-## 📌 今日概况
-
-今日共检索候选论文 72 篇；关键词+LLM 智能匹配遥感交叉论文 10 篇；最终纳入日报 10 篇。
-
-今日论文集中于“检索—定位—记忆”链条：多模态与多语言表征、跨视角地理定位、视觉查询定位和局部特征增强持续推进；同时，不确定性估计、概率建模、证据门控与查询验证被用于提升复杂场景下的可靠性。应用从车辆重识别延伸至神经影像和体育视频，显示基础模型正向领域适配、受限记忆与可验证推理方向深化。
-
-## ✨ 今日亮点
-
-- 跨视角定位引入概率动机与不确定性建模，可靠性成为核心议题。
-- 多模态检索从通用嵌入扩展到病灶、车辆与体育等领域任务。
-- 受限视觉记忆、查询验证和证据门控共同指向更稳健的在线推理。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261201] Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval | Babakhin Yauhen, Cai Jiarui, Ak Ronay, Moreira Gabriel, Raman Vinay, Holworthy Oliver, Osmulski Radek, Liu Bo, Oldridge Even | NVIDIA | NVIDIA发布开放式多模态、多语言嵌入与重排模型，面向视觉文档等检索任务。 | [#834](https://github.com/Larry2000error/Larry-PaperClaw/issues/834) |
-| [20261201] Rethinking Cross-View Geo-Localization: A Probabilistic Motivation | Lyu Zonglin, Zhang Xiaohan, Zhang Yancheng, Sun Guangyu, Wshah Safwan, Chen Chen | University of Central Florida；University of Vermont | 论文以概率视角重新审视跨视角地理定位，并聚焦外观变化下的对比学习。 | [#835](https://github.com/Larry2000error/Larry-PaperClaw/issues/835) |
-| [20261201] Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging | Lécluse Simon, Maillard Matthis, Estienne Théo, Gori Pietro, Bloch Isabelle | Deemea；Télécom Paris；Sorbonne Université | 研究探索基础模型在三维脑部影像检索中的适配，以增强对病灶内容的感知。 | [#836](https://github.com/Larry2000error/Larry-PaperClaw/issues/836) |
-| [20261201] Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning | Li Zhenyu, Dong Shuhan, Xu Ruotong, Qiao Jinwei | Institution unavailable | 工作构建带认知门控的时序拓扑视觉记忆，服务物理世界多模态推理。 | [#838](https://github.com/Larry2000error/Larry-PaperClaw/issues/838) |
-| [20261201] Focus then Discriminate: Discrepancy-Guided Visual Refinement for Multi-modal Vehicle Re-Identification | Peng Changwei, Ding Tong, Huo Guangyu, Li Yongxiang, Wang Xu, Sun Yuan, Su Chao | School of Software, Sichuan University；Beijing Key Laboratory of Multimodal Cognitive Computing and Intelligent Software Technology, Beijing Institute of Artificial Intelligence, School of Artificial Intelligence, Beijing University of Technology；School of Computing and Artificial Intelligence, Southwest Jiaotong University；School of Computer Science, Sichuan University；National Key Laboratory of Fundamental Algorithms and Models for Engineering Simulation, Sichuan University | 方法利用差异引导的视觉细化与前景定位，改进多模态车辆重识别表征。 | [#839](https://github.com/Larry2000error/Larry-PaperClaw/issues/839) |
-| [20261201] USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting | Thanh Nguyen Canh, HoangVan Xiem, Nak Young Chong | Institution unavailable | USGLoc将不确定性估计融入三维证据语义高斯泼溅，用于视觉定位。 | [#840](https://github.com/Larry2000error/Larry-PaperClaw/issues/840) |
-| [20261201] GoldToken: Routine-Level Assessment and Gold-Exemplar Retrieval in Trampoline Gymnastics | Ahmedt-Aristizabal David, Mohammad Ali Armin, Khamis Abdelwahed, Lebrat Leo, Fookes Clinton, Denman Simon, Petersson Lars | CSIRO；Queensland University of Technology | GoldToken面向蹦床动作开展整套表现评估，并检索可供参照的优质范例。 | [#841](https://github.com/Larry2000error/Larry-PaperClaw/issues/841) |
-| [20261201] RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory | Rastogi Sparsh, Nguyen Toan, Panigrahy Chinmaya, Bedi Jatin, Flora D. Salim | University of New South Wales；Thapar Institute of Engineering and Technology | RETAIN以有界对象级记忆支持第一视角视频中的在线视觉查询定位。 | [#842](https://github.com/Larry2000error/Larry-PaperClaw/issues/842) |
-| [20261201] VERVE: Verified Visual Search | Xiao Rui, Huang Yiran, Alaniz Stephan, Akata Zeynep | Technical University of Munich；Munich Center for Machine Learning (MCML)；Helmholtz Munich；LTCI, Télécom Paris, Institut Polytechnique de Paris | VERVE通过查询验证开展高分辨率视觉搜索，目标是缓解视觉问答幻觉。 | [#843](https://github.com/Larry2000error/Larry-PaperClaw/issues/843) |
-| [20261201] Booster++: Structured Context Learning for Local Descriptor Enhancement | Lin Wenhao, Guo Cong, Wu Yu, Ren Kan | Jiangsu Key Laboratory of Visual Sensing and Intelligent Perception；State Key Laboratory of Extreme Environment Optoelectronic Dynamic Measurement Technology and Instrument；Nanjing University of Science and Technology | Booster++以结构化上下文学习增强局部描述子，面向特征匹配与几何视觉。 | [#862](https://github.com/Larry2000error/Larry-PaperClaw/issues/862) |
-
-## 🔎 观察
-
-- 多篇工作不再只追求匹配精度，而是显式处理不确定性、幻觉与感知混淆。
-- 研究任务虽跨越多类场景，但共同依赖更强检索表征、上下文聚合和记忆管理。
 
 ---
 
