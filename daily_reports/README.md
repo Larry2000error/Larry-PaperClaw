@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261208](./202612/20261208.md)
+## 📌 今日概况
+
+今日共检索候选论文 48 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
+
+今日研究聚焦跨模态检索、时空定位与目标重识别，强调复杂场景中的语义对齐和空间时间推理。多项工作通过对比特征、显著点监督、双编码器及文本图像合成提升定位或检索能力；合成到真实迁移也被用于降低动物标识数据采集成本。同时，面向城市活动理解、自动驾驶、畜牧跟踪和农林监测的新基准与多模态数据集，显示研究正进一步走向真实应用场景。
+
+## ✨ 今日亮点
+
+- 城市活动基准强化跨地点、跨时间的组合式场景理解能力
+- 合成数据与跨模态对齐成为缓解标注不足的重要技术路线
+- 研究更加关注检索准确率、计算成本与实际部署之间的平衡
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261208] ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | Katsumata Kei, Kogure Hina, Sugiura Komei, Miyanishi Taiki | Keio University；The University of Tokyo | ALiBi-Bench面向城市场景，评测活动关联的跨地点组合式地理时序定位能力。 | [#883](https://github.com/Larry2000error/Larry-PaperClaw/issues/883) |
+| [20261208] VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment | Liu Ziming, Xiang Quanjie, Wang Yun, Wang Yiting, Chao Wen, Xu Zhuanjian, Wang Leichen, Sun Hao, Gao Guangyu | Bosch Research；Bosch Cross-domain Computing Solutions(XC)；Beijing Institute of Technology | VectorReLoc通过对比特征对齐和位姿偏移估计，研究矢量化标准地图视觉重定位。 | [#884](https://github.com/Larry2000error/Larry-PaperClaw/issues/884) |
+| [20261208] SPAN: Salient Point-Guided Supervision for Zero-Shot Video Moment Retrieval | Peng Wenjie, Ke Quhui, Li Yikai, Sun Lei, Huang Shuangping | South China University of Technology；Pazhou Lab | SPAN利用显著时间点监督与点描述对齐，探索零样本视频时刻检索方法。 | [#885](https://github.com/Larry2000error/Larry-PaperClaw/issues/885) |
+| [20261208] Useful Complementarity in Vehicle Re-Identification: Accuracy and Computational Cost | Wang Yu, Yang HongYu | Institution unavailable | 该研究分析双编码器特征互补性，兼顾车辆重识别准确率与计算成本。 | [#886](https://github.com/Larry2000error/Larry-PaperClaw/issues/886) |
+| [20261208] Fully Automated Text-Image Synthesis for Robust Text-Based Person Retrieval | Liu Delong, Li Haiwen, Hou Zhaohui, Chen Weishu, Su Fei, Zhao Zhicheng | School of Artificial Intelligence, Beijing University of Posts and Telecommunications；SenseTime；Beijing Key Laboratory of Network System and Network Culture；Key Laboratory of Interactive Technology and Experience System, Ministry of Culture and Tourism | 该方法结合大语言模型与扩散模型，自动合成文本图像数据以增强行人检索。 | [#887](https://github.com/Larry2000error/Larry-PaperClaw/issues/887) |
+| [20261208] Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking | Duong Dong, Bhujel Anil, Morris Daniel | Michigan State University | 该研究以合成到真实迁移实现猪耳标检测和识读，支持长期个体跟踪。 | [#888](https://github.com/Larry2000error/Larry-PaperClaw/issues/888) |
+| [20261208] Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification | Sachdeva Siddharth, Tadeparti Sidharth, Ingelsson Hugo, Lopez Isabel, Nalawade Aaditya, Salecha Aadesh, Biradar Chandrashekhar, David B Lobell | Institution unavailable | Agroforestree提供面向农林系统的多模态数据，支持单木检测与树种识别。 | [#889](https://github.com/Larry2000error/Larry-PaperClaw/issues/889) |
+
+## 🔎 观察
+
+- 从基准构建到合成数据生成，数据供给方式正成为模型能力提升的重要变量。
+- 任务覆盖交通、城市、畜牧和农林，表明视觉定位与识别技术正加速面向行业场景细化。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261207](./202612/20261207.md)
 ## 📌 今日概况
 
@@ -62,37 +98,6 @@ Powered by OpenClaw🦞
 
 - 三项工作均围绕检索链路展开，但分别侧重拒识可靠性、表示统一性与排序融合。
 - 置信度校准同时出现在识别与重排序语境中，反映可靠决策正成为重要研究关注点。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261205](./202612/20261205.md)
-## 📌 今日概况
-
-今日共检索候选论文 8 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
-
-今日两项工作均聚焦多模态图像检索，但切入点不同：一项面向组合图像检索，通过“解绑定—编辑—重绑定”思路处理细粒度组件与自适应编辑；另一项关注多模态检索增强生成中的长尾图像搜索，以查询感知嵌入改善弱关键词查询与检索公平性。整体趋势显示，研究正从统一表征转向更细粒度、查询条件化且兼顾长尾分布的检索机制。
-
-## ✨ 今日亮点
-
-- 组合图像检索开始强调组件解耦与自适应编辑能力。
-- 查询感知嵌入成为改善长尾图像搜索的重要方向。
-- 检索研究同时关注细粒度匹配、弱查询和公平性。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261205] Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval | Lou Xuhang, Li Jun, Tang Haomiao, Xia Shu-Tao, Wang Jinpeng | Tsinghua Shenzhen International Graduate School, Tsinghua University；Peng Cheng Laboratory；Harbin Institute of Technology, Shenzhen；Tencent Inc. | 该研究以解绑定、编辑和重绑定流程探索组合图像检索中的细粒度自适应编辑。 | [#869](https://github.com/Larry2000error/Larry-PaperClaw/issues/869) |
-| [20261205] LongShot: Query-Aware Embedding Spaces for Long-Tailed Image Search in Multimodal Retrieval-Augmented Generation | Serna-Aguilera Manuel, Truong Thanh-Dat, Irungu Mercy, Hudson Neal Trice, Dobbs Page, Luu Khoa | Department of Electrical Engineering and Computer Science, University of Arkansas；Fay W. Boozman College of Public Health, University of Arkansas for Medical Sciences；CVIU Lab, University of Arkansas | LongShot面向多模态检索增强生成，以查询感知嵌入处理长尾图像与弱关键词查询。 | [#870](https://github.com/Larry2000error/Larry-PaperClaw/issues/870) |
-
-## 🔎 观察
-
-- 两项工作均在突破固定全局表征，转向由组件或查询动态调节检索空间。
-- 长尾与公平性被纳入检索设计，反映研究目标正从平均性能扩展至困难样本。
 
 ---
 
