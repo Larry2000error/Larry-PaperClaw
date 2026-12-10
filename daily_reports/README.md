@@ -2,6 +2,42 @@
 
 最近三天日报（最新在前）：
 
+# [20261209](./202612/20261209.md)
+## 📌 今日概况
+
+今日共检索候选论文 58 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
+
+今日候选研究呈现两条主线：一是跨视角地理定位从自监督结构学习、弱监督旋转框建模，延伸到对模型是否真正锁定目标的诊断；二是多模态表征关注特征置信度、视频理解与迁移数据价值。与此同时，卫星影像配准开始探索摆脱星历与姿态信息，结合深度特征匹配和有理函数模型实现地理参考。
+
+## ✨ 今日亮点
+
+- 跨视角定位研究同时推进训练方法、目标检测与可靠性诊断。
+- 多模态研究开始细分表征置信度、视频情节理解等能力边界。
+- 数据价值评估与无外部姿态信息配准体现更强任务适应性。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261209] Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization | Yin Hongrui, Zhang Hongyang, Wang Ziyi, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen) | 以可靠性引导的自监督学习先建模跨视角结构，再逐步关注细节。 | [#891](https://github.com/Larry2000error/Larry-PaperClaw/issues/891) |
+| [20261209] H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization | Lv Bo, Wu Le, Xiao Xinwang, Wang Guoqi, Zhu Yingying | Institution unavailable | 面向跨视角目标定位，探索弱监督旋转框学习与定向目标检测。 | [#892](https://github.com/Larry2000error/Larry-PaperClaw/issues/892) |
+| [20261209] vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms | Sato Shota, Kiyama Hajime, Hirasawa Tosho, Komachi Mamoru | Hitotsubashi University | 利用特征范数学习超球面分布浓度，服务图文跨模态检索表征。 | [#893](https://github.com/Larry2000error/Larry-PaperClaw/issues/893) |
+| [20261209] Are Cross-View Object Geo-Localization Models Really Grounding the Target? | Lv Bo, Zhang Qingwang, Wu Le, Wang Guoqi, Zhang Xiaohan, Zhu Yingying | Institution unavailable | 通过输入干预与捷径保留率，检验模型是否真正定位指定目标。 | [#895](https://github.com/Larry2000error/Larry-PaperClaw/issues/895) |
+| [20261209] EpisodicBench: Do Multimodal Embedding Models Really Understand Videos? | Huang Yu, Yan Yibo, Zhang Jiejian, Huo Jiahao, Cao Yi, Ou Mingdong, Li Jungang, Li Hanqian, Hei Yonghua, Xiang Haowen, Hu Xuming | The Hong Kong University of Science and Technology (Guangzhou)；Alibaba Cloud Computing；The Hong Kong University of Science and Technology | 构建视频理解基准，考察多模态嵌入对部分相关情节的检索能力。 | [#896](https://github.com/Larry2000error/Larry-PaperClaw/issues/896) |
+| [20261209] Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification | Zhang Yujia, Zhang Yongfei, Ma Changxiao, Ma Yuzhuo, Xu Haoxuan, Yang Hangyuan | School of Computer Science and Engineering, Beihang University；State Key Laboratory of Virtual Reality Technology and Systems, Beihang University | 在无监督域适应行人重识别中，动态评估并重加权源域数据。 | [#897](https://github.com/Larry2000error/Larry-PaperClaw/issues/897) |
+| [20261209] GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models | Marini Luca, Timmermans Joris, Meoni Gabriele, Guo Jian | Faculty of Aerospace Engineering, Delft University of Technology；Φ-lab, ESRIN, European Space Agency (ESA)；Faculty of Civil Engineering and Geosciences, Delft University of Technology；Implementation Office, Technology Department, ESRIN, European Space Agency (ESA) | 结合深度特征匹配与有理函数模型，实现无星历和姿态的卫星配准。 | [#898](https://github.com/Larry2000error/Larry-PaperClaw/issues/898) |
+
+## 🔎 观察
+
+- 跨视角地理定位正从提升任务性能，转向同时审视监督成本与推理捷径。
+- 研究重点逐渐由统一数据利用，转向样本价值、置信度和局部相关性的精细建模。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261208](./202612/20261208.md)
 ## 📌 今日概况
 
@@ -66,38 +102,6 @@ Powered by OpenClaw🦞
 
 - 研究重点正由单一表征精度扩展到结构建模、系统效率和评测可信度的协同优化。
 - 多篇工作围绕检索展开，说明统一表示与低成本搜索仍是遥感及相邻视觉任务的共同瓶颈。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261206](./202612/20261206.md)
-## 📌 今日概况
-
-今日共检索候选论文 28 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 3 篇。
-
-今日研究聚焦可信检索与统一表征。空地行人重识别引入置信度校准与拒识机制，关注风险和覆盖率的平衡；Omni2Vec探索从全模态语言模型构建统一嵌入，以支持跨模态表示与检索；视觉地点识别则通过精度加权的视觉语言融合开展重排序评估。整体趋势显示，研究重点正从单纯提升匹配能力，转向统一表示、可靠决策与可控不确定性。
-
-## ✨ 今日亮点
-
-- 校准引导的拒识机制提升空地行人检索决策的可信度
-- 全模态语言模型被用于构建统一跨模态嵌入空间
-- 视觉语言融合以精度加权方式支持地点识别重排序
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261206] Calibration-Guided Abstention for Aerial-Ground Person Re-Identification | Mohammad Sabbir Hossain, Rashidunnabi Md, Meer Shariful Haque, Mohammad Nurul Hassan, Rashik Sadman, Kailash A. Hambarde | University of Beira Interior；Instituto de Telecomunicações；Instituto Superior de Engenharia do Porto；Polytechnic of Porto；Iscte—Instituto Universitário de Lisboa | 该研究面向空地行人重识别，引入置信度校准与拒识以权衡风险和覆盖率。 | [#872](https://github.com/Larry2000error/Larry-PaperClaw/issues/872) |
-| [20261206] Omni2Vec: From Omni-Modal Language Models to Unified Embeddings | Lu Xuan, Huang Haohang, Li Qiang, Lin Weixiong, Zhao Anhao, Tong Junlong, Zhang Yuxuan, Meng Rui, Shen Xiaoyu | Eastern Institute of Technology, Ningbo；Shanghai Jiao Tong University；Google AI Research；Tongji University；Independent Researcher；University of British Columbia | Omni2Vec探索将全模态语言模型转化为统一嵌入，用于跨模态表示与检索。 | [#873](https://github.com/Larry2000error/Larry-PaperClaw/issues/873) |
-| [20261206] Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation | Azwad Raza Chowdhury | Victorian Institute of Technology | 该研究在视觉地点识别中评估精度加权的视觉语言融合与重排序方案。 | [#874](https://github.com/Larry2000error/Larry-PaperClaw/issues/874) |
-
-## 🔎 观察
-
-- 三项工作均围绕检索链路展开，但分别侧重拒识可靠性、表示统一性与排序融合。
-- 置信度校准同时出现在识别与重排序语境中，反映可靠决策正成为重要研究关注点。
 
 ---
 
