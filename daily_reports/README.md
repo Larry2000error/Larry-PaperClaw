@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261207](./202612/20261207.md)
+## 📌 今日概况
+
+今日共检索候选论文 64 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+今日论文集中于“表征—检索—部署—评测”链条：一方面探索通用对比监督、跨视角场景结构与多模态大模型文本修正，提升复杂语义和结构信息的表达；另一方面关注视觉文档检索、开放世界视频查询的效率与边云协同。同时，研究开始审视检索增益中的噪声、误差条和查询依赖，显示该领域正从单纯追求指标提升，转向兼顾可靠性、可扩展性与真实应用约束。
+
+## ✨ 今日亮点
+
+- 通用对比监督与结构一致性成为提升跨模态检索的重要路径
+- 检索系统设计更重视边云协同、端侧索引与低传输开销
+- 统计显著性与查询依赖被纳入检索增益的可信度审视
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261207] AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | Cui Xuanming, Shlok Kumar Mishra, Bao Wentao, Singh Aashu, Wang Zihao, Fan Xiangjun, Xiao Jun, Lim Ser-Nam, Cheng Jianpeng | AI at Meta；University of Central Florida | AnyContrast探索以通用对比监督构建统一多模态表征，面向指令跟随与双编码检索。 | [#876](https://github.com/Larry2000error/Larry-PaperClaw/issues/876) |
+| [20261207] StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization | Chen Xuhao, Wei Zhiwei, Zhang Yuanben, Peng Mugen, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；School of Geographic Sciences, Hunan Normal University；Aerospace Information Research Institute, Chinese Academy of Sciences | StructGeo以场景结构一致性超越元素相似度，服务无人机与卫星跨视角地理定位。 | [#877](https://github.com/Larry2000error/Larry-PaperClaw/issues/877) |
+| [20261207] Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models | Xu Fan, Luis A. Leiva | University of Luxembourg | 该研究借助多模态大模型修正文化遗产组合图像检索中的噪声文本修饰语。 | [#878](https://github.com/Larry2000error/Larry-PaperClaw/issues/878) |
+| [20261207] Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction | Pan Song-Liang, Yang Chun, Dong Chao, Wang Da-Han, Zhu Xiaobin, Yin Xu-Cheng | University of Science and Technology Beijing；Xiamen University of Technology | 该工作通过可插拔的重构式后期交互，兼顾视觉文档多向量检索的效率与效果。 | [#879](https://github.com/Larry2000error/Larry-PaperClaw/issues/879) |
+| [20261207] Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries | Zhang Miao, Zhang Ruixiao, Zhu Yifei, Wu Guanzhen, Shen Linfeng, Liu Jiangchuan | Simon Fraser University；University of Illinois Urbana-Champaign；Shanghai Jiao Tong University | Aperture提出零流式边云架构，以端侧索引支持开放世界视频查询。 | [#880](https://github.com/Larry2000error/Larry-PaperClaw/issues/880) |
+| [20261207] How Much of a Retrieval Gain Is Noise? | Kachroo Raghav | University of California San Diego | 该研究追问检索性能增益中有多少源于噪声，强调误差条、显著性与查询依赖。 | [#881](https://github.com/Larry2000error/Larry-PaperClaw/issues/881) |
+
+## 🔎 观察
+
+- 研究重点正由单一表征精度扩展到结构建模、系统效率和评测可信度的协同优化。
+- 多篇工作围绕检索展开，说明统一表示与低成本搜索仍是遥感及相邻视觉任务的共同瓶颈。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261206](./202612/20261206.md)
 ## 📌 今日概况
 
@@ -58,40 +93,6 @@ Powered by OpenClaw🦞
 
 - 两项工作均在突破固定全局表征，转向由组件或查询动态调节检索空间。
 - 长尾与公平性被纳入检索设计，反映研究目标正从平均性能扩展至困难样本。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261204](./202612/20261204.md)
-## 📌 今日概况
-
-今日共检索候选论文 49 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
-
-今日论文集中于跨模态检索与表征优化，覆盖文本到行人图像、无人机视角地理定位、脑信号到图像、视觉文档及文本视频检索。研究共同关注复杂条件下的匹配可靠性，包括长期时间漂移、跨受试者泛化、页面与词元粒度衔接，以及仅部分内容相关时的特征保留。整体趋势是从单一全局相似度转向身份、结构、时间和局部相关性驱动的细粒度重排序与特征精炼。
-
-## ✨ 今日亮点
-
-- 无人机地理定位开始正面处理长期时间漂移与历史影像差异
-- 视觉文档检索以结构化页面块连接页面级与词元级表征
-- 跨模态检索从全局匹配转向身份、局部与时序信息精炼
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261204] Vision-Language Identity Reranking for Text-to-Image Person Retrieval | Ni Jiayi, Wang Zac, Yang Cheng-Yen, Biswas Sujit, Liu Zheng, Prabhu Roopa | NVIDIA | 该研究利用视觉语言身份重排序，改进文本到行人图像检索中的身份关联。 | [#863](https://github.com/Larry2000error/Larry-PaperClaw/issues/863) |
-| [20261204] Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift | Liu Tao, Pang Youwei, Zuo Jiaming, Ren Kan, Zhao Xiaoqi | School of Electronic and Optical Engineering, Nanjing University of Science and Technology；College of Computing and Data Science, Nanyang Technological University；X3000 Inspection Co., Ltd | 该研究重新审视长期时间漂移下的无人机地理定位，关注多时相及历史卫星影像。 | [#864](https://github.com/Larry2000error/Larry-PaperClaw/issues/864) |
-| [20261204] Zero-Shot Brain-to-Image Retrieval | Riccardi Ester, Liberatori Benedetta, Dall'Asen Nicola, Lamouroux Alix, Bottini Roberto, Rota Paolo | University of Trento；SB Intuitions | 该研究探索功能磁共振信号到图像的零样本检索，重点面向跨受试者泛化。 | [#865](https://github.com/Larry2000error/Larry-PaperClaw/issues/865) |
-| [20261204] ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks | Li Zeliang, Xing Xiaofen, Guo Kailing, Tang JinChen, Xu Xiangmin | South China University of Technology；Foshan University | 该研究以结构化页面块衔接页面级和词元级视觉文档检索，并采用块级多向量表征。 | [#866](https://github.com/Larry2000error/Larry-PaperClaw/issues/866) |
-| [20261204] PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval | Lv Qihao, Gao Mingyang, Gao Zhi, Wu Wei, Fan Xiaomeng, Wu Yuwei, Jia Yunde | Beijing Key Laboratory of Intelligent Information Technology；School of Computer Science & Technology, Beijing Institute of Technology；Guangdong Laboratory of Machine Perception and Intelligent Computing, Shenzhen MSU-BIT University | 该研究面向部分相关的视频文本检索，通过保留感知的特征精炼强化时序匹配。 | [#867](https://github.com/Larry2000error/Larry-PaperClaw/issues/867) |
-
-## 🔎 观察
-
-- 检索任务正在细分相似度来源，身份、结构和时间因素被显式纳入匹配过程。
-- 长期漂移与跨主体差异成为泛化压力测试，显示研究重心正移向真实场景鲁棒性。
 
 ---
 
