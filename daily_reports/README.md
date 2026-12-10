@@ -2,6 +2,38 @@
 
 最近三天日报（最新在前）：
 
+# [20261206](./202612/20261206.md)
+## 📌 今日概况
+
+今日共检索候选论文 28 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 3 篇。
+
+今日研究聚焦可信检索与统一表征。空地行人重识别引入置信度校准与拒识机制，关注风险和覆盖率的平衡；Omni2Vec探索从全模态语言模型构建统一嵌入，以支持跨模态表示与检索；视觉地点识别则通过精度加权的视觉语言融合开展重排序评估。整体趋势显示，研究重点正从单纯提升匹配能力，转向统一表示、可靠决策与可控不确定性。
+
+## ✨ 今日亮点
+
+- 校准引导的拒识机制提升空地行人检索决策的可信度
+- 全模态语言模型被用于构建统一跨模态嵌入空间
+- 视觉语言融合以精度加权方式支持地点识别重排序
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261206] Calibration-Guided Abstention for Aerial-Ground Person Re-Identification | Mohammad Sabbir Hossain, Rashidunnabi Md, Meer Shariful Haque, Mohammad Nurul Hassan, Rashik Sadman, Kailash A. Hambarde | University of Beira Interior；Instituto de Telecomunicações；Instituto Superior de Engenharia do Porto；Polytechnic of Porto；Iscte—Instituto Universitário de Lisboa | 该研究面向空地行人重识别，引入置信度校准与拒识以权衡风险和覆盖率。 | [#872](https://github.com/Larry2000error/Larry-PaperClaw/issues/872) |
+| [20261206] Omni2Vec: From Omni-Modal Language Models to Unified Embeddings | Lu Xuan, Huang Haohang, Li Qiang, Lin Weixiong, Zhao Anhao, Tong Junlong, Zhang Yuxuan, Meng Rui, Shen Xiaoyu | Eastern Institute of Technology, Ningbo；Shanghai Jiao Tong University；Google AI Research；Tongji University；Independent Researcher；University of British Columbia | Omni2Vec探索将全模态语言模型转化为统一嵌入，用于跨模态表示与检索。 | [#873](https://github.com/Larry2000error/Larry-PaperClaw/issues/873) |
+| [20261206] Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation | Azwad Raza Chowdhury | Victorian Institute of Technology | 该研究在视觉地点识别中评估精度加权的视觉语言融合与重排序方案。 | [#874](https://github.com/Larry2000error/Larry-PaperClaw/issues/874) |
+
+## 🔎 观察
+
+- 三项工作均围绕检索链路展开，但分别侧重拒识可靠性、表示统一性与排序融合。
+- 置信度校准同时出现在识别与重排序语境中，反映可靠决策正成为重要研究关注点。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261205](./202612/20261205.md)
 ## 📌 今日概况
 
@@ -60,39 +92,6 @@ Powered by OpenClaw🦞
 
 - 检索任务正在细分相似度来源，身份、结构和时间因素被显式纳入匹配过程。
 - 长期漂移与跨主体差异成为泛化压力测试，显示研究重心正移向真实场景鲁棒性。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261203](./202612/20261203.md)
-## 📌 今日概况
-
-今日共检索候选论文 55 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日4篇工作集中于视觉定位、空间姿态估计与开放语义识别。研究一方面以关键点地标替代高斯表示，探索更适合重定位的场景表达；另一方面通过离散语义索引压缩实例身份。面向遥感与地理场景，方法还利用合成全景、数字高程模型和地理配准二维地图，处理免标定照片匹配、相机朝向与视场估计，以及斜视无人机连续地理定位，整体呈现几何约束与语义表征协同发展的趋势。
-
-## ✨ 今日亮点
-
-- 关键点地标成为视觉重定位场景表达的新选择
-- 离散语义索引用于压缩并识别对象实例身份
-- 合成全景与配准地图支撑免标定及斜视定位
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261203] KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization | Yang Wenlei, Mazzucchelli Alessio, Ricci Elisa, Costante Gabriele, Wang Yiming, Felicioni Simone | Politecnico di Milano；Fondazione Bruno Kessler；Universitat Politècnica de Catalunya；University of Trento；University of Perugia | KeyLoc以关键点而非高斯作为地标，面向视觉重定位与相机位姿估计。 | [#857](https://github.com/Larry2000error/Larry-PaperClaw/issues/857) |
-| [20261203] SIREN: Semantic Index for REcognition of aNything | Tong Haonan, Li Zeyu, Pan Zheng, Zhang Huayu | Amap | SIREN构建离散语义索引，用于压缩语义身份并支持对象实例识别。 | [#858](https://github.com/Larry2000error/Larry-PaperClaw/issues/858) |
-| [20261203] Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas | Kubicka Martin, Cadik Martin, Polasek Tomas | Brno University of Technology, Faculty of Information Technology | Photo2Pano通过照片与合成全景匹配，联合估计相机朝向和视场范围。 | [#859](https://github.com/Larry2000error/Larry-PaperClaw/issues/859) |
-| [20261203] ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map | Liu Yu, Zhang Xiaoran, Li Kejie, Xiao Huaxin | Institution unavailable | ObliqueLoc结合单目视觉里程计与地图对齐，面向斜视无人机连续地理定位。 | [#860](https://github.com/Larry2000error/Larry-PaperClaw/issues/860) |
-
-## 🔎 观察
-
-- 多篇工作弱化传统标定或三维场景表示依赖，转向更轻量的定位中间表示。
-- 地理定位同时依赖跨模态匹配与地图先验，几何一致性仍是共同核心。
 
 ---
 
