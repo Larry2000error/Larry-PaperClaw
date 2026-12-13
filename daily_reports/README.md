@@ -2,6 +2,38 @@
 
 最近三天日报（最新在前）：
 
+# [20261210](./202612/20261210.md)
+## 📌 今日概况
+
+今日共检索候选论文 48 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日候选研究呈现两条清晰主线：一是图像地理定位从单纯视觉匹配转向融合地点知识、空间感知与对比表示，重点提升地理推断的稳健性；二是视频基础模型被用于机器人手术相似病例检索，探索无需额外训练的专业辅助框架。整体来看，外部知识先验、空间结构建模和基础模型迁移成为共同关注点，也反映出空间智能技术正向视觉语言与专业视频场景延伸。
+
+## ✨ 今日亮点
+
+- 地点知识先验被引入图像地理定位，强调无需训练的知识增强路径。
+- 空间感知对比学习面向大视觉语言模型，强化地理表征的结构性。
+- 视频基础模型用于手术相似病例检索，拓展专业场景辅助应用。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261210] Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | Dissanayake Dinura, Vishal M. Patel | Johns Hopkins University | 利用地点知识先验补充图像线索，探索无需训练的图像地理定位增强方法。 | [#900](https://github.com/Larry2000error/Larry-PaperClaw/issues/900) |
+| [20261210] Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation | Liu Chun, Wei Hao, Huo Zhengxiang, Huang Gaoshuang, Zhu Linlin, Xu Tao, Ma Jie | Institution unavailable | 通过空间感知的对比表示学习，提升大视觉语言模型图像地理定位的稳健性。 | [#901](https://github.com/Larry2000error/Larry-PaperClaw/issues/901) |
+| [20261210] Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance | Fazzari Edoardo, Messina Nicola, Vignola Alberto, Morgantini Luca, Falchi Fabrizio, Crivellaro Simone, Stefanini Cesare | Institution unavailable | 以视频基础模型检索相似手术案例，构建无需训练的机器人手术辅助框架。 | [#903](https://github.com/Larry2000error/Larry-PaperClaw/issues/903) |
+
+## 🔎 观察
+
+- 两项地理定位工作均弱化纯视觉依赖，显示知识与空间结构正成为关键补充信号。
+- 基础模型的应用边界继续扩展，但无需训练方案的实际收益仍需统一基准验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261209](./202612/20261209.md)
 ## 📌 今日概况
 
@@ -67,41 +99,6 @@ Powered by OpenClaw🦞
 
 - 多项工作依赖对比对齐或跨模态监督，表明语义对应仍是复杂检索任务的核心。
 - 合成数据正从通用增强转向特定对象建模，但真实环境泛化仍是关键评价维度。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261207](./202612/20261207.md)
-## 📌 今日概况
-
-今日共检索候选论文 64 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
-
-今日研究集中于检索与表征学习：一方面，通用对比监督、多向量交互和文本修正继续提升跨模态检索的表达与匹配能力；另一方面，无人机—卫星地理定位强调场景结构一致性，开放世界视频查询探索端云协同与端侧索引。同时，针对检索增益中的噪声、误差区间和查询依赖性，评测可信度成为重要议题，显示该领域正从单纯追求性能转向兼顾效率、鲁棒性与统计可靠性。
-
-## ✨ 今日亮点
-
-- 结构一致性被引入无人机—卫星定位，超越局部元素相似度。
-- 即插即用的重构式后期交互，兼顾视觉文档检索效率与效果。
-- 检索评测开始正视噪声、误差区间及查询依赖带来的虚假增益。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261207] AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | Cui Xuanming, Shlok Kumar Mishra, Bao Wentao, Singh Aashu, Wang Zihao, Fan Xiangjun, Xiao Jun, Lim Ser-Nam, Cheng Jianpeng | AI at Meta；University of Central Florida | AnyContrast探索以通用对比监督构建统一多模态表征，并面向指令跟随与双编码检索。 | [#876](https://github.com/Larry2000error/Larry-PaperClaw/issues/876) |
-| [20261207] StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization | Chen Xuhao, Wei Zhiwei, Zhang Yuanben, Peng Mugen, Xu Wenjia | State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications；Beijing Key Laboratory of Convergent Communications and Networking Technologies in LEO Satellite Systems；School of Geographic Sciences, Hunan Normal University；Aerospace Information Research Institute, Chinese Academy of Sciences | StructGeo以场景结构一致性增强无人机与卫星图像的跨视角地理定位。 | [#877](https://github.com/Larry2000error/Larry-PaperClaw/issues/877) |
-| [20261207] Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models | Xu Fan, Luis A. Leiva | University of Luxembourg | 该研究借助多模态大模型修正受噪声污染的文本修改词，服务文化遗产组合图像检索。 | [#878](https://github.com/Larry2000error/Larry-PaperClaw/issues/878) |
-| [20261207] Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction | Pan Song-Liang, Yang Chun, Dong Chao, Wang Da-Han, Zhu Xiaobin, Yin Xu-Cheng | University of Science and Technology Beijing；Xiamen University of Technology | 该方法通过即插即用的重构式后期交互，在视觉文档多向量检索中平衡效率与效果。 | [#879](https://github.com/Larry2000error/Larry-PaperClaw/issues/879) |
-| [20261207] Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries | Zhang Miao, Zhang Ruixiao, Zhu Yifei, Wu Guanzhen, Shen Linfeng, Liu Jiangchuan | Simon Fraser University；University of Illinois Urbana-Champaign；Shanghai Jiao Tong University | Aperture提出零流式端云系统，以端侧索引支持开放世界视频查询。 | [#880](https://github.com/Larry2000error/Larry-PaperClaw/issues/880) |
-| [20261207] How Much of a Retrieval Gain Is Noise? | Kachroo Raghav | University of California San Diego | 该工作追问检索提升中有多少源于噪声，并强调统计显著性、误差区间与查询依赖。 | [#881](https://github.com/Larry2000error/Larry-PaperClaw/issues/881) |
-
-## 🔎 观察
-
-- 多篇工作共同围绕检索链路优化，但关注点已从单一匹配精度扩展到结构、噪声和系统成本。
-- 端侧索引与高效交互并行出现，说明大规模视觉检索正更重视可部署性及结果可信度。
 
 ---
 
