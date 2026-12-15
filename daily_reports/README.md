@@ -2,6 +2,36 @@
 
 最近三天日报（最新在前）：
 
+# [20261213](./202612/20261213.md)
+## 📌 今日概况
+
+今日共检索候选论文 2 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
+
+今日候选列表仅收录一篇杂货商品图像检索论文，尚不足以判断遥感人工智能领域的整体研究趋势。该研究关注如何根据查询图像，从现有商品目录中准确检索出同款商品。研究采用保持商品目录不变的查询适配策略，兼顾检索精度与效率。论文标签还涉及对比学习和难负样本挖掘，为区分外观相似的目标提供了可供关注的技术思路。
+
+## ✨ 今日亮点
+
+- 研究聚焦杂货商品图像检索中的精确同款匹配问题
+- 采用查询端适配策略，保持现有商品目录不变
+- 技术方向涉及对比学习与难负样本挖掘方法
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 通过保持商品目录不变的查询适配策略，探索高效的同款商品图像检索方法。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
+
+## 🔎 观察
+
+- 查询端适配有望降低大规模图库的更新成本，实际收益仍需量化验证。
+- 该思路可供遥感细粒度目标检索研究参考，跨领域适用性仍待验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261212](./202612/20261212.md)
 ## 📌 今日概况
 
@@ -57,39 +87,6 @@ Powered by OpenClaw🦞
 
 - 视觉相似性与几何一致性对应不同检索目标，评测标准需要区分两者。
 - 三篇论文均未直接涉及遥感影像，多视角检索方法在遥感场景中的适用性仍待验证。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261210](./202612/20261210.md)
-## 📌 今日概况
-
-今日共检索候选论文 48 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究聚焦图像地理定位与视觉语言模型的空间理解能力。两篇定位论文分别探索引入外部地理知识先验和空间感知对比学习，关注地理信息的利用与定位鲁棒性。另有研究从语言锚定和方向锚定角度分析细粒度视觉匹配中的模型失效问题。此外，视频基础模型在机器人手术相似案例检索中的应用，也为跨领域视觉检索提供了参考。
-
-## ✨ 今日亮点
-
-- 引入免训练地理知识先验，探索图像定位的新路径
-- 空间感知对比学习面向大视觉语言模型定位鲁棒性
-- 从语言与方向锚定角度诊断细粒度视觉匹配失效
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261210] Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation | Dissanayake Dinura, Vishal M. Patel | Johns Hopkins University | 结合GeoNames地名知识与CLIP，为图像地理定位引入免训练先验。 | [#900](https://github.com/Larry2000error/Larry-PaperClaw/issues/900) |
-| [20261210] Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation | Liu Chun, Wei Hao, Huo Zhengxiang, Huang Gaoshuang, Zhu Linlin, Xu Tao, Ma Jie | Institution unavailable | 采用空间感知对比表征学习，旨在提高大视觉语言模型的图像定位鲁棒性。 | [#901](https://github.com/Larry2000error/Larry-PaperClaw/issues/901) |
-| [20261210] Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching | Feng Shuyue, Caremel Cedric, Shiba Shintaro, Kawahara Yoshihiro | The University of Tokyo | 分析语言锚定与方向锚定对视觉语言模型细粒度视觉匹配的影响。 | [#902](https://github.com/Larry2000error/Larry-PaperClaw/issues/902) |
-| [20261210] Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance | Fazzari Edoardo, Messina Nicola, Vignola Alberto, Morgantini Luca, Falchi Fabrizio, Crivellaro Simone, Stefanini Cesare | Institution unavailable | 利用视频基础模型构建免训练相似手术案例检索框架，辅助机器人手术。 | [#903](https://github.com/Larry2000error/Larry-PaperClaw/issues/903) |
-
-## 🔎 观察
-
-- 外部地理知识与空间表征学习具有互补潜力，值得探索两者的联合应用。
-- 视觉匹配中的方向锚定问题提示，遥感跨视角定位评测可进一步关注方向偏差。
 
 ---
 
