@@ -2,6 +2,38 @@
 
 最近三天日报（最新在前）：
 
+# [20261211](./202612/20261211.md)
+## 📌 今日概况
+
+今日共检索候选论文 38 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日三篇候选论文聚焦细粒度视觉检索，应用集中于机械零件与外观设计专利。两篇零件检索研究均涉及多视角渲染，分别探索开放图像编码器在免训练条件下的视觉相似性检索，以及基于CAD文件的精确几何匹配。另一篇研究以专利审查员的引证记录为依据，探索在先设计检索。整体来看，研究关注通用视觉表征与专业领域匹配标准的结合。
+
+## ✨ 今日亮点
+
+- 开放图像编码器的免训练零件检索能力成为评测重点
+- 多视角渲染与精确几何匹配应用于机械零件检索
+- 专利审查员引证记录为在先设计检索提供评价依据
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261211] Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders | Bhatnagar Vidit, Basak Jayanta, Guha Debashis | FutureCraft；SP Jain School of Global Management | 构建免训练评测基准，考察开放图像编码器从照片检索CAD零件的能力。 | [#905](https://github.com/Larry2000error/Larry-PaperClaw/issues/905) |
+| [20261211] Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files | Bhatnagar Vidit, Basak Jayanta, Guha Debashis | FutureCraft；SP Jain School of Global Management | 基于边界表示的CAD文件，探索机械零件精确几何匹配的零样本检索方法。 | [#906](https://github.com/Larry2000error/Larry-PaperClaw/issues/906) |
+| [20261211] Design Patent Prior-Art Retrieval Grounded in Examiner Citations | Jung Youjin, Lee Noah, Min Hyun-seok, Choi Sungchul | Pukyong National University；Tomocube Inc. | 以专利审查员引证记录为依据，研究外观设计专利的细粒度在先设计检索。 | [#907](https://github.com/Larry2000error/Larry-PaperClaw/issues/907) |
+
+## 🔎 观察
+
+- 视觉相似性与几何一致性对应不同检索目标，评测标准需要区分两者。
+- 三篇论文均未直接涉及遥感影像，多视角检索方法在遥感场景中的适用性仍待验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261210](./202612/20261210.md)
 ## 📌 今日概况
 
@@ -64,42 +96,6 @@ Powered by OpenClaw🦞
 
 - 跨视角地理定位正从提升匹配性能，转向监督成本、目标依据与模型可靠性的联合审视。
 - 深度表征与几何模型的结合及更细粒度评测，显示研究更重视实际条件下的能力验证。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261208](./202612/20261208.md)
-## 📌 今日概况
-
-今日共检索候选论文 48 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
-
-今日研究呈现多模态、时空推理与跨域泛化并进的趋势。城市视频定位、自动驾驶重定位及零样本时刻检索强调复杂场景中的语义对齐；车辆与行人检索进一步关注精度、成本和合成数据。农业方向则覆盖牲畜长期跟踪、单木检测与树种识别，显示视觉智能正向更细粒度、更低标注依赖和更强实际适用性发展。
-
-## ✨ 今日亮点
-
-- 视频研究强化地点、活动与时间关系的组合推理能力
-- 合成数据被用于降低行人检索与牲畜识别的数据成本
-- 农业视觉从目标检测扩展至个体识别和物种判定
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261208] ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes | Katsumata Kei, Kogure Hina, Sugiura Komei, Miyanishi Taiki | Keio University；The University of Tokyo | 构建城市活动关联基准，评估跨地点组合式地理时空定位能力。 | [#883](https://github.com/Larry2000error/Larry-PaperClaw/issues/883) |
-| [20261208] VectorReLoc: Reliable Vectorized SD Map Visual Re-localization with Contrastive Feature Alignment | Liu Ziming, Xiang Quanjie, Wang Yun, Wang Yiting, Chao Wen, Xu Zhuanjian, Wang Leichen, Sun Hao, Gao Guangyu | Bosch Research；Bosch Cross-domain Computing Solutions(XC)；Beijing Institute of Technology | 通过对比特征对齐与位姿偏移估计，实现基于矢量地图的视觉重定位。 | [#884](https://github.com/Larry2000error/Larry-PaperClaw/issues/884) |
-| [20261208] SPAN: Salient Point-Guided Supervision for Zero-Shot Video Moment Retrieval | Peng Wenjie, Ke Quhui, Li Yikai, Sun Lei, Huang Shuangping | South China University of Technology；Pazhou Lab | 利用显著点监督和点文本对齐，探索零样本视频时刻检索。 | [#885](https://github.com/Larry2000error/Larry-PaperClaw/issues/885) |
-| [20261208] Useful Complementarity in Vehicle Re-Identification: Accuracy and Computational Cost | Wang Yu, Yang HongYu | Institution unavailable | 研究双编码器特征互补性，权衡车辆重识别精度与计算成本。 | [#886](https://github.com/Larry2000error/Larry-PaperClaw/issues/886) |
-| [20261208] Fully Automated Text-Image Synthesis for Robust Text-Based Person Retrieval | Liu Delong, Li Haiwen, Hou Zhaohui, Chen Weishu, Su Fei, Zhao Zhicheng | School of Artificial Intelligence, Beijing University of Posts and Telecommunications；SenseTime；Beijing Key Laboratory of Network System and Network Culture；Key Laboratory of Interactive Technology and Experience System, Ministry of Culture and Tourism | 结合大语言模型与扩散模型，自动合成图文数据以增强行人检索。 | [#887](https://github.com/Larry2000error/Larry-PaperClaw/issues/887) |
-| [20261208] Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking | Duong Dong, Bhujel Anil, Morris Daniel | Michigan State University | 以合成到真实迁移完成猪耳标检测读取，服务个体识别与长期跟踪。 | [#888](https://github.com/Larry2000error/Larry-PaperClaw/issues/888) |
-| [20261208] Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification | Sachdeva Siddharth, Tadeparti Sidharth, Ingelsson Hugo, Lopez Isabel, Nalawade Aaditya, Salecha Aadesh, Biradar Chandrashekhar, David B Lobell | Institution unavailable | 发布面向农林复合系统的多模态数据集，支持单木检测与树种识别。 | [#889](https://github.com/Larry2000error/Larry-PaperClaw/issues/889) |
-
-## 🔎 观察
-
-- 多项工作依赖对比对齐或跨模态监督，表明语义对应仍是复杂检索任务的核心。
-- 合成数据正从通用增强转向特定对象建模，但真实环境泛化仍是关键评价维度。
 
 ---
 
