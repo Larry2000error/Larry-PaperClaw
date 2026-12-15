@@ -2,6 +2,36 @@
 
 最近三天日报（最新在前）：
 
+# [20261212](./202612/20261212.md)
+## 📌 今日概况
+
+今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
+
+今日仅收录一篇候选论文，聚焦多任务视觉模型中的生物特征隐私问题。研究围绕人脸与人体特征表示，探讨模型任务输出中可能存在的身份信息泄露，并关注如何衡量个体被重新识别的风险。该研究为涉及人员信息的遥感影像分析提供了隐私评估方面的参考，但现有信息尚不足以判断其在遥感场景中的适用性，也难以据此概括领域整体趋势。
+
+## ✨ 今日亮点
+
+- 关注多任务视觉模型输出中潜在的个人身份泄露风险。
+- 将人脸与人体特征表示纳入生物特征隐私研究范围。
+- 聚焦身份再识别风险的量化评估及其隐私意义。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261212] Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings | Ornelas Ricardo, Ng Kianna, Greer Ross | University of California, Merced | 研究多任务人脸与人体特征表示中的身份信息泄露及个体再识别风险。 | [#909](https://github.com/Larry2000error/Larry-PaperClaw/issues/909) |
+
+## 🔎 观察
+
+- 视觉模型的隐私评估值得进一步覆盖任务输出中可能保留的身份信息。
+- 相关研究对遥感人员分析具有潜在参考价值，实际适用性仍需专门验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261211](./202612/20261211.md)
 ## 📌 今日概况
 
@@ -60,42 +90,6 @@ Powered by OpenClaw🦞
 
 - 外部地理知识与空间表征学习具有互补潜力，值得探索两者的联合应用。
 - 视觉匹配中的方向锚定问题提示，遥感跨视角定位评测可进一步关注方向偏差。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261209](./202612/20261209.md)
-## 📌 今日概况
-
-今日共检索候选论文 60 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
-
-今日研究呈现三条主线：一是跨视角地理定位从自监督训练、弱监督旋转框学习延伸到目标真实落地与捷径诊断；二是卫星影像地理配准强调深度特征匹配与传统几何模型结合；三是多模态表示研究关注超球面特征、视频理解评测及域适应中的数据价值重加权。整体趋势是同时推进方法设计、可靠性分析与实际定位能力验证。
-
-## ✨ 今日亮点
-
-- 跨视角定位同时覆盖自监督、弱监督检测与推理捷径诊断
-- GeoRefiner探索无星历和姿态条件下的卫星影像地理配准
-- 多模态表示研究从嵌入建模扩展到视频理解与检索评测
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261209] Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization | Yin Hongrui, Zhang Hongyang, Wang Ziyi, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen) | 以可靠性引导的自监督策略，探索先学习结构再补充细节的跨视角地理定位。 | [#891](https://github.com/Larry2000error/Larry-PaperClaw/issues/891) |
-| [20261209] H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization | Lv Bo, Wu Le, Xiao Xinwang, Wang Guoqi, Zhu Yingying | Institution unavailable | 面向跨视角目标地理定位，研究弱监督条件下的旋转框学习与定向目标检测。 | [#892](https://github.com/Larry2000error/Larry-PaperClaw/issues/892) |
-| [20261209] vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms | Sato Shota, Kiyama Hajime, Hirasawa Tosho, Komachi Mamoru | Hitotsubashi University | 通过特征范数学习超球面嵌入的集中程度，用于跨模态检索与表示建模。 | [#893](https://github.com/Larry2000error/Larry-PaperClaw/issues/893) |
-| [20261209] Are Cross-View Object Geo-Localization Models Really Grounding the Target? | Lv Bo, Zhang Qingwang, Wu Le, Wang Guoqi, Zhang Xiaohan, Zhu Yingying | Institution unavailable | 通过输入干预与捷径保留率，检验跨视角定位模型是否真正依据目标进行判断。 | [#895](https://github.com/Larry2000error/Larry-PaperClaw/issues/895) |
-| [20261209] EpisodicBench: Do Multimodal Embedding Models Really Understand Videos? | Huang Yu, Yan Yibo, Zhang Jiejian, Huo Jiahao, Cao Yi, Ou Mingdong, Li Jungang, Li Hanqian, Hei Yonghua, Xiang Haowen, Hu Xuming | The Hong Kong University of Science and Technology (Guangzhou)；Alibaba Cloud Computing；The Hong Kong University of Science and Technology | 构建EpisodicBench，评估多模态嵌入模型的视频理解与部分相关视频检索能力。 | [#896](https://github.com/Larry2000error/Larry-PaperClaw/issues/896) |
-| [20261209] Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification | Zhang Yujia, Zhang Yongfei, Ma Changxiao, Ma Yuzhuo, Xu Haoxuan, Yang Hangyuan | School of Computer Science and Engineering, Beihang University；State Key Laboratory of Virtual Reality Technology and Systems, Beihang University | 在无监督域适应行人重识别中，依据目标域动态评估并重加权不同源数据。 | [#897](https://github.com/Larry2000error/Larry-PaperClaw/issues/897) |
-| [20261209] GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models | Marini Luca, Timmermans Joris, Meoni Gabriele, Guo Jian | Faculty of Aerospace Engineering, Delft University of Technology；Φ-lab, ESRIN, European Space Agency (ESA)；Faculty of Civil Engineering and Geosciences, Delft University of Technology；Implementation Office, Technology Department, ESRIN, European Space Agency (ESA) | 结合深度特征匹配与有理函数模型，实现无需星历和姿态信息的卫星影像地理配准。 | [#898](https://github.com/Larry2000error/Larry-PaperClaw/issues/898) |
-
-## 🔎 观察
-
-- 跨视角地理定位正从提升匹配性能，转向监督成本、目标依据与模型可靠性的联合审视。
-- 深度表征与几何模型的结合及更细粒度评测，显示研究更重视实际条件下的能力验证。
 
 ---
 
