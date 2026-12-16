@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261214](./202612/20261214.md)
+## 📌 今日概况
+
+今日共检索候选论文 49 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+今日六篇候选论文主要聚焦多模态检索、视频时序建模与跨模态行人重识别。视频检索研究关注细粒度交互、事件顺序约束及硬件资源适配，图像检索探索固定特征空间下的非对称编码。行人重识别则涉及智能体深度搜索与扩散模型先验。尽管本期未涉及直接面向遥感的研究，其时序对齐、跨模态匹配与资源受限检索方法仍值得遥感领域关注。
+
+## ✨ 今日亮点
+
+- 视频检索引入时序路径优化，关注多模态事件的顺序约束。
+- 资源受限场景下的自适应检索兼顾硬件条件与检索策略。
+- 跨模态行人重识别探索扩散先验与姿态引导机制。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261214] FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search | Qi Xiaohua, Li Zan, Jiang Xiaoze, Zhuo Jingwei, Zhan Kaiqiao, Li Xuanping | Kuaishou Technology | FiGen通过细粒度条件生成与对齐机制增强短视频搜索预排序中的特征交互。 | [#913](https://github.com/Larry2000error/Larry-PaperClaw/issues/913) |
+| [20261214] TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video | Tran Minh-Huy, Nguyen Minh-Khoi, Vo Van-Thinh, Nguyen-Tran Anh-Quan, Nguyen Duy-Tan, Loi Nguyen Khanh | HCMUT EE Machine Learning & IoT Lab；Ho Chi Minh City University of Technology；VNU-HCM | TEMPO-P结合证据感知与时序路径优化，研究有序多模态视频事件检索。 | [#914](https://github.com/Larry2000error/Larry-PaperClaw/issues/914) |
+| [20261214] Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search | Son Q. D. Phan, Nguyen Hoang-Quan, Hong Phuc Nguyen Ho, Chu Minh-Nguyen, Tien Dung Nguyen, Vo Van-Thinh, Doan Nhat-Tan, Loi Nguyen Khanh | HCMUT EE Machine Learning & IoT Lab；Ho Chi Minh City University of Technology；VNU-HCM | 面向资源受限的视频目标检索，探索硬件自适应的稀疏与稠密检索策略。 | [#915](https://github.com/Larry2000error/Larry-PaperClaw/issues/915) |
+| [20261214] ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces | Poirson Patrick, Huynh Chuong, Mahadev Rohan, Deng Rui, Xue David, Wu Hao-Yu, Kislyuk Dmitry | Pinterest Inc. | ALiCE采用非对称编码器，研究固定嵌入空间下的组合图像检索。 | [#916](https://github.com/Larry2000error/Larry-PaperClaw/issues/916) |
+| [20261214] CLUE-ReID: Benchmarking Investigative Person Re-Identification with Agentic Deep Search | Yang Yutong, Wang Wenxuan, Liu Shuo, Hu Peng, Yang Mouxing, Peng Xi | Sichuan University；National Key Laboratory of Fundamental Algorithms and Models for Engineering Simulation | CLUE-ReID构建调查式行人重识别基准，关注智能体深度搜索与时空定位。 | [#917](https://github.com/Larry2000error/Larry-PaperClaw/issues/917) |
+| [20261214] Rethinking Diffusion for VI-ReIDa: From Pixels to Priors | Li Qing, Xiao Jiesheng, Chen Junzhou, Yan Chuan, Peng Xiaojiang | Institution unavailable | 研究扩散先验与姿态引导条件在可见光与红外行人重识别中的应用。 | [#918](https://github.com/Larry2000error/Larry-PaperClaw/issues/918) |
+
+## 🔎 观察
+
+- 有序事件检索中的时序路径优化思路，或可为多时相遥感变化分析提供参考。
+- 扩散先验与非对称编码具有跨模态遥感检索的迁移潜力，实际效果仍需验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261213](./202612/20261213.md)
 ## 📌 今日概况
 
@@ -55,38 +90,6 @@ Powered by OpenClaw🦞
 
 - 多任务视觉模型的隐私评估应关注各项任务输出中潜在的身份信息。
 - 相关研究对遥感人员感知具有潜在借鉴价值，实际适用性仍需专门验证。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261211](./202612/20261211.md)
-## 📌 今日概况
-
-今日共检索候选论文 38 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
-
-今日三篇候选论文聚焦细粒度视觉检索，应用集中于机械零件与外观设计专利。两篇零件检索研究均涉及多视角渲染，分别探索开放图像编码器在免训练条件下的视觉相似性检索，以及基于CAD文件的精确几何匹配。另一篇研究以专利审查员的引证记录为依据，探索在先设计检索。整体来看，研究关注通用视觉表征与专业领域匹配标准的结合。
-
-## ✨ 今日亮点
-
-- 开放图像编码器的免训练零件检索能力成为评测重点
-- 多视角渲染与精确几何匹配应用于机械零件检索
-- 专利审查员引证记录为在先设计检索提供评价依据
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261211] Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders | Bhatnagar Vidit, Basak Jayanta, Guha Debashis | FutureCraft；SP Jain School of Global Management | 构建免训练评测基准，考察开放图像编码器从照片检索CAD零件的能力。 | [#905](https://github.com/Larry2000error/Larry-PaperClaw/issues/905) |
-| [20261211] Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files | Bhatnagar Vidit, Basak Jayanta, Guha Debashis | FutureCraft；SP Jain School of Global Management | 基于边界表示的CAD文件，探索机械零件精确几何匹配的零样本检索方法。 | [#906](https://github.com/Larry2000error/Larry-PaperClaw/issues/906) |
-| [20261211] Design Patent Prior-Art Retrieval Grounded in Examiner Citations | Jung Youjin, Lee Noah, Min Hyun-seok, Choi Sungchul | Pukyong National University；Tomocube Inc. | 以专利审查员引证记录为依据，研究外观设计专利的细粒度在先设计检索。 | [#907](https://github.com/Larry2000error/Larry-PaperClaw/issues/907) |
-
-## 🔎 观察
-
-- 视觉相似性与几何一致性对应不同检索目标，评测标准需要区分两者。
-- 三篇论文均未直接涉及遥感影像，多视角检索方法在遥感场景中的适用性仍待验证。
 
 ---
 
