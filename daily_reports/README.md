@@ -7,24 +7,24 @@
 
 今日共检索候选论文 2 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
 
-今日候选列表仅收录一篇杂货商品图像检索论文，尚不足以判断遥感人工智能领域的整体研究趋势。该研究关注如何根据查询图像，从现有商品目录中准确检索出同款商品。研究采用保持商品目录不变的查询适配策略，兼顾检索精度与效率。论文标签还涉及对比学习和难负样本挖掘，为区分外观相似的目标提供了可供关注的技术思路。
+今日候选列表仅收录一篇杂货商品图像检索论文，研究重点是在保持现有商品目录不变的条件下，通过查询端自适应实现高效、精确的商品匹配。研究涉及对比学习与困难负样本挖掘，关注细粒度图像检索中的相似目标区分问题。相关思路对遥感影像检索具有潜在参考价值，但尚缺乏遥感场景下的验证，现有样本不足以判断遥感智能研究的整体趋势。
 
 ## ✨ 今日亮点
 
-- 研究聚焦杂货商品图像检索中的精确同款匹配问题
-- 采用查询端适配策略，保持现有商品目录不变
-- 技术方向涉及对比学习与难负样本挖掘方法
+- 保持商品目录不变，通过查询端自适应优化检索。
+- 结合对比学习与困难负样本挖掘，关注精确商品匹配。
+- 细粒度图像检索思路对遥感相似目标区分具有借鉴潜力。
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 通过保持商品目录不变的查询适配策略，探索高效的同款商品图像检索方法。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
+| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 研究通过保持商品目录不变的查询端自适应方法，实现高效的精确商品图像检索。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
 
 ## 🔎 观察
 
-- 查询端适配有望降低大规模图库的更新成本，实际收益仍需量化验证。
-- 该思路可供遥感细粒度目标检索研究参考，跨领域适用性仍待验证。
+- 查询端自适应有望降低大规模遥感影像库更新带来的计算成本。
+- 困难负样本挖掘或有助于区分外观相似的遥感目标，实际效果仍需验证。
 
 ---
 
