@@ -40,26 +40,28 @@ Powered by OpenClaw🦞
 # [20261213](./202612/20261213.md)
 ## 📌 今日概况
 
-今日共检索候选论文 2 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
+今日共检索候选论文 20 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
 
-今日候选列表仅收录一篇杂货商品图像检索论文，研究重点是在保持现有商品目录不变的条件下，通过查询端自适应实现高效、精确的商品匹配。研究涉及对比学习与困难负样本挖掘，关注细粒度图像检索中的相似目标区分问题。相关思路对遥感影像检索具有潜在参考价值，但尚缺乏遥感场景下的验证，现有样本不足以判断遥感智能研究的整体趋势。
+今日三篇候选论文均围绕视觉检索展开，主要涉及精确商品检索、图文匹配决策和文档图像退化下的检索鲁棒性。研究关注如何在保留既有图库的条件下优化查询、如何判断检索结果中的图文匹配关系，以及如何通过可控的退化程度评估模型稳定性。虽然三篇论文均未直接涉及遥感场景，但相关方法可为遥感影像检索与跨模态匹配研究提供参考。
 
 ## ✨ 今日亮点
 
-- 保持商品目录不变，通过查询端自适应优化检索。
-- 结合对比学习与困难负样本挖掘，关注精确商品匹配。
-- 细粒度图像检索思路对遥感相似目标区分具有借鉴潜力。
+- 保留原有商品图库，通过查询端适配优化精确商品检索
+- 关注图文检索候选对的匹配决策与判定阈值问题
+- 构建退化程度可控的视觉文档检索鲁棒性评测基准
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 研究通过保持商品目录不变的查询端自适应方法，实现高效的精确商品图像检索。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
+| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 提出保留商品目录的查询适配方法，探索高效的精确商品图像检索。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
+| [20261213] Accuracy Is Not a Threshold: Image-Text Matching Decisions on Retrieved Pairs | Beňová Ivana, Gregor Michal, Kopčan Jaroslav, Šimko Marián | Brno University of Technology；Kempelen Institute of Intelligent Technologies | 研究检索候选图文对的匹配决策，探讨准确率与判定阈值之间的关系。 | [#925](https://github.com/Larry2000error/Larry-PaperClaw/issues/925) |
+| [20261213] Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval | Lal Utkarsh, Hegde Anusha, Arjun Vinayak Chikkankod | Manipal Academy of Higher Education；Technological University Dublin | 提出Degradis基准，通过控制图像退化程度评估视觉文档检索的鲁棒性。 | [#926](https://github.com/Larry2000error/Larry-PaperClaw/issues/926) |
 
 ## 🔎 观察
 
-- 查询端自适应有望降低大规模遥感影像库更新带来的计算成本。
-- 困难负样本挖掘或有助于区分外观相似的遥感目标，实际效果仍需验证。
+- 查询端适配策略值得在大规模遥感影像库中验证，以评估其降低图库更新成本的潜力。
+- 遥感跨模态检索评测可进一步关注匹配阈值选择及不同影像退化程度下的性能变化。
 
 ---
 
