@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261216](./202612/20261216.md)
+## 📌 今日概况
+
+今日共检索候选论文 48 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+今日研究主要围绕视觉检索、地理定位与跨视角匹配展开。视觉语言模型在检索相关性建模、商品识别和地理定位推理中的应用持续拓展。定位研究关注预测可靠性与多源证据推理，分别引入保形预测和多模态智能体。同时，跨模态终身学习与特征聚合机制也受到关注，为遥感场景下的跨视角检索、定位与持续学习提供了可借鉴的思路。
+
+## ✨ 今日亮点
+
+- 视觉语言智能体通过动态证据论证开展图像地理定位
+- 保形预测引入视觉地点识别，关注定位结果的可靠性
+- 跨视角匹配研究通过受控实验考察特征聚合机制
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261216] VLM-Guided Cross-Encoders for Scalable Search Relevance | Jenkins Austin, Wang Han, Shih Sheng-Min, Mukuntha Narayanan Sundararaman, Liu Bonnie, Pathak Manas, Cheung Pak-Ming, Chen Xi, Konow Roberto | Pinterest, Inc. | 利用视觉语言模型指导交叉编码器训练，探索可扩展的搜索相关性建模方法。 | [#936](https://github.com/Larry2000error/Larry-PaperClaw/issues/936) |
+| [20261216] Conformal Prediction for Reliable Visual Place Recognition | Amanuel S. Gebreyesus, Alkhatib Amr, Lowry Stephanie | Institution unavailable | 将保形预测引入视觉地点识别，通过不确定性量化增强定位结果的可靠性。 | [#937](https://github.com/Larry2000error/Larry-PaperClaw/issues/937) |
+| [20261216] GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents | Pan Hongling, Wang Ruoxuan, Tong Hao, Lin Yuhui, Zhao Yuhang, Wu Kaidong, Jing Xiang, Zhang Ying | Peking University；Beijing Tongming Lake Information Technology Application Innovation Center；Tongji University；Shuleader Corp | 提出GeoVerdict框架，利用视觉语言智能体的动态证据论证开展图像地理定位。 | [#938](https://github.com/Larry2000error/Larry-PaperClaw/issues/938) |
+| [20261216] Decoupled Backbone Adaptation and Adapter Recovery for Modality-Incremental and Lifelong Person Re-Identification | Deng Yongtai, Zuo Jialong, Zhou Hanyu, Jin Rui, Xu Huiying, Zhu Xinzhong, Sang Nong, Gao Changxin | Huazhong University of Science and Technology；Zhejiang Normal University | 解耦主干网络适配与适配器恢复，探索模态增量及终身行人重识别方法。 | [#939](https://github.com/Larry2000error/Larry-PaperClaw/issues/939) |
+| [20261216] Beyond the Top-K: Iterative Retrieval Refinement Lets a Weak Retriever Identify Products | Du Siqi, Peng Zhiyuan, Zhang Yuwen, Shi Wen, Wu Guanchu, Xue Bing | Harvard University；Santa Clara University；Stanford University；Harvard Medical School；University of California, Los Angeles；Washington University in St. Louis | 通过迭代优化检索结果，探索弱检索器突破初始候选集限制的商品识别方法。 | [#940](https://github.com/Larry2000error/Larry-PaperClaw/issues/940) |
+| [20261216] Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching | Fang Xinyue, Huang Dong, Zhang Aoqian, Shuzhi Sam Ge | National University of Singapore | 在冻结视觉编码器的条件下，系统考察特征聚合对跨视角装配状态匹配的影响。 | [#941](https://github.com/Larry2000error/Larry-PaperClaw/issues/941) |
+
+## 🔎 观察
+
+- 地理定位研究正从单纯预测位置向证据推理与不确定性量化拓展。
+- 迭代检索与特征聚合研究提示，优化匹配流程可能是提升跨视角检索能力的重要途径。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261215](./202612/20261215.md)
 ## 📌 今日概况
 
@@ -72,38 +107,6 @@ Powered by OpenClaw🦞
 
 - 时序路径优化与证据建模或可为多时相遥感影像中的事件检索提供参考。
 - 扩散先验与非对称编码器值得在跨传感器遥感检索中探索，实际效果仍需验证。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261213](./202612/20261213.md)
-## 📌 今日概况
-
-今日共检索候选论文 20 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
-
-今日三篇候选论文均围绕视觉检索展开，主要涉及精确商品检索、图文匹配决策和文档图像退化下的检索鲁棒性。研究关注如何在保留既有图库的条件下优化查询、如何判断检索结果中的图文匹配关系，以及如何通过可控的退化程度评估模型稳定性。虽然三篇论文均未直接涉及遥感场景，但相关方法可为遥感影像检索与跨模态匹配研究提供参考。
-
-## ✨ 今日亮点
-
-- 保留原有商品图库，通过查询端适配优化精确商品检索
-- 关注图文检索候选对的匹配决策与判定阈值问题
-- 构建退化程度可控的视觉文档检索鲁棒性评测基准
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261213] Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation | Snehal Singh Tomar, Maleky Ali, Karuturi Pradeep, Shishir Kumar Prasad | Stony Brook University；Instacart | 提出保留商品目录的查询适配方法，探索高效的精确商品图像检索。 | [#911](https://github.com/Larry2000error/Larry-PaperClaw/issues/911) |
-| [20261213] Accuracy Is Not a Threshold: Image-Text Matching Decisions on Retrieved Pairs | Beňová Ivana, Gregor Michal, Kopčan Jaroslav, Šimko Marián | Brno University of Technology；Kempelen Institute of Intelligent Technologies | 研究检索候选图文对的匹配决策，探讨准确率与判定阈值之间的关系。 | [#925](https://github.com/Larry2000error/Larry-PaperClaw/issues/925) |
-| [20261213] Degradis: A Severity-Controlled Corruption-Robustness Benchmark for Visual Document Retrieval | Lal Utkarsh, Hegde Anusha, Arjun Vinayak Chikkankod | Manipal Academy of Higher Education；Technological University Dublin | 提出Degradis基准，通过控制图像退化程度评估视觉文档检索的鲁棒性。 | [#926](https://github.com/Larry2000error/Larry-PaperClaw/issues/926) |
-
-## 🔎 观察
-
-- 查询端适配策略值得在大规模遥感影像库中验证，以评估其降低图库更新成本的潜力。
-- 遥感跨模态检索评测可进一步关注匹配阈值选择及不同影像退化程度下的性能变化。
 
 ---
 
