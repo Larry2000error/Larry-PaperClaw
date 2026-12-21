@@ -2,6 +2,39 @@
 
 最近三天日报（最新在前）：
 
+# [20261217](./202612/20261217.md)
+## 📌 今日概况
+
+今日共检索候选论文 58 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+今日四篇论文主要围绕地理感知检索、跨模态图像定位与视觉检索效率展开。其中三篇聚焦图像与地理空间的关联，分别探索地点感知的遥感图文检索、基于地球嵌入场的街景定位，以及利用激光雷达点云进行图像定位。另一篇研究视觉后期交互检索中的投影头与索引压缩问题，关注检索特征的紧凑表示与存储效率。
+
+## ✨ 今日亮点
+
+- 地点感知机制为遥感图文检索引入地理空间约束
+- 地球嵌入场与三维点云为图像定位提供不同技术路径
+- 视觉后期交互检索研究关注投影头与索引压缩的关系
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261217] HierGeo: Place-Aware Image-Text Retrieval for Earth Observation | Patle Shubham, Muhammad Zaigham Zaheer, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence | HierGeo将地点感知引入对地观测图文检索，关注语义与地理信息的关联。 | [#943](https://github.com/Larry2000error/Larry-PaperClaw/issues/943) |
+| [20261217] Street to Earth: Image Geo-localization with Earth Embedding Fields | Zeng Zichao, Liu Junyuan, Wang Xinglei, Cheng Yitai, Klemmer Konstantin, Cheng Tao, Haworth James, Boehm Jan | Institution unavailable | 利用地球嵌入场开展街景图像地理定位，探索地球表征与街景影像的关联。 | [#944](https://github.com/Larry2000error/Larry-PaperClaw/issues/944) |
+| [20261217] CloudCLIP: Leveraging Point Clouds for Geolocalization of Images | Oberweis Noah, Fiz Beltran, State Radu | University of Luxembourg | CloudCLIP结合激光雷达点云与对比学习，探索跨模态图像地理定位。 | [#945](https://github.com/Larry2000error/Larry-PaperClaw/issues/945) |
+| [20261217] Already Compressed: A Study of Projection Heads and Index Compression in Visual Late-Interaction Retrieval | Průšek Michal, Veselý Matyáš, Franc Jiří | Czech Technical University in Prague；Czech Academy of Sciences | 研究视觉后期交互检索中的投影头与索引压缩，考察向量二值化等压缩方法。 | [#946](https://github.com/Larry2000error/Larry-PaperClaw/issues/946) |
+
+## 🔎 观察
+
+- 地理信息不仅是图像定位的预测目标，也可作为跨模态检索的匹配依据。
+- 地球嵌入与三维点云代表两类空间参照，其跨区域泛化能力值得进一步比较。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261216](./202612/20261216.md)
 ## 📌 今日概况
 
@@ -70,43 +103,6 @@ Powered by OpenClaw🦞
 
 - 跨视角定位研究呈现从全局特征匹配向局部对应关系与几何约束探索的趋势。
 - 困难负样本的信息泄漏风险提示，跨模态检索评测还需关注候选库的构造偏差。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261214](./202612/20261214.md)
-## 📌 今日概况
-
-今日共检索候选论文 57 篇；关键词+LLM 智能匹配遥感交叉论文 8 篇；最终纳入日报 8 篇。
-
-今日候选论文主要聚焦多模态检索、跨模态表征与行人重识别，研究重点涵盖细粒度生成式对齐、时序路径优化以及资源受限条件下的自适应检索。部分工作进一步探索智能体深度搜索、扩散先验和可解释概念建模，并将相似性检索拓展至细胞成像与中世纪手稿分析。本期暂无直接面向遥感场景的论文，但相关方法对遥感跨模态检索与多时相影像分析具有潜在借鉴价值。
-
-## ✨ 今日亮点
-
-- 生成式对齐与时序路径优化成为视频检索研究的重要方向
-- 智能体深度搜索与扩散先验为行人重识别提供新思路
-- 资源自适应与可解释性受到多模态检索研究关注
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261214] FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search | Qi Xiaohua, Li Zan, Jiang Xiaoze, Zhuo Jingwei, Zhan Kaiqiao, Li Xuanping | Kuaishou Technology | FiGen通过细粒度条件生成与对齐机制增强短视频搜索预排序中的特征交互。 | [#913](https://github.com/Larry2000error/Larry-PaperClaw/issues/913) |
-| [20261214] TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video | Tran Minh-Huy, Nguyen Minh-Khoi, Vo Van-Thinh, Nguyen-Tran Anh-Quan, Nguyen Duy-Tan, Loi Nguyen Khanh | HCMUT EE Machine Learning & IoT Lab；Ho Chi Minh City University of Technology；VNU-HCM | TEMPO-P通过证据感知的时序路径优化实现有序多模态视频事件检索。 | [#914](https://github.com/Larry2000error/Larry-PaperClaw/issues/914) |
-| [20261214] Adaptive Multimodal Video Retrieval under Resource Constraints for Known-Item Search | Son Q. D. Phan, Nguyen Hoang-Quan, Hong Phuc Nguyen Ho, Chu Minh-Nguyen, Tien Dung Nguyen, Vo Van-Thinh, Doan Nhat-Tan, Loi Nguyen Khanh | HCMUT EE Machine Learning & IoT Lab；Ho Chi Minh City University of Technology；VNU-HCM | 面向资源受限环境，探索结合稀疏与稠密检索的硬件自适应视频搜索方法。 | [#915](https://github.com/Larry2000error/Larry-PaperClaw/issues/915) |
-| [20261214] ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces | Poirson Patrick, Huynh Chuong, Mahadev Rohan, Deng Rui, Xue David, Wu Hao-Yu, Kislyuk Dmitry | Pinterest Inc. | ALiCE采用非对称编码器，在固定嵌入空间中实现多模态组合图像检索。 | [#916](https://github.com/Larry2000error/Larry-PaperClaw/issues/916) |
-| [20261214] CLUE-ReID: Benchmarking Investigative Person Re-Identification with Agentic Deep Search | Yang Yutong, Wang Wenxuan, Liu Shuo, Hu Peng, Yang Mouxing, Peng Xi | Sichuan University；National Key Laboratory of Fundamental Algorithms and Models for Engineering Simulation | CLUE-ReID构建调查式行人重识别基准，探索智能体驱动的跨摄像头深度搜索。 | [#917](https://github.com/Larry2000error/Larry-PaperClaw/issues/917) |
-| [20261214] Rethinking Diffusion for VI-ReIDa: From Pixels to Priors | Li Qing, Xiao Jiesheng, Chen Junzhou, Yan Chuan, Peng Xiaojiang | Institution unavailable | 重新审视扩散模型在可见光与红外行人重识别中的作用，从像素生成转向先验利用。 | [#918](https://github.com/Larry2000error/Larry-PaperClaw/issues/918) |
-| [20261214] BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts | Musiał Sebastian, Szymocha Michał, Zeppelzauer Matthias, Zieliński Bartosz, Danel Tomasz, Rymarczyk Dawid | Jagiellonian University；AGH University of Krakow；University of Applied Sciences St. Pölten；Ardigen SA | BRUSH利用染色层面的可解释概念构建概念瓶颈模型，支持细胞成像跨模态检索。 | [#927](https://github.com/Larry2000error/Larry-PaperClaw/issues/927) |
-| [20261214] FlourishFinder: Expert-Guided Similarity Search for Medieval Pen Flourishing | Kibler Florian, Huber Jakob, Miloradović Aleksandar, Müller Tiffany, San-Diego Franz-Steven, Schmidt Raphael, Wu Christina, Chegini Mohammad, Babic Andreas, Seidl Markus, Zeppelzauer Matthias, Slijepčević Djordje | University of Applied Sciences St. Pölten | FlourishFinder结合专家指导与度量学习，实现中世纪手稿装饰笔画的相似性检索。 | [#928](https://github.com/Larry2000error/Larry-PaperClaw/issues/928) |
-
-## 🔎 观察
-
-- 时序路径优化与证据建模或可为多时相遥感影像中的事件检索提供参考。
-- 扩散先验与非对称编码器值得在跨传感器遥感检索中探索，实际效果仍需验证。
 
 ---
 
