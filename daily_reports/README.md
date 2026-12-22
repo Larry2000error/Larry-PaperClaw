@@ -2,6 +2,37 @@
 
 最近三天日报（最新在前）：
 
+# [20261218](./202612/20261218.md)
+## 📌 今日概况
+
+今日共检索候选论文 42 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+今日两篇论文聚焦目标重识别，分别关注长期视频跟踪中的身份一致性，以及跨光谱、跨视角条件下的行人匹配。前者面向群养动物的长期监测，探索利用视觉基础模型与局部特征支持个体纵向分析；后者面向包括空地检索在内的多种场景，结合正交特征对齐与特定网络层的跨视角学习。两项研究的共同关注点是如何在观测条件变化时保持个体身份的可辨识性。
+
+## ✨ 今日亮点
+
+- 群养动物长期视频跟踪引入个体重识别机制
+- 视觉基础模型与局部特征用于动物个体识别
+- 空地行人检索结合跨光谱对齐与跨视角学习
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261218] A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis | Yang Haiyu, Sharma Sumit, Liu Enhong, Hostens Miel | Cornell University | 结合DINOv3与局部特征构建重识别层，支持群养动物长期跟踪与纵向分析。 | [#948](https://github.com/Larry2000error/Larry-PaperClaw/issues/948) |
+| [20261218] OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification | Zhao Yujian, Xu Haoxuan, Liu Hankun, Li Bo, Niu Guanglin | Institution unavailable | OSFAL结合正交跨光谱特征对齐与特定层跨视角学习，面向多场景行人重识别。 | [#949](https://github.com/Larry2000error/Larry-PaperClaw/issues/949) |
+
+## 🔎 观察
+
+- 长期跟踪与空地检索虽应用不同，但都需要提取跨观测条件稳定的身份特征。
+- 跨光谱与跨视角差异可能同时影响空地检索，值得分别评估两类因素的影响。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261217](./202612/20261217.md)
 ## 📌 今日概况
 
@@ -63,46 +94,6 @@ Powered by OpenClaw🦞
 
 - 地理定位研究正从单纯预测位置向证据推理与不确定性量化拓展。
 - 迭代检索与特征聚合研究提示，优化匹配流程可能是提升跨视角检索能力的重要途径。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261215](./202612/20261215.md)
-## 📌 今日概况
-
-今日共检索候选论文 58 篇；关键词+LLM 智能匹配遥感交叉论文 11 篇；最终纳入日报 11 篇。
-
-今日11篇候选论文中，无人机地理定位与跨视角行人重识别是主要研究方向。地理定位研究围绕空间频谱增强、旋转感知和零样本密集特征匹配展开，探索不同视角下的图像对应关系。行人重识别则关注空地特征对齐与多模态协同学习。此外，目标尺度、时空上下文及困难负样本引发的信息泄漏问题，也受到检索领域研究者的关注。
-
-## ✨ 今日亮点
-
-- 无人机与卫星跨视角定位探索频域增强和零样本匹配
-- 空地行人重识别引入球面流匹配与多模态专家学习
-- 跨模态检索研究关注困难负样本造成的信息泄漏风险
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261215] Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models | Xu Fan, Mathansingh Yahanaa, Luis A. Leiva | University of Luxembourg | 利用生成式多模态大语言模型重构查询，探索文化遗产藏品的组合图像检索。 | [#920](https://github.com/Larry2000error/Larry-PaperClaw/issues/920) |
-| [20261215] SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization | Huang Weidong, Yang Zhou, Wang Pu, Nie Sheng, Xi Xiaohuan, Wang Zijia, Wang Cheng | Institution unavailable | 基于DINOv3引入空间频谱与极坐标频域增强，用于无人机与卫星跨视角定位。 | [#921](https://github.com/Larry2000error/Larry-PaperClaw/issues/921) |
-| [20261215] Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification | Zhang Pingping, Huo Yakun, Hao Shuai, Peng Yizhuang, Liu Yang | Dalian University of Technology；Inner Mongolia Normal University；Amazon | 提出跨视角球面流匹配方法，结合特征净化实现空地行人重识别。 | [#922](https://github.com/Larry2000error/Larry-PaperClaw/issues/922) |
-| [20261215] Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark | Wu Fuhu, He Zhixing, Wan Xixi, Wang Zi, Zheng Aihua, Geng Dong | Institution unavailable | 构建多模态航拍行人重识别新基准，并提出模态与视角协同专家学习方法。 | [#923](https://github.com/Larry2000error/Larry-PaperClaw/issues/923) |
-| [20261215] Dual-Fovea Retrieval and the Role of Object Scale in Frozen Vision Encoders | Luo Binhan, Nie Wenhua, Ma Ching-Wen | National Yang Ming Chiao Tung University；National Taiwan University | 提出双焦点检索方法，研究目标尺度对冻结视觉编码器检索表现的影响。 | [#924](https://github.com/Larry2000error/Larry-PaperClaw/issues/924) |
-| [20261215] Searching Places in Historical Photo Archives by Fusing Complementary Visual Features | Sebastian Ratan, Müller-Budack Eric, Hoppe Anett, Ewerth Ralph | TIB – Leibniz Information Centre for Science and Technology；L3S Research Center；Marburg University；hessian.AI | 融合互补视觉特征与倒数排名融合策略，探索历史照片档案中的地点检索。 | [#929](https://github.com/Larry2000error/Larry-PaperClaw/issues/929) |
-| [20261215] Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search | Xiao Jiuhong, Zhang Ning, Bojko Adrian, Loianno Giuseppe | Institution unavailable | 结合旋转感知单应性估计与不确定性引导航向搜索，实现无人机热红外定位。 | [#930](https://github.com/Larry2000error/Larry-PaperClaw/issues/930) |
-| [20261215] When HardNegatives Give Away the Answer in Cross-Modal Retrieval | Fang Menghao | Tianjin University | 研究跨模态检索中困难负样本的构造方式及其可能引发的候选库信息泄漏。 | [#931](https://github.com/Larry2000error/Larry-PaperClaw/issues/931) |
-| [20261215] REEL: Learning a Video Retriever to Match Event Order and Local Content | Choi Seonwoo, Kim Dong-Hee, Ko Juyeon, Choi Youngju, Il Hyeon Mun, Hyunwoo J. Kim, Kim Donghyun | Korea University；KT；KAIST | 提出兼顾事件顺序辨别与局部内容匹配的视频检索方法，关注部分相关性检索。 | [#932](https://github.com/Larry2000error/Larry-PaperClaw/issues/932) |
-| [20261215] When Does Surrounding Traffic Help Vehicle Re-Identification? | Kim Seungjin, Roger Figueroa Quintero, Katariya Vinit | University of Wyoming | 研究周边交通信息在车辆重识别中的适用条件，分析时空上下文的辅助作用。 | [#934](https://github.com/Larry2000error/Larry-PaperClaw/issues/934) |
-| [20261215] TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization | Pan Cong, Tang Yueqiang, Li Wentong, Qin Jie | Nanjing University of Aeronautics and Astronautics | 提出基于密集差分视觉标记匹配的零样本无人机与卫星跨视角地理定位方法。 | [#935](https://github.com/Larry2000error/Larry-PaperClaw/issues/935) |
-
-## 🔎 观察
-
-- 跨视角定位研究呈现从全局特征匹配向局部对应关系与几何约束探索的趋势。
-- 困难负样本的信息泄漏风险提示，跨模态检索评测还需关注候选库的构造偏差。
 
 ---
 
