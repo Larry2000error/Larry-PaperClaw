@@ -2,6 +2,36 @@
 
 最近三天日报（最新在前）：
 
+# [20261220](./202612/20261220.md)
+## 📌 今日概况
+
+今日共检索候选论文 33 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
+
+今日仅收录一篇论文，研究聚焦视觉表征的极限压缩，探索如何以更低的存储成本支持图像检索与视觉语言理解。研究利用残差向量量化，将单张图像的特征压缩至2至16字节，并分析不同压缩程度下语义信息的保留情况。结果显示，场景类别比物体属性和数量更容易保留。这一方向可为大规模遥感影像库的存储与检索提供参考，具体效果仍需验证。
+
+## ✨ 今日亮点
+
+- 残差向量量化将单张图像特征压缩至2至16字节
+- 同一套压缩编码可同时支持图像检索与视觉问答
+- 极限压缩下场景类别比物体属性和数量更易保留
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261220] Vision at the Edge of Compression | Kalcher Maximilian | ETH Zurich | 研究利用残差向量量化压缩图像特征，以少量字节同时支持图像检索和视觉语言理解。 | [#953](https://github.com/Larry2000error/Larry-PaperClaw/issues/953) |
+
+## 🔎 观察
+
+- 紧凑视觉编码有望降低大规模遥感影像库的特征存储成本。
+- 遥感小目标识别与精细地物分类可能对压缩造成的信息损失更为敏感。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261219](./202612/20261219.md)
 ## 📌 今日概况
 
@@ -56,39 +86,6 @@ Powered by OpenClaw🦞
 
 - 长期跟踪与空地检索虽应用不同，但都需要提取跨观测条件稳定的身份特征。
 - 跨光谱与跨视角差异可能同时影响空地检索，值得分别评估两类因素的影响。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261217](./202612/20261217.md)
-## 📌 今日概况
-
-今日共检索候选论文 58 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日四篇论文主要围绕地理感知检索、跨模态图像定位与视觉检索效率展开。其中三篇聚焦图像与地理空间的关联，分别探索地点感知的遥感图文检索、基于地球嵌入场的街景定位，以及利用激光雷达点云进行图像定位。另一篇研究视觉后期交互检索中的投影头与索引压缩问题，关注检索特征的紧凑表示与存储效率。
-
-## ✨ 今日亮点
-
-- 地点感知机制为遥感图文检索引入地理空间约束
-- 地球嵌入场与三维点云为图像定位提供不同技术路径
-- 视觉后期交互检索研究关注投影头与索引压缩的关系
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261217] HierGeo: Place-Aware Image-Text Retrieval for Earth Observation | Patle Shubham, Muhammad Zaigham Zaheer, Khan Salman | Mohamed bin Zayed University of Artificial Intelligence | HierGeo将地点感知引入对地观测图文检索，关注语义与地理信息的关联。 | [#943](https://github.com/Larry2000error/Larry-PaperClaw/issues/943) |
-| [20261217] Street to Earth: Image Geo-localization with Earth Embedding Fields | Zeng Zichao, Liu Junyuan, Wang Xinglei, Cheng Yitai, Klemmer Konstantin, Cheng Tao, Haworth James, Boehm Jan | Institution unavailable | 利用地球嵌入场开展街景图像地理定位，探索地球表征与街景影像的关联。 | [#944](https://github.com/Larry2000error/Larry-PaperClaw/issues/944) |
-| [20261217] CloudCLIP: Leveraging Point Clouds for Geolocalization of Images | Oberweis Noah, Fiz Beltran, State Radu | University of Luxembourg | CloudCLIP结合激光雷达点云与对比学习，探索跨模态图像地理定位。 | [#945](https://github.com/Larry2000error/Larry-PaperClaw/issues/945) |
-| [20261217] Already Compressed: A Study of Projection Heads and Index Compression in Visual Late-Interaction Retrieval | Průšek Michal, Veselý Matyáš, Franc Jiří | Czech Technical University in Prague；Czech Academy of Sciences | 研究视觉后期交互检索中的投影头与索引压缩，考察向量二值化等压缩方法。 | [#946](https://github.com/Larry2000error/Larry-PaperClaw/issues/946) |
-
-## 🔎 观察
-
-- 地理信息不仅是图像定位的预测目标，也可作为跨模态检索的匹配依据。
-- 地球嵌入与三维点云代表两类空间参照，其跨区域泛化能力值得进一步比较。
 
 ---
 
