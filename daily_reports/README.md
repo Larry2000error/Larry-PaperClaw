@@ -2,6 +2,38 @@
 
 最近三天日报（最新在前）：
 
+# [20261221](./202612/20261221.md)
+## 📌 今日概况
+
+今日共检索候选论文 61 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
+
+今日候选论文聚焦多模态检索与语义表示学习，研究涵盖遥感图像组合检索、开放词汇目标检索与拓扑建图，以及多事件视频文本检索。其中，遥感方向关注视觉细节与文本引导信息的细粒度融合，其他研究则分别探索空间拓扑关系和事件间交互的建模方法。整体来看，如何利用结构化语义信息改善跨模态匹配，是本期研究的共同关注点。
+
+## ✨ 今日亮点
+
+- 遥感组合图像检索聚焦视觉细节与文本语义的精细融合
+- 视觉语言模型结合拓扑建图，探索开放词汇目标检索
+- 多事件视频文本检索引入事件驱动的交互建模机制
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261221] STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models | Iván del Pino, Garrell Anaís, Sanfeliu Alberto | Institution unavailable | 利用视觉语言模型开展开放词汇目标检索与语义拓扑建图研究。 | [#955](https://github.com/Larry2000error/Larry-PaperClaw/issues/955) |
+| [20261221] FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval | Wang Shuhuai, Cao Zhi, Pei Songwei, Liu Bingfeng, Huang Yuanzhou, Chai Duo, Li Qian, Wang Shangguang | Beijing University of Posts and Telecommunications | 通过视觉细节聚合与文本引导的细粒度语义组合开展遥感图像检索。 | [#956](https://github.com/Larry2000error/Larry-PaperClaw/issues/956) |
+| [20261221] From Event to Representation: Exploiting Event-Driven Interaction Modeling in Multi-event Video-Text Retrieval | Xia Hou, Fu Zheren, Ling Fangcan, Mao Zhendong | Institution unavailable | 通过事件驱动的交互建模学习多事件表示，服务于视频文本跨模态检索。 | [#957](https://github.com/Larry2000error/Larry-PaperClaw/issues/957) |
+
+## 🔎 观察
+
+- 细粒度语义组合有望帮助遥感检索更准确地区分视觉相似但语义不同的场景。
+- 空间拓扑与事件交互建模为遥感时空语义检索提供了值得探索的思路。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261220](./202612/20261220.md)
 ## 📌 今日概况
 
@@ -55,37 +87,6 @@ Powered by OpenClaw🦞
 
 - 基础模型特征能否替代时序信息，仍需结合具体定位场景进行判断。
 - 当日样本仅有一篇，尚不足以据此判断遥感人工智能领域的整体研究趋势。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261218](./202612/20261218.md)
-## 📌 今日概况
-
-今日共检索候选论文 42 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
-
-今日两篇论文聚焦目标重识别，分别关注长期视频跟踪中的身份一致性，以及跨光谱、跨视角条件下的行人匹配。前者面向群养动物的长期监测，探索利用视觉基础模型与局部特征支持个体纵向分析；后者面向包括空地检索在内的多种场景，结合正交特征对齐与特定网络层的跨视角学习。两项研究的共同关注点是如何在观测条件变化时保持个体身份的可辨识性。
-
-## ✨ 今日亮点
-
-- 群养动物长期视频跟踪引入个体重识别机制
-- 视觉基础模型与局部特征用于动物个体识别
-- 空地行人检索结合跨光谱对齐与跨视角学习
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261218] A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis | Yang Haiyu, Sharma Sumit, Liu Enhong, Hostens Miel | Cornell University | 结合DINOv3与局部特征构建重识别层，支持群养动物长期跟踪与纵向分析。 | [#948](https://github.com/Larry2000error/Larry-PaperClaw/issues/948) |
-| [20261218] OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification | Zhao Yujian, Xu Haoxuan, Liu Hankun, Li Bo, Niu Guanglin | Institution unavailable | OSFAL结合正交跨光谱特征对齐与特定层跨视角学习，面向多场景行人重识别。 | [#949](https://github.com/Larry2000error/Larry-PaperClaw/issues/949) |
-
-## 🔎 观察
-
-- 长期跟踪与空地检索虽应用不同，但都需要提取跨观测条件稳定的身份特征。
-- 跨光谱与跨视角差异可能同时影响空地检索，值得分别评估两类因素的影响。
 
 ---
 
