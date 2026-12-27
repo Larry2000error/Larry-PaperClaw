@@ -2,6 +2,39 @@
 
 最近三天日报（最新在前）：
 
+# [20261223](./202612/20261223.md)
+## 📌 今日概况
+
+今日共检索候选论文 51 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
+
+12月23日的四篇候选论文聚焦三维定位、视觉语言组合建模和组合图像检索。其中，两篇检索论文分别关注文档图像中需要修改的局部区域，以及如何按用户意图组织检索技能；另两篇分别探索如何用统一匹配在多视角图像中定位物体，以及如何用句法关系指导视觉语言模型学习组合语义。候选信息未说明这些方法是否在遥感数据上验证。
+
+## ✨ 今日亮点
+
+- 三维定位研究结合多视角彩色图像和点提示，通过统一匹配定位物体实例。
+- 视觉语言研究借助句法依存关系指导子空间蒸馏，聚焦组合语义。
+- 两篇组合检索论文分别关注文档局部编辑和无需训练的意图导向检索。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261223] ALBUM: Asset Localization By Unified Matching | Gao Huachen, Zhang Xin, Zhang Youjia, Wu Sibo, Zhou Wending, Liu Bingbing, Chen Anpei | Westlake University；Zhejiang University；HUST；Huawei Noah’s Ark Lab | 通过统一匹配处理多视角彩色图像和点提示，开展物体实例定位与三维重建。 | [#967](https://github.com/Larry2000error/Larry-PaperClaw/issues/967) |
+| [20261223] S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models | Luo Siqi, Zhou Yuanjun, Yan Zhenglin, Cao Zhuohao, Ouyang Chun | College of Intelligent Robotics and Advanced Manufacturing, Fudan University | 利用句法依存关系指导子空间蒸馏，面向视觉语言模型的组合语义学习。 | [#968](https://github.com/Larry2000error/Larry-PaperClaw/issues/968) |
+| [20261223] Composed Document Image Retrieval via Edit-Localized Patch Prediction | Rawlekar Samyak, Wu Yuanwei, Ruan Zhiyuan, Regmi Paribesh, Patel Pallav, Wang Hongcheng, Ahuja Narendra | University of Illinois at Urbana-Champaign；Amazon | 通过预测文档图像中需要编辑的局部图块，开展结合参考图像与编辑要求的检索。 | [#969](https://github.com/Larry2000error/Larry-PaperClaw/issues/969) |
+| [20261223] SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval | Tang Yuanmin, Li Lin, Du Yang, Gao Yuan, Mancini Massimiliano, Song Jun, Gou Gaopeng, Xiong Gang, Qiu Meikang, Yu Cheng, Zheng Bo | Institute of Information Engineering, Chinese Academy of Sciences；Alibaba Group；University of Trento；Augusta University | 借助多模态大模型，按用户意图组织检索技能和约束，无需额外训练即可执行组合图像检索。 | [#970](https://github.com/Larry2000error/Larry-PaperClaw/issues/970) |
+
+## 🔎 观察
+
+- 两篇检索工作着力点不同：一篇要找准改哪里，另一篇要把检索意图拆成可执行的约束。
+- 这些方法可为遥感目标定位和图像检索提供思路，但能否迁移仍需用遥感数据验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261222](./202612/20261222.md)
 ## 📌 今日概况
 
@@ -63,36 +96,6 @@ Powered by OpenClaw🦞
 
 - 细粒度语义组合有望帮助遥感检索区分整体场景相似但局部属性不同的图像。
 - 事件关系与多视角互补建模可为遥感时序分析和跨视角目标关联提供方法借鉴。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261220](./202612/20261220.md)
-## 📌 今日概况
-
-今日共检索候选论文 33 篇；关键词+LLM 智能匹配遥感交叉论文 1 篇；最终纳入日报 1 篇。
-
-今日收录的论文聚焦视觉表征的极限压缩，探索如何以极低的存储成本同时支持大规模图像检索与视觉语言模型推理。研究采用残差向量量化，将单张图像的特征压缩至2至16字节，并分析不同压缩程度下视觉语义的保留情况。相关方法为海量遥感影像的高效存储、跨模态检索与智能解译提供了潜在思路，但其在遥感场景中的有效性仍需验证。([arxiv.org](https://arxiv.org/abs/2612.33490))
-
-## ✨ 今日亮点
-
-- 单张图像特征压缩至2至16字节，显著降低存储需求
-- 同一压缩编码可支持图像检索与视觉语言模型推理
-- 极限压缩下场景语义较易保留，属性与计数信息损失明显
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261220] Vision at the Edge of Compression | Kalcher Maximilian | ETH Zurich | 利用残差向量量化将图像特征压缩至字节级，同时支持图像检索与视觉语言模型推理。 | [#953](https://github.com/Larry2000error/Larry-PaperClaw/issues/953) |
-
-## 🔎 观察
-
-- 字节级视觉表征有望降低海量遥感影像的索引成本，提升大规模检索效率。
-- 细粒度信息在极限压缩下容易丢失，遥感小目标识别与计数任务仍需谨慎评估。
 
 ---
 
