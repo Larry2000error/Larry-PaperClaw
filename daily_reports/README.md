@@ -2,6 +2,41 @@
 
 最近三天日报（最新在前）：
 
+# [20261230](./202612/20261230.md)
+## 📌 今日概况
+
+今日共检索候选论文 41 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+12月30日的六篇候选论文集中在视觉匹配、检索与识别。与遥感定位直接相关的是有限视野下的地面到卫星定位，研究利用不确定性与地理证据重排候选结果；另一项定位研究尝试将事件相机数据与彩色地图匹配。其余论文考察冻结视觉模型的特征处理、视觉文档的稀疏检索、电影镜头检索及第一人称视频中的人员识别，为比较不同场景下的视觉匹配思路提供了参考。
+
+## ✨ 今日亮点
+
+- 地面到卫星定位从候选重排入手，应对地面图像视野有限的问题。
+- 事件相机定位研究尝试把事件数据与已有彩色地图对齐。
+- 冻结视觉模型的稠密匹配基准比较了特征中心化与白化。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261230] Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching | Scharr Luca, Acuaviva Pablo, Favaro Paolo | Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching；Raw cosine Center only 60 58.68 58.62；Center Then Whiten；Whiten only Center Then Whiten 45Dec Recall；the smaller angle to the query. In this example, only centering followed by whitening selects the true match over unrelated content at the | 以冻结的视觉Transformer为对象，比较先中心化再白化等特征处理方式在稠密匹配中的表现。 | [#988](https://github.com/Larry2000error/Larry-PaperClaw/issues/988) |
+| [20261230] Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View | Zhang Hongyang, Yin Hongrui, Wang Maonan, Wang Ziyi, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong | 针对有限视野下的地面到卫星定位，利用不确定性引导智能体结合地理证据重排候选结果。 | [#989](https://github.com/Larry2000error/Larry-PaperClaw/issues/989) |
+| [20261230] Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations | Hsu Tz-Huan, Lin Jimmy | David R. Cheriton School of Computer Science；University of Waterloo | 将学习得到的稀疏表示与智能体搜索结合，探索利用倒排索引检索视觉文档。 | [#990](https://github.com/Larry2000error/Larry-PaperClaw/issues/990) |
+| [20261230] SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization | Jose E. Lorenzo, Juan F. Quintero, Pedro R. Felix, Enrique D. Gallardo | University of Guadalajara | 通过风格化数据增强，研究如何降低视觉风格差异对电影动作识别和镜头检索的影响。 | [#991](https://github.com/Larry2000error/Larry-PaperClaw/issues/991) |
+| [20261230] From Events to Places: Learning to Localize with Events in RGB Maps | Shao Xingyu, He Mengfan, Chen Chao, Sun Liangzheng, Sun Yongzhao, Meng Ziyang | Tsinghua University；Beijing Information Science and Technology University | 利用场所监督学习局部图块匹配，研究如何用事件相机数据在彩色地图中定位。 | [#992](https://github.com/Larry2000error/Larry-PaperClaw/issues/992) |
+| [20261230] EgoHID: Video-based Human Identification from an Egocentric Perspective | Cao Shiwen, Shen Chuanfu, Zhou Zirui, Li Lingfei, Manuel J. Marín-Jiménez, Yu Shiqi | Southern University of Science and Technology；University of Electronic Science and Technology of China；University of Córdoba | 研究如何从第一人称视角拍摄的视频中识别人员身份，涉及人员检索与多人跟踪。 | [#993](https://github.com/Larry2000error/Larry-PaperClaw/issues/993) |
+
+## 🔎 观察
+
+- 两项定位研究面对的难点不同：地面到卫星定位面临视角和视野差异，事件相机定位则需跨模态匹配。
+- 稠密匹配基准与候选重排分别关注特征处理和结果排序，不能仅凭题目判断哪一环节更能改善定位。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261229](./202612/20261229.md)
 ## 📌 今日概况
 
@@ -63,37 +98,6 @@ Powered by OpenClaw🦞
 
 - 只有航拍定位直接面向遥感任务；其他四篇可作方法参考，但不能据此判断其在遥感中的效果。
 - 长视频检索与长期记忆都关注如何筛选信息，但前者侧重视频表示，后者侧重按问题找证据。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261227](./202612/20261227.md)
-## 📌 今日概况
-
-今日共检索候选论文 21 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
-
-12月27日的两篇候选论文分别关注跨模态相似度和跨视角地理配准。前者研究如何在图文相似度模型中协同擦除指定概念，关注模型在比较图像和文本时使用哪些信息；后者尝试用生成式视角合成缩小地面与航拍影像的视角差异，服务于跨视角匹配和相机位姿估计。两项工作都涉及信息对齐，但处理的是不同类型的差异。
-
-## ✨ 今日亮点
-
-- 协同概念擦除关注如何从图文相似度模型中移除指定概念。
-- GeoBridge尝试用生成式视角合成连接地面与航拍影像。
-- 跨视角地理配准涉及地空影像匹配与相机位姿估计。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261227] Coordinated Concept Erasure for Multimodal Similarity Models | Cohen Saar, Michael J. Wooldridge | University of Oxford | 研究如何在多模态相似度模型中协同擦除指定概念，涉及零协方差与双线性相似度。 | [#973](https://github.com/Larry2000error/Larry-PaperClaw/issues/973) |
-| [20261227] GeoBridge: Geo-Registration between Ground and Aerial Images via Generative View Bridging | Wang Luo, Liu Miaomiao, Yu Jingyi, Shi Yujiao | ShanghaiTech University；Australian National University | GeoBridge借助生成式视角合成，研究地面影像与航拍影像之间的地理配准。 | [#974](https://github.com/Larry2000error/Larry-PaperClaw/issues/974) |
-
-## 🔎 观察
-
-- 图文概念擦除与地空配准都涉及对齐，但前者关注语义信息，后者关注几何对应。
-- 生成视角有望缩小地空影像差异，但能否改善配准仍需匹配和位姿误差的实验结果支持。
 
 ---
 
