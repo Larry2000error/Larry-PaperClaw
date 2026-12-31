@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261228](./202612/20261228.md)
+## 📌 今日概况
+
+今日共检索候选论文 47 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+12月28日的五篇候选论文中，与遥感直接相关的是大范围航拍视觉定位，重点是如何匹配航拍图像与卫星图像。其余四篇来自相邻领域，分别关注跨数据集脑电图像检索、多模态长视频表示、借助群体线索搜人，以及从长期记忆中检索视觉证据。贯穿这些工作的一个问题是：当数据来源不同、视频较长或目标线索分散时，怎样找到与查询最相关的信息。
+
+## ✨ 今日亮点
+
+- 航拍定位研究用深度解耦的地标传输方法，处理航拍图像与卫星图像的匹配。
+- 长视频研究关注时空尺度、视觉词元分配与不同粒度的检索查询。
+- 长期多模态记忆研究关注如何找到问题明确指向的视觉证据。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261228] MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval | Zou Yihang, Tan Junpeng, Qing Chunmei, Liang Ruixi, Wei Haichuan, Wu Gao, Luo Wanxiang, Li Haodong, Xu Xiangmin, Zheng Yefeng | South China University of Technology；Westlake University；Harbin Institute of Technology；The Chinese University of Hong Kong | 在测试阶段对齐不同数据集的脑电反应，以应对脑电到图像检索中的数据差异。 | [#976](https://github.com/Larry2000error/Larry-PaperClaw/issues/976) |
+| [20261228] GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization | He Mengfan, Sun Liangzheng, Shao Xingyu, Li Chunyu, Chen Chao, Meng Ziyang | Institution unavailable | 提出深度解耦的地标传输方法，通过航拍图像与卫星图像匹配实现大范围视觉定位。 | [#977](https://github.com/Larry2000error/Larry-PaperClaw/issues/977) |
+| [20261228] Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings | Guo Zhuoning, Song Tingyu, Li Mingxin, Zhang Yanzhao, Long Dingkun, Xie Pengjun, Chu Xiaowen | AI Thrust, HKUST(GZ)；Tongyi Lab, Alibaba Group | 研究多模态视频表示的时空规模规律，涉及长视频检索、查询粒度和视觉词元分配。 | [#978](https://github.com/Larry2000error/Larry-PaperClaw/issues/978) |
+| [20261228] Contextual Person Search with Extended Identity | Zheng Peng, Qin Jie, Yan Yichao, Cheng Xiaogang, Sebe Nicu | Institution unavailable | 将群体语境纳入扩展身份表示，通过多部分匹配为人物搜索补充线索。 | [#979](https://github.com/Larry2000error/Larry-PaperClaw/issues/979) |
+| [20261228] InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory | Ji Suozhao, Wu Baodong, Wu Yuxuan, Wang Zehao, Xia Lei, Zhu Zhenhua, Li Boxun, Dai Guohao, Wang Yu | Infinigence-AI；Tsinghua University；Tongji University；Shanghai Jiao Tong University | 面向长期多模态记忆，结合证据预算与会话级重排，检索问题指定的视觉证据。 | [#980](https://github.com/Larry2000error/Larry-PaperClaw/issues/980) |
+
+## 🔎 观察
+
+- 只有航拍定位直接面向遥感任务；其他四篇可作方法参考，但不能据此判断其在遥感中的效果。
+- 长视频检索与长期记忆都关注如何筛选信息，但前者侧重视频表示，后者侧重按问题找证据。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261227](./202612/20261227.md)
 ## 📌 今日概况
 
@@ -59,41 +93,6 @@ Powered by OpenClaw🦞
 
 - 两篇检索工作着力点不同：一篇要找准改哪里，另一篇要把检索意图拆成可执行的约束。
 - 这些方法可为遥感目标定位和图像检索提供思路，但能否迁移仍需用遥感数据验证。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261222](./202612/20261222.md)
-## 📌 今日概况
-
-今日共检索候选论文 54 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 6 篇。
-
-今日六篇论文主要围绕视觉定位、视觉检索与多模态重识别展开。视觉定位方面，研究分别探索基于三维高斯表示的查询条件点预测，以及融合栅格与射线几何的无人机对地图定位。检索与重识别方面，最优传输、语言引导的特征融合和反事实稀疏匹配成为研究切入点，重点关注几何结构保持与分布偏移下的鲁棒性。此外，动物视频重识别基准进一步关注视频帧数与个体识别之间的关系。
-
-## ✨ 今日亮点
-
-- 栅格与射线几何相结合，探索无人机对地图的前馈式定位
-- 查询条件点预测为三维高斯视觉定位提供新的匹配思路
-- 语言引导的多模态融合兼顾语义信息与几何结构保持
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261222] Wasserstein-Barycenter Parts for Robust Visual Retrieval | Dao Sy Duy Minh, Tran Chi Nguyen, Huynh Trung-Kiet, Pham Phu-Hoa, Phu Quy Nguyen Lam, Tran-Thanh Long | University of Science, Vietnam National University, Ho Chi Minh City；University of Warwick | 基于最优传输与瓦瑟斯坦重心构建局部特征表示，旨在增强视觉检索鲁棒性。 | [#960](https://github.com/Larry2000error/Larry-PaperClaw/issues/960) |
-| [20261222] Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization | Li Zizhuo, Lu Yifan, Le Jiajun, Jiang Xingyu, Tang Linfeng, Zhang Hao, Ma Jiayi | Wuhan University；Suzhou Institute of Wuhan University；Huazhong University of Science and Technology | 引入查询条件点预测，探索三维高斯视觉定位中的二维与三维匹配问题。 | [#961](https://github.com/Larry2000error/Larry-PaperClaw/issues/961) |
-| [20261222] LAMP: Language-Modulated Geometric Preservation for Multi-Modal Object Re-Identification | Li Shuying, Su Chao, Li Yongxiang, Hu Peng, Peng Dezhong, Sun Yuan | Sichuan University；Southwest Jiaotong University | 通过语言调制动态路由与几何原型对齐，探索多模态目标重识别的自适应融合。 | [#962](https://github.com/Larry2000error/Larry-PaperClaw/issues/962) |
-| [20261222] How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification | Petermann Jan, Jonas Leo Mueller, Deyerler Julian, Süskind Jonas, Brehm Ingrid, Simon Ralph, Clapham Melanie, Beery Sara, Eskofier Bjoern, Zuerl Matthias | LMU Hospital；Munich Center for Machine Learning (MCML)；FAU Erlangen-Nürnberg；Nuremberg Zoo；BearID Project；MIT；LMU Munich；Helmholtz Zentrum München | 构建多模态动物视频重识别基准，考察视频帧数对个体识别的影响。 | [#963](https://github.com/Larry2000error/Larry-PaperClaw/issues/963) |
-| [20261222] R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization | Ye Yibin, Teng Xichao, Chen Shuo, Song Xiaokai, Yu Qifeng, Li Zhang | Institution unavailable | 结合栅格与射线几何表示，通过前馈式位姿回归实现无人机对地图定位。 | [#964](https://github.com/Larry2000error/Larry-PaperClaw/issues/964) |
-| [20261222] Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks | Dong Guangyuan, Zhang Jiaxin, Li Zihao, Shen Fei, Dhahbi Sami, Dammak Bouthaina, Wang Yu, Liu Lei, Chen Zepeng, Zhou Xuehao, Tian Zhen, Li Yizhen, Liu Bingchen, Wang Zhengshan, Sai Han | Institution unavailable | 将反事实学习与稀疏匹配结合，旨在增强相机网络检索对分布偏移的鲁棒性。 | [#965](https://github.com/Larry2000error/Larry-PaperClaw/issues/965) |
-
-## 🔎 观察
-
-- 两项定位研究均强调几何信息的显式建模，为跨视角遥感定位提供了可借鉴的思路。
-- 检索与重识别研究对结构保持和分布偏移的关注，体现出面向复杂应用环境的研究取向。
 
 ---
 
