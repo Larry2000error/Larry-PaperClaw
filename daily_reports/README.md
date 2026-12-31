@@ -2,6 +2,40 @@
 
 最近三天日报（最新在前）：
 
+# [20261229](./202612/20261229.md)
+## 📌 今日概况
+
+今日共检索候选论文 38 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+
+12月29日的五篇候选论文主要关注如何适配、读取和传递已有的视觉或多模态表征。研究覆盖未见类别的实例重识别、医学图像与报告匹配、视频行为识别、软件时序图检索，以及传输受限时的属性检索。几篇论文分别从对比评分、结构化读取和特征选择入手，讨论如何为具体任务保留有用信息。这批候选没有直接研究遥感应用。
+
+## ✨ 今日亮点
+
+- 基础模型适配聚焦未见类别，关注实例重识别能否跨类别泛化。
+- 医学图文匹配和软件时序图检索分别从评分与结构入手。
+- 视频行为识别与受限传输分别关注如何读取和传递已有特征。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261229] AnyReID: Unlock Powerful Representations with Foundation Model Adaptation for Generalizable Re-Identification on Unseen Categories | Klepachevskyi Dmytro, Leshchyshyn Markiian, Wong Alexander, Ebadi Ashkan, Rambhatla Sirisha, Chen Yuhao | University of Waterloo；National Research Council Canada | 通过适配基础模型，探索如何将实例重识别推广到训练时未见过的类别。 | [#982](https://github.com/Larry2000error/Larry-PaperClaw/issues/982) |
+| [20261229] GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models | Md Rakibul Haque, KM Arefeen Sultan, Kataria Tushar, Elhabian Shireen | Kahlert School of Computing, University of Utah；Scientific Computing and Imaging Institute, University of Utah | 从学习得到的高斯耦合中推导对比评分，用于医学图像与报告的匹配。 | [#983](https://github.com/Larry2000error/Larry-PaperClaw/issues/983) |
+| [20261229] Reading Behavior from Frozen Video Tokens via Structured Slot Readouts | Zhu Yiwen, Liu Shuo, Liu Jinyi, Ye Haonan, Liu Shuang, Yang Jing-Wen | Tencent Games GIGA Team；Tianjin University | 从冻结的视频标记中以结构化槽位读取信息，用于识别手与物体的交互等行为。 | [#984](https://github.com/Larry2000error/Larry-PaperClaw/issues/984) |
+| [20261229] Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning | Wang Chenyang, Jawariya Niyati, Isaac Joseph, Roychowdhury Sujoy | Ericsson R&D | 采用基于图族的对比微调，让统一建模语言时序图的检索考虑图的结构。 | [#985](https://github.com/Larry2000error/Larry-PaperClaw/issues/985) |
+| [20261229] What Must Cross a Narrow Perception Interface Depends on What the Sender Lacks | Xu Xin, Liu Jason, Liu Yang, Hyun Ki Cho | Carnegie Mellon University；San Francisco State University；Eragon Research | 研究属性检索中，发送端缺少哪些信息会影响有限传输预算下应传递的特征。 | [#986](https://github.com/Larry2000error/Larry-PaperClaw/issues/986) |
+
+## 🔎 观察
+
+- 几篇论文都利用已有表征，但分别调整适配、评分或读取方式，不能把这些改动视为同一种方法。
+- 未见类别泛化与受限特征传输值得遥感任务借鉴，但是否有效仍需在遥感数据上验证。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261228](./202612/20261228.md)
 ## 📌 今日概况
 
@@ -60,39 +94,6 @@ Powered by OpenClaw🦞
 
 - 图文概念擦除与地空配准都涉及对齐，但前者关注语义信息，后者关注几何对应。
 - 生成视角有望缩小地空影像差异，但能否改善配准仍需匹配和位姿误差的实验结果支持。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261223](./202612/20261223.md)
-## 📌 今日概况
-
-今日共检索候选论文 51 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-12月23日的四篇候选论文聚焦三维定位、视觉语言组合建模和组合图像检索。其中，两篇检索论文分别关注文档图像中需要修改的局部区域，以及如何按用户意图组织检索技能；另两篇分别探索如何用统一匹配在多视角图像中定位物体，以及如何用句法关系指导视觉语言模型学习组合语义。候选信息未说明这些方法是否在遥感数据上验证。
-
-## ✨ 今日亮点
-
-- 三维定位研究结合多视角彩色图像和点提示，通过统一匹配定位物体实例。
-- 视觉语言研究借助句法依存关系指导子空间蒸馏，聚焦组合语义。
-- 两篇组合检索论文分别关注文档局部编辑和无需训练的意图导向检索。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261223] ALBUM: Asset Localization By Unified Matching | Gao Huachen, Zhang Xin, Zhang Youjia, Wu Sibo, Zhou Wending, Liu Bingbing, Chen Anpei | Westlake University；Zhejiang University；HUST；Huawei Noah’s Ark Lab | 通过统一匹配处理多视角彩色图像和点提示，开展物体实例定位与三维重建。 | [#967](https://github.com/Larry2000error/Larry-PaperClaw/issues/967) |
-| [20261223] S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models | Luo Siqi, Zhou Yuanjun, Yan Zhenglin, Cao Zhuohao, Ouyang Chun | College of Intelligent Robotics and Advanced Manufacturing, Fudan University | 利用句法依存关系指导子空间蒸馏，面向视觉语言模型的组合语义学习。 | [#968](https://github.com/Larry2000error/Larry-PaperClaw/issues/968) |
-| [20261223] Composed Document Image Retrieval via Edit-Localized Patch Prediction | Rawlekar Samyak, Wu Yuanwei, Ruan Zhiyuan, Regmi Paribesh, Patel Pallav, Wang Hongcheng, Ahuja Narendra | University of Illinois at Urbana-Champaign；Amazon | 通过预测文档图像中需要编辑的局部图块，开展结合参考图像与编辑要求的检索。 | [#969](https://github.com/Larry2000error/Larry-PaperClaw/issues/969) |
-| [20261223] SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval | Tang Yuanmin, Li Lin, Du Yang, Gao Yuan, Mancini Massimiliano, Song Jun, Gou Gaopeng, Xiong Gang, Qiu Meikang, Yu Cheng, Zheng Bo | Institute of Information Engineering, Chinese Academy of Sciences；Alibaba Group；University of Trento；Augusta University | 借助多模态大模型，按用户意图组织检索技能和约束，无需额外训练即可执行组合图像检索。 | [#970](https://github.com/Larry2000error/Larry-PaperClaw/issues/970) |
-
-## 🔎 观察
-
-- 两篇检索工作着力点不同：一篇要找准改哪里，另一篇要把检索意图拆成可执行的约束。
-- 这些方法可为遥感目标定位和图像检索提供思路，但能否迁移仍需用遥感数据验证。
 
 ---
 
