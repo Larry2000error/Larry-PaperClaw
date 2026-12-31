@@ -2,6 +2,37 @@
 
 最近三天日报（最新在前）：
 
+# [20261227](./202612/20261227.md)
+## 📌 今日概况
+
+今日共检索候选论文 21 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+12月27日的两篇候选论文分别关注跨模态相似度和跨视角地理配准。前者研究如何在图文相似度模型中协同擦除指定概念，关注模型在比较图像和文本时使用哪些信息；后者尝试用生成式视角合成缩小地面与航拍影像的视角差异，服务于跨视角匹配和相机位姿估计。两项工作都涉及信息对齐，但处理的是不同类型的差异。
+
+## ✨ 今日亮点
+
+- 协同概念擦除关注如何从图文相似度模型中移除指定概念。
+- GeoBridge尝试用生成式视角合成连接地面与航拍影像。
+- 跨视角地理配准涉及地空影像匹配与相机位姿估计。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261227] Coordinated Concept Erasure for Multimodal Similarity Models | Cohen Saar, Michael J. Wooldridge | University of Oxford | 研究如何在多模态相似度模型中协同擦除指定概念，涉及零协方差与双线性相似度。 | [#973](https://github.com/Larry2000error/Larry-PaperClaw/issues/973) |
+| [20261227] GeoBridge: Geo-Registration between Ground and Aerial Images via Generative View Bridging | Wang Luo, Liu Miaomiao, Yu Jingyi, Shi Yujiao | ShanghaiTech University；Australian National University | GeoBridge借助生成式视角合成，研究地面影像与航拍影像之间的地理配准。 | [#974](https://github.com/Larry2000error/Larry-PaperClaw/issues/974) |
+
+## 🔎 观察
+
+- 图文概念擦除与地空配准都涉及对齐，但前者关注语义信息，后者关注几何对应。
+- 生成视角有望缩小地空影像差异，但能否改善配准仍需匹配和位姿误差的实验结果支持。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261223](./202612/20261223.md)
 ## 📌 今日概况
 
@@ -63,39 +94,6 @@ Powered by OpenClaw🦞
 
 - 两项定位研究均强调几何信息的显式建模，为跨视角遥感定位提供了可借鉴的思路。
 - 检索与重识别研究对结构保持和分布偏移的关注，体现出面向复杂应用环境的研究取向。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261221](./202612/20261221.md)
-## 📌 今日概况
-
-今日共检索候选论文 61 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-今日研究主要围绕跨模态检索、语义建图与跨视角目标跟踪展开。遥感图像检索进一步关注细粒度语义组合，探索视觉细节与文本引导信息的融合。相关领域则聚焦视觉语言模型驱动的目标检索与拓扑建图、多事件视频中的交互关系建模，以及多视角信息互补。整体来看，研究重点正从全局语义匹配延伸至局部细节、对象关系与复杂场景的联合理解。
-
-## ✨ 今日亮点
-
-- 遥感组合图像检索关注视觉细节与文本语义的精细融合
-- 视觉语言模型推动开放词汇目标检索与拓扑建图结合
-- 事件交互建模与多视角融合成为复杂场景理解的重要方向
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261221] STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models | Iván del Pino, Garrell Anaís, Sanfeliu Alberto | Institution unavailable | 利用视觉语言模型结合语义拓扑建图，探索开放词汇目标检索与场景表示。 | [#955](https://github.com/Larry2000error/Larry-PaperClaw/issues/955) |
-| [20261221] FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval | Wang Shuhuai, Cao Zhi, Pei Songwei, Liu Bingfeng, Huang Yuanzhou, Chai Duo, Li Qian, Wang Shangguang | Beijing University of Posts and Telecommunications | 通过视觉细节聚合与文本引导的细粒度语义组合，开展遥感组合图像检索。 | [#956](https://github.com/Larry2000error/Larry-PaperClaw/issues/956) |
-| [20261221] From Event to Representation: Exploiting Event-Driven Interaction Modeling in Multi-event Video-Text Retrieval | Xia Hou, Fu Zheren, Ling Fangcan, Mao Zhendong | Institution unavailable | 通过事件驱动的交互建模学习事件表征，探索多事件视频与文本的跨模态对齐。 | [#957](https://github.com/Larry2000error/Larry-PaperClaw/issues/957) |
-| [20261221] Complementary Views, Unified Descriptions: Cross-View Semantic Multi-Object Tracking | Li Jiaqi, Zhou Yuan, Cui Bokai, Li Qixiang | Institution unavailable | 融合不同视角的互补信息，构建统一的行人语义描述以支持跨视角多目标跟踪。 | [#959](https://github.com/Larry2000error/Larry-PaperClaw/issues/959) |
-
-## 🔎 观察
-
-- 细粒度语义组合有望帮助遥感检索区分整体场景相似但局部属性不同的图像。
-- 事件关系与多视角互补建模可为遥感时序分析和跨视角目标关联提供方法借鉴。
 
 ---
 
