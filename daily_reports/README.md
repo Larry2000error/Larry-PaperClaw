@@ -2,6 +2,37 @@
 
 最近三天日报（最新在前）：
 
+# [20261231](./202612/20261231.md)
+## 📌 今日概况
+
+今日共检索候选论文 7 篇；关键词+LLM 智能匹配遥感交叉论文 2 篇；最终纳入日报 2 篇。
+
+12月31日的两篇候选论文分别关注车辆检索与视觉地点识别，前者讨论用于区分车辆身份的特征何时可能拖累检索，并提出不依赖目标域标签的子空间校准；后者关注跨图像识别中的测试批次泄漏，以及批次顺序对基准评估和机器人定位的意义。两篇论文共同提醒读者，解读识别成绩时，既要看特征是否适合任务，也要看测试样本之间是否共享了信息。
+
+## ✨ 今日亮点
+
+- 车辆检索研究关注身份判别特征可能拖累检索的问题。
+- 子空间校准不需要目标域标签，为车辆检索提供一种适配思路。
+- 视觉地点识别研究关注跨图像注意力中的测试批次泄漏。
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261231] When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels | Wang Yu, Yang Hongyu | Institution unavailable | 讨论身份判别特征何时可能损害车辆检索，并提出无需目标域标签的子空间校准。 | [#995](https://github.com/Larry2000error/Larry-PaperClaw/issues/995) |
+| [20261231] Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation | Azwad Raza Chowdhury | Institution unavailable | 探讨跨图像视觉地点识别中的测试批次泄漏及其对基准评估和机器人定位的影响。 | [#996](https://github.com/Larry2000error/Larry-PaperClaw/issues/996) |
+
+## 🔎 观察
+
+- 特征能区分车辆身份，不代表它在目标域也适合检索，仍需通过目标域评估验证。
+- 若测试图像之间可以交换信息，解读基准成绩时就应说明批次如何组成与排序。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261230](./202612/20261230.md)
 ## 📌 今日概况
 
@@ -64,39 +95,6 @@ Powered by OpenClaw🦞
 
 - 候选工作分别调整表征、读取方式和匹配分数，现有信息不足以判断哪一环节更值得优先改进。
 - 未见类别重识别可为遥感目标检索提供思路，但仍需在遥感影像上检验跨类别表现。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261228](./202612/20261228.md)
-## 📌 今日概况
-
-今日共检索候选论文 47 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
-
-本期四篇论文分属航空视觉地理定位、视频检索、行人搜索和多模态记忆。与遥感直接相关的是航空影像与卫星影像的匹配，研究面向大范围地理定位，采用深度解耦的地标传输方法。其余三篇分别关注长视频中视觉词元如何分配、如何利用群体上下文搜索行人，以及如何从长期记忆中找回问题所指的视觉证据。四篇虽应用不同，但都涉及从大量视觉信息中找出与任务相关的线索。
-
-## ✨ 今日亮点
-
-- 航空地理定位研究用深度解耦的地标传输方法匹配航空与卫星影像。
-- 长视频检索研究关注时空尺度变化与视觉词元分配。
-- 行人搜索利用群体上下文，多模态记忆按问题查找视觉证据。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261228] GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization | He Mengfan, Sun Liangzheng, Shao Xingyu, Li Chunyu, Chen Chao, Meng Ziyang | Institution unavailable | 提出深度解耦的地标传输方法，面向大范围航空视觉地理定位中的航空与卫星影像匹配。 | [#977](https://github.com/Larry2000error/Larry-PaperClaw/issues/977) |
-| [20261228] Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings | Guo Zhuoning, Song Tingyu, Li Mingxin, Zhang Yanzhao, Long Dingkun, Xie Pengjun, Chu Xiaowen | AI Thrust, HKUST(GZ)；Tongyi Lab, Alibaba Group | 研究多模态视频嵌入的时空缩放规律，关注视觉词元分配和不同粒度的长视频检索查询。 | [#978](https://github.com/Larry2000error/Larry-PaperClaw/issues/978) |
-| [20261228] Contextual Person Search with Extended Identity | Zheng Peng, Qin Jie, Yan Yichao, Cheng Xiaogang, Sebe Nicu | Institution unavailable | 将群体上下文纳入行人身份描述，并通过多部分匹配开展行人搜索。 | [#979](https://github.com/Larry2000error/Larry-PaperClaw/issues/979) |
-| [20261228] InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory | Ji Suozhao, Wu Baodong, Wu Yuxuan, Wang Zehao, Xia Lei, Zhu Zhenhua, Li Boxun, Dai Guohao, Wang Yu | Infinigence-AI；Tsinghua University；Tongji University；Shanghai Jiao Tong University | 面向长期多模态记忆，研究如何按问题检索相应的视觉证据，并在会话层面重新排序。 | [#980](https://github.com/Larry2000error/Larry-PaperClaw/issues/980) |
-
-## 🔎 观察
-
-- 四篇中仅航空地理定位直接面向遥感，其余工作可作方法参考，但不能据此判断遥感应用效果。
-- 长视频检索关注如何分配视觉词元，长期记忆关注如何找回证据，两者处理的是信息筛选的不同环节。
 
 ---
 
