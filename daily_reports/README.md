@@ -74,30 +74,29 @@ Powered by OpenClaw🦞
 # [20261228](./202612/20261228.md)
 ## 📌 今日概况
 
-今日共检索候选论文 47 篇；关键词+LLM 智能匹配遥感交叉论文 5 篇；最终纳入日报 5 篇。
+今日共检索候选论文 47 篇；关键词+LLM 智能匹配遥感交叉论文 4 篇；最终纳入日报 4 篇。
 
-12月28日的五篇候选论文中，与遥感直接相关的是大范围航拍视觉定位，重点是如何匹配航拍图像与卫星图像。其余四篇来自相邻领域，分别关注跨数据集脑电图像检索、多模态长视频表示、借助群体线索搜人，以及从长期记忆中检索视觉证据。贯穿这些工作的一个问题是：当数据来源不同、视频较长或目标线索分散时，怎样找到与查询最相关的信息。
+本期四篇论文分属航空视觉地理定位、视频检索、行人搜索和多模态记忆。与遥感直接相关的是航空影像与卫星影像的匹配，研究面向大范围地理定位，采用深度解耦的地标传输方法。其余三篇分别关注长视频中视觉词元如何分配、如何利用群体上下文搜索行人，以及如何从长期记忆中找回问题所指的视觉证据。四篇虽应用不同，但都涉及从大量视觉信息中找出与任务相关的线索。
 
 ## ✨ 今日亮点
 
-- 航拍定位研究用深度解耦的地标传输方法，处理航拍图像与卫星图像的匹配。
-- 长视频研究关注时空尺度、视觉词元分配与不同粒度的检索查询。
-- 长期多模态记忆研究关注如何找到问题明确指向的视觉证据。
+- 航空地理定位研究用深度解耦的地标传输方法匹配航空与卫星影像。
+- 长视频检索研究关注时空尺度变化与视觉词元分配。
+- 行人搜索利用群体上下文，多模态记忆按问题查找视觉证据。
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261228] MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval | Zou Yihang, Tan Junpeng, Qing Chunmei, Liang Ruixi, Wei Haichuan, Wu Gao, Luo Wanxiang, Li Haodong, Xu Xiangmin, Zheng Yefeng | South China University of Technology；Westlake University；Harbin Institute of Technology；The Chinese University of Hong Kong | 在测试阶段对齐不同数据集的脑电反应，以应对脑电到图像检索中的数据差异。 | [#976](https://github.com/Larry2000error/Larry-PaperClaw/issues/976) |
-| [20261228] GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization | He Mengfan, Sun Liangzheng, Shao Xingyu, Li Chunyu, Chen Chao, Meng Ziyang | Institution unavailable | 提出深度解耦的地标传输方法，通过航拍图像与卫星图像匹配实现大范围视觉定位。 | [#977](https://github.com/Larry2000error/Larry-PaperClaw/issues/977) |
-| [20261228] Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings | Guo Zhuoning, Song Tingyu, Li Mingxin, Zhang Yanzhao, Long Dingkun, Xie Pengjun, Chu Xiaowen | AI Thrust, HKUST(GZ)；Tongyi Lab, Alibaba Group | 研究多模态视频表示的时空规模规律，涉及长视频检索、查询粒度和视觉词元分配。 | [#978](https://github.com/Larry2000error/Larry-PaperClaw/issues/978) |
-| [20261228] Contextual Person Search with Extended Identity | Zheng Peng, Qin Jie, Yan Yichao, Cheng Xiaogang, Sebe Nicu | Institution unavailable | 将群体语境纳入扩展身份表示，通过多部分匹配为人物搜索补充线索。 | [#979](https://github.com/Larry2000error/Larry-PaperClaw/issues/979) |
-| [20261228] InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory | Ji Suozhao, Wu Baodong, Wu Yuxuan, Wang Zehao, Xia Lei, Zhu Zhenhua, Li Boxun, Dai Guohao, Wang Yu | Infinigence-AI；Tsinghua University；Tongji University；Shanghai Jiao Tong University | 面向长期多模态记忆，结合证据预算与会话级重排，检索问题指定的视觉证据。 | [#980](https://github.com/Larry2000error/Larry-PaperClaw/issues/980) |
+| [20261228] GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization | He Mengfan, Sun Liangzheng, Shao Xingyu, Li Chunyu, Chen Chao, Meng Ziyang | Institution unavailable | 提出深度解耦的地标传输方法，面向大范围航空视觉地理定位中的航空与卫星影像匹配。 | [#977](https://github.com/Larry2000error/Larry-PaperClaw/issues/977) |
+| [20261228] Demystifying Spatiotemporal Scaling Laws of Multimodal Video Embeddings | Guo Zhuoning, Song Tingyu, Li Mingxin, Zhang Yanzhao, Long Dingkun, Xie Pengjun, Chu Xiaowen | AI Thrust, HKUST(GZ)；Tongyi Lab, Alibaba Group | 研究多模态视频嵌入的时空缩放规律，关注视觉词元分配和不同粒度的长视频检索查询。 | [#978](https://github.com/Larry2000error/Larry-PaperClaw/issues/978) |
+| [20261228] Contextual Person Search with Extended Identity | Zheng Peng, Qin Jie, Yan Yichao, Cheng Xiaogang, Sebe Nicu | Institution unavailable | 将群体上下文纳入行人身份描述，并通过多部分匹配开展行人搜索。 | [#979](https://github.com/Larry2000error/Larry-PaperClaw/issues/979) |
+| [20261228] InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory | Ji Suozhao, Wu Baodong, Wu Yuxuan, Wang Zehao, Xia Lei, Zhu Zhenhua, Li Boxun, Dai Guohao, Wang Yu | Infinigence-AI；Tsinghua University；Tongji University；Shanghai Jiao Tong University | 面向长期多模态记忆，研究如何按问题检索相应的视觉证据，并在会话层面重新排序。 | [#980](https://github.com/Larry2000error/Larry-PaperClaw/issues/980) |
 
 ## 🔎 观察
 
-- 只有航拍定位直接面向遥感任务；其他四篇可作方法参考，但不能据此判断其在遥感中的效果。
-- 长视频检索与长期记忆都关注如何筛选信息，但前者侧重视频表示，后者侧重按问题找证据。
+- 四篇中仅航空地理定位直接面向遥感，其余工作可作方法参考，但不能据此判断遥感应用效果。
+- 长视频检索关注如何分配视觉词元，长期记忆关注如何找回证据，两者处理的是信息筛选的不同环节。
 
 ---
 
