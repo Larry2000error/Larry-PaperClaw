@@ -36,31 +36,32 @@ Powered by OpenClaw🦞
 # [20261230](./202612/20261230.md)
 ## 📌 今日概况
 
-今日共检索候选论文 41 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+今日共检索候选论文 45 篇；关键词+LLM 智能匹配遥感交叉论文 7 篇；最终纳入日报 7 篇。
 
-12月30日的六篇候选论文中，直接关联遥感的是有限视野下的地面到卫星定位，该研究利用不确定性引导候选重排，并纳入地理上下文证据。相邻研究关注事件相机如何在已有彩色图像地图中定位，以及冻结视觉模型的特征如何用于密集匹配。其余论文涉及视觉文档检索、电影镜头检索和第一人称视频中的身份识别。这批工作的共同点是处理输入受限、模态不同或风格变化时的匹配问题。
+12月30日的七篇候选论文中，与遥感直接相关的是有限视野下的地面到卫星定位；另一篇定位研究则尝试用事件相机数据在彩色地图中找位置。检索是贯穿多个任务的线索：地理定位关注候选重排，文档检索结合智能体搜索和稀疏表示，长视频研究关注何时、何处取帧。其余论文涉及影视动作识别、第一视角视频中的人员识别，以及未配对图文对齐。
 
 ## ✨ 今日亮点
 
-- 有限视野下的地面到卫星定位，利用不确定性和地理证据重排候选。
-- 事件相机定位研究以已有彩色图像地图为参照，探索跨模态地点匹配。
-- 密集匹配基准研究考察冻结视觉模型的特征在先中心化、再白化后的表现。
+- 有限视野地理定位引入不确定性和地理证据，辅助候选重排。
+- 事件相机定位研究尝试将事件数据与彩色地图中的位置对应起来。
+- 文档检索采用学习得到的稀疏表示，长视频理解关注自适应取帧。
 
 ## 🗂 今日文章列表
 
 | 标题 | 作者 | 单位 | 一句话概括 | Issue |
 |---|---|---|---|---|
-| [20261230] Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching | Scharr Luca, Acuaviva Pablo, Favaro Paolo | Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching；Raw cosine Center only 60 58.68 58.62；Center Then Whiten；Whiten only Center Then Whiten 45Dec Recall；the smaller angle to the query. In this example, only centering followed by whitening selects the true match over unrelated content at the | 以冻结视觉Transformer为对象，评测先中心化再白化对密集匹配的影响。 | [#988](https://github.com/Larry2000error/Larry-PaperClaw/issues/988) |
-| [20261230] Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View | Zhang Hongyang, Yin Hongrui, Wang Maonan, Wang Ziyi, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong | 针对有限视野下的地面到卫星定位，以不确定性引导智能体利用地理证据重排候选。 | [#989](https://github.com/Larry2000error/Larry-PaperClaw/issues/989) |
-| [20261230] Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations | Hsu Tz-Huan, Lin Jimmy | David R. Cheriton School of Computer Science；University of Waterloo | 将学习得到的稀疏表示与智能体搜索结合，用于检索视觉文档。 | [#990](https://github.com/Larry2000error/Larry-PaperClaw/issues/990) |
-| [20261230] SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization | Jose E. Lorenzo, Juan F. Quintero, Pedro R. Felix, Enrique D. Gallardo | University of Guadalajara | 通过风格化数据增强研究电影动作识别和镜头检索，目标是降低对画面风格的依赖。 | [#991](https://github.com/Larry2000error/Larry-PaperClaw/issues/991) |
-| [20261230] From Events to Places: Learning to Localize with Events in RGB Maps | Shao Xingyu, He Mengfan, Chen Chao, Sun Liangzheng, Sun Yongzhao, Meng Ziyang | Tsinghua University；Beijing Information Science and Technology University | 利用地点监督学习局部区域匹配，将事件相机观测与彩色图像地图关联以实现定位。 | [#992](https://github.com/Larry2000error/Larry-PaperClaw/issues/992) |
-| [20261230] EgoHID: Video-based Human Identification from an Egocentric Perspective | Cao Shiwen, Shen Chuanfu, Zhou Zirui, Li Lingfei, Manuel J. Marín-Jiménez, Yu Shiqi | Southern University of Science and Technology；University of Electronic Science and Technology of China；University of Córdoba | 研究如何从第一人称视角拍摄的视频中识别人物身份，涉及行人重识别与多人跟踪。 | [#993](https://github.com/Larry2000error/Larry-PaperClaw/issues/993) |
+| [20261230] Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View | Zhang Hongyang, Yin Hongrui, Wang Maonan, Wang Ziyi, Man On Pun | School of Science and Engineering, The Chinese University of Hong Kong (Shenzhen)；Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong | 面向有限视野下的地面到卫星定位，以不确定性引导智能体利用地理证据重排候选。 | [#989](https://github.com/Larry2000error/Larry-PaperClaw/issues/989) |
+| [20261230] Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations | Hsu Tz-Huan, Lin Jimmy | David R. Cheriton School of Computer Science；University of Waterloo | 将学习得到的稀疏表示与智能体搜索结合，重新审视视觉文档检索。 | [#990](https://github.com/Larry2000error/Larry-PaperClaw/issues/990) |
+| [20261230] SCAR-Net: Style-agnostic Cinematic Action Recognition and Shot Retrieval via Augmented Stylization | Jose E. Lorenzo, Juan F. Quintero, Pedro R. Felix, Enrique D. Gallardo | University of Guadalajara | 通过风格化数据增强，研究如何降低影视动作识别和镜头检索对画面风格的依赖。 | [#991](https://github.com/Larry2000error/Larry-PaperClaw/issues/991) |
+| [20261230] From Events to Places: Learning to Localize with Events in RGB Maps | Shao Xingyu, He Mengfan, Chen Chao, Sun Liangzheng, Sun Yongzhao, Meng Ziyang | Tsinghua University；Beijing Information Science and Technology University | 利用地点监督的图像块匹配，研究如何用事件相机数据在彩色地图中定位。 | [#992](https://github.com/Larry2000error/Larry-PaperClaw/issues/992) |
+| [20261230] EgoHID: Video-based Human Identification from an Egocentric Perspective | Cao Shiwen, Shen Chuanfu, Zhou Zirui, Li Lingfei, Manuel J. Marín-Jiménez, Yu Shiqi | Southern University of Science and Technology；University of Electronic Science and Technology of China；University of Córdoba | 研究如何利用第一视角视频中的连续画面识别人员身份，涉及人员重识别与搜索。 | [#993](https://github.com/Larry2000error/Larry-PaperClaw/issues/993) |
+| [20261230] Teaching Video Agents When and Where to Look with Counterfactual Information Gain | Ding Yijie, Qu Yuxiao, Dhanuka Gunjan, Bisk Yonatan, Mathur Leena | Carnegie Mellon University | 通过反事实信息增益训练长视频智能体，让它学习何时取帧、该看哪里。 | [#999](https://github.com/Larry2000error/Larry-PaperClaw/issues/999) |
+| [20261230] SinkSieve: Finding a Good Start for Unpaired Image-Text Alignment | Rob van Gastel | Institution unavailable | 通过簇匹配和候选旋转筛选，为缺少配对样本的图像与文本对齐寻找合适起点。 | [#1000](https://github.com/Larry2000error/Larry-PaperClaw/issues/1000) |
 
 ## 🔎 观察
 
-- 两篇定位研究面对不同的难点：一篇处理地面图像视野有限，另一篇处理传感器与地图的模态差异。
-- 重排和特征预处理都在基础表征之外调整匹配过程，但仅凭候选信息无法判断各自带来的收益。
+- 两篇定位论文的难点不同：一篇受可见范围限制，另一篇要匹配不同传感方式产生的数据。
+- 重排、搜索和取帧都涉及证据筛选，但发生在不同环节，仅凭题名和标签无法判断各自的实际收益。
 
 ---
 
